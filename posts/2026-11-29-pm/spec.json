@@ -1,0 +1,78 @@
+{
+ "label": "SAVE THIS",
+ "headline": "ALWAYS *HUNGRY*? ADD FIBRE",
+ "sub": "Fibre per serving · keeps you full for longer",
+ "photo": "FitDecoded_14.jpg",
+ "value_label": "fibre",
+ "columns": [
+  {
+   "name": "DAL & GRAINS",
+   "icon": "wheat-awn",
+   "items": [
+    [
+     "1fad8",
+     "Chana",
+     "100 g cooked",
+     "~8g",
+     "in chaat or sabzi"
+    ],
+    [
+     "1f372",
+     "Rajma",
+     "100 g cooked",
+     "~6g",
+     "with rice or roti"
+    ],
+    [
+     "1f963",
+     "Oats",
+     "40 g",
+     "~4g",
+     "dry, as porridge"
+    ],
+    [
+     "1fadb",
+     "Peas",
+     "½ katori",
+     "~4g",
+     "cooked, in poha"
+    ]
+   ]
+  },
+  {
+   "name": "FRUIT & SABZI",
+   "icon": "apple-whole",
+   "items": [
+    [
+     "1f34f",
+     "Guava",
+     "1 medium",
+     "~5g",
+     "eat it with the skin"
+    ],
+    [
+     "1f34e",
+     "Apple",
+     "1 medium",
+     "~4g",
+     "whole fruit, not juice"
+    ],
+    [
+     "1f34c",
+     "Banana",
+     "1 medium",
+     "~3g",
+     "easy pre-gym snack"
+    ],
+    [
+     "1f955",
+     "Carrot",
+     "1 medium",
+     "~2g",
+     "salad or gajar sabzi"
+    ]
+   ]
+  }
+ ],
+ "tip": "Most adults need ~25-30 g fibre a day. Add it slowly and drink water."
+}
