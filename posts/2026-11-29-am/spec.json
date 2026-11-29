@@ -1,0 +1,11 @@
+{
+ "topic": "Paneer is a complete protein?",
+ "keyword": "PANEER",
+ "scenes": [
+  {"type": "hook", "dur": 2.0, "photo": "FitDecoded_04.jpg", "focus": [0.5, 0.45], "label": "MYTH OR FACT?", "headline": "PANEER IS A *COMPLETE* PROTEIN?", "sub": "Veg mein best protein paneer hai?"},
+  {"type": "reveal", "dur": 2.2, "photo": "FitDecoded_28.jpg", "focus": [0.5, 0.5], "verdict": "FACT", "headline": "All 9 essential *amino acids*.", "sub": "Haan, paneer complete protein hai"},
+  {"type": "explain", "dur": 3.6, "photo": "FitDecoded_23.jpg", "focus": [0.5, 0.5], "label": "BUT CHECK THIS", "headline": "Protein yes, but *fat* comes too", "stats": [["dumbbell", "~18", "g", "protein / 100 g"], ["droplet", "~20", "g", "fat / 100 g"]], "sub": "Portion ka dhyaan rakho"},
+  {"type": "list", "dur": 4.2, "photo": "FitDecoded_01.jpg", "focus": [0.5, 0.3], "label": "EAT IT SMART", "items": [["hand", "Palm-size Portion", "About ~100 g per meal"], ["fire-burner", "Bhurji, Not Pakoda", "Grill or bhurji beats frying"], ["seedling", "Mix Your Proteins", "Add dal, curd, soya too"]], "sub": "Paneer khao, par smart tareeke se"},
+  {"type": "cta", "dur": 2.8, "head": "COMMENT YOUR PICK", "tag": "PANEER or SOYA?", "body": "I reply to *every* comment"}
+ ]
+}
