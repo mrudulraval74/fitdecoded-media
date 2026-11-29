@@ -46,8 +46,8 @@ Account: yesterday (11-28) 395 views, 340 reach, 386 non-follower views, 5 accou
 | 7–10 AM | 8 | 135 | 3 | 5.3 |
 | 10 AM–1 PM | 3 | 171 | 4 | 3.2 |
 | 1–4 PM | 5 | 158 | 6 | 4.7 |
-| 4–7 PM | 0 | – | 2 | 4.0 |
+| 4–7 PM | 2 | 180 | 2 | 4.0 |
 | 7–10 PM | 0 | – | 0 | – |
 | 10 PM+ | 1 | 110 | 0 | – |
 
-- Exercise Reels (9:07-9:12 AM) fill the 7–10 AM bucket at ~157 avg reach this week; 6:22 PM tips Reels publish ~18:25-18:35 (would be 4–7 PM / 6-7 PM; counted in 1–4 PM row by older runs? no: 11-27 and 11-28 tips Reels at ~18:25 IST = 173 and 186 reach). Lunchtime myth Reels 174-181. No bucket is ≥ 1.5× another with ≥ 5 Reels → no schedule recommendation.
+- 7–10 AM = daily exercise Reels (~157 avg reach this week); 1–4 PM = lunchtime myth Reels (174-181 lately); 4–7 PM = 6:22 PM tips Reels (173, 186). No bucket has ≥ 5 Reels at ≥ 1.5× another → no schedule recommendation.
