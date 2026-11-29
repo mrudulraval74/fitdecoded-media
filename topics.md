@@ -12,7 +12,9 @@
 - [x] 2026-11-25 Chai with sugar 4 times a day adds up (MYTH 'harmless?', sugar math) — question CTA (published 16:12 + duplicate 16:19 IST)
 - [x] 2026-11-26 (A, myth Reel) Namkeen and biscuits are "light" snacks? (MYTH) — question CTA
 - [x] 2026-11-27 (A, myth Reel) Sugar-free mithai is fat-free? (MYTH, calories from ghee + mawa) — keyword MITHAI (published as question CTA: KAJU KATLI or LADDOO?)
-- [ ] Paneer is a complete protein source? (FACT-ish, compare options) — keyword PANEER
+- [x] 2026-11-29 (A, myth Reel) Paneer is a complete protein source? (FACT, but ~20 g fat/100 g) — question CTA: PANEER or SOYA?
+- [ ] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA  ← tuning test 2026-11-30
+- [ ] How much protein is in your lunch thali? (NUMBER hook: dal + roti + sabzi + curd grams) — question CTA
 - [ ] Poha or paratha: which breakfast keeps you full longer? (protein + fibre angle) — question CTA
 - [ ] Mustard oil vs refined oil: type matters more than amount? (MYTH, portion first) — keyword OIL
 - [ ] Is fruit sugar bad for weight loss? (MYTH) — keyword FRUIT
