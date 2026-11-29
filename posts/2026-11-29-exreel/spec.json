@@ -1,0 +1,10 @@
+{"hook_photo": "FitDecoded_36.jpg", "focus": [0.5, 0.4], "label": "NO GYM NEEDED", "hook": "WEAK CORE? BUILD *STRONG ABS*", "hook_sub": "Ghar pe, bina gym ke. Save it!",
+ "outro_photo": "FitDecoded_18.jpg", "save": "for your next core day", "pace": "fast", "music": true,
+ "moves": [
+  {"name": "Basic *Sit-Up*", "clip": "men__sit-ups.mp4", "targets": ["Abs", "Hip Flexors"], "cues": ["Hands light, don't pull neck", "Roll up slow, lower slow"], "reps": "10-12 reps"},
+  {"name": "Lying *Leg Raise*", "clip": "men__lying-floor-leg-raise.mp4", "targets": ["Lower Abs", "Hip Flexors"], "cues": ["Lower back pressed down", "Lower legs slowly"], "reps": "10-12 reps"},
+  {"name": "Bicycle *Crunch*", "clip": "men__air-twisting-crunch.mp4", "targets": ["Abs", "Obliques"], "cues": ["Elbow toward opposite knee", "Slow twist, no rushing"], "reps": "10 each side"},
+  {"name": "Side *Plank*", "clip": "men__side-bridge-side-plank.mp4", "targets": ["Obliques", "Core"], "cues": ["Elbow under shoulder", "Hips up, body in a line"], "reps": "20-30 sec each"},
+  {"name": "Dumbbell *Side Bend*", "clip": "men__dumbbell-side-bend.mp4", "targets": ["Obliques"], "cues": ["Stand tall, bend sideways", "Light weight, slow control"], "reps": "12 each side"},
+  {"name": "*V-Up*", "clip": "men__v-up.mp4", "targets": ["Abs", "Hip Flexors"], "cues": ["Reach hands to feet", "Bend knees if too hard"], "reps": "8-10 reps"}],
+ "outro": "Do *3 rounds*", "outro_sub": "Rest ~45-60 sec between rounds", "send": "Send this to your friend who wants a stronger core"}
