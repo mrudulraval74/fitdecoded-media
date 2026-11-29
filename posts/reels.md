@@ -13,7 +13,7 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 - [x] 2026-11-26 Back (girl) — BACK
 - [x] 2026-11-27 Shoulders (men) — SHOULDERS
 - [x] 2026-11-28 Hips / glutes (girl) — GLUTES
-- [ ] Abs (men) — ABS
+- [x] 2026-11-29 Abs (men) — ABS
 - [ ] Biceps + triceps (girl) — ARMS
 - [ ] Calves + cardio finisher (men) — CARDIO
 - [ ] Abs (girl) — CORE
