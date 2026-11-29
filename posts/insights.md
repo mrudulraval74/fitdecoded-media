@@ -39,6 +39,7 @@ Account: yesterday (11-28) 395 views, 340 reach, 386 non-follower views, 5 accou
 ## Plan for today (2026-11-29)
 - Slot A: myth Reel "PANEER IS A COMPLETE PROTEIN?" (FACT: all 9 essential amino acids; ~18 g protein + ~20 g fat per 100 g; palm-size portion, bhurji not pakoda, mix proteins); CTA "PANEER or SOYA?". Published ~13:00 IST, media id 18105915230638885. Photos FitDecoded_04, 28, 23, 01.
 - Slot B (6:22 PM): nutrition tips Reel (next in posts/nutrition.md: fibre-rich Indian foods); not a major festival day.
+- Evening check (Slot B, ~18:40 IST, cached Windsor data): today's earlier Reels: core 6-moves 173 views / 158 reach / 1 share / 1 save; paneer myth 178 views / 157 reach / 2 shares / 0 saves. Yesterday's breakfast tips Reel: 220 views (best of the last 2 days) but 0 shares/saves. Posted fibre tips Reel 18101486366393822 (problem hook "ALWAYS HUNGRY?").
 
 ## Best time (IST; lifetime reach per post; like with like, festivals excluded)
 | Time bucket | Reels | Avg reach | Carousels/images | Avg reach |
