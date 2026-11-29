@@ -27,9 +27,27 @@ Data (Nov 12–25): Reels 100–205 views each, ~90% non-followers; carousels 1�
 - **6:22 PM: daily nutrition tips Reel** (owner request 2026-11-27, replaces the Mon/Wed/Fri carousel) — colourful healthy-food tip card animated with `engine/make_tips.py --reel`, topic from `posts/nutrition.md` (rules there). A MAJOR festival day (list in the festival section) gets the festival greeting instead.
 - Hook in the first second: the first frame already shows the bold question. Questions naming a real problem ("Gym daily but no muscle?" got 106 shares) beat general facts.
 - CTA: no "Comment KEYWORD". Ask a one-word-answer question ("RICE or ROTI?") and say "I reply to every comment". Keep "save this" + "send to a friend who …".
-- Captions: first line = the hook; under ~1200 characters; 5–8 hashtags.
+- Captions: first line = the hook; under ~1200 characters; max 5 hashtags (see Pre-publish check).
 - Never post clips downloaded from other creators (e.g. Drive folder 1dQhb6Ss5-VM9P82DTZtNX6M2l_2qHHjz): ideas only. Music: only our own generated beat.
 - Owner's manual part (remind in the Monday daily update): reply to comments fast, comment on 10–15 bigger Indian fitness accounts daily, add a trending sound in the app when possible, look for collab partners (create_* actions accept `collaborators`).
+
+## Pre-publish check (owner-approved 2026-11-29, every post, before execute_action) — overrides older caption rules
+Ideas adapted from github.com/Jakeschincariol/instagram-agent-skill (MIT). Do every step; fix and re-check until all pass.
+1. **3 hooks, pick 1.** Write 3 hook options for the cover/first frame and caption line 1, each in a different style from the bank below. Score each 1-5 on: names a real problem or belief the viewer has, specific (food/number/situation), ≤ 6 words on screen, curiosity (answer not given away). Use the highest total; write all 3 + scores in the post folder's `hooks.md`.
+   Hook bank: myth question ("Rice makes you fat?") · problem ("Gym daily but no muscle?") · number shock ("8 spoons of sugar in your chai") · mummy/desi belief ("Mummy says ghee is bad?") · mistake ("Stop doing crunches for belly fat") · list promise ("6 moves, no gym") · before-after ("+2 kg after one cheat meal?") · versus ("Rice or roti?").
+2. **First 125 characters.** Only ~125 characters show before "… more". They must contain the hook AND a reason to tap (no hashtags, no handle, no "Hey guys"). Check with `python3 -c "print(len(open('caption.txt').read().split('\n')[0]))"` style counting on the caption text.
+3. **Hashtags: max 5**, every one starting with #, #FitDecoded first, at the end. (Instagram's limit changed to 5 in Dec 2025 — this replaces "5–8" / "8–10" below.)
+4. **Handle:** only @fitdecoded.india (never @fitdecoded / @FitDecoded).
+5. **Human tone:** no em dashes (—), no "unlock", "elevate", "journey", "game-changer", "dive into", "in today's world", no zero-width characters. Keep it like a friend talking, simple English + a little Hinglish.
+6. **Duplicate guard:** pull today's media via Windsor and make sure no post with the same first line exists (a duplicate chai carousel went out on 2026-11-25).
+7. **Accuracy:** every number has "~" and is well established (see Accuracy).
+
+## Weekly audit + niche research (part of the Sunday 9:41 PM weekly review, owner-approved 2026-11-29)
+1. Pull the last 28 days per post (media_type, caption, views, reach, shares, saves, follows). For each format separately (Reels vs carousels), compute the median reach and each post's **outlier multiple** = reach ÷ median. Also rank by **shares per 1000 reach** (sends = the strongest growth signal).
+2. Top 3 and bottom 3 by multiple: note hook style (from the bank), topic theme, length. Write `posts/weekly.md` (newest week on top).
+3. Niche research with WebSearch: find what's working for big Indian fitness/nutrition creators this month (myths, food comparisons, trending formats). Never copy their content or clips; ideas only. Add 6-10 new `[ ]` topics to the top of `topics.md`, each tagged with the hook style that fits, prioritising themes of our top outliers.
+4. Retire any hook style whose posts averaged < 0.5x median for 2 weeks; add it to a "Retired hooks" line in `posts/weekly.md`.
+5. Profile reminder for the owner (things the API can't change): bio first line says who it's for, link in bio for the promised guides, 3 pinned posts = current best Reels, highlights. List only the ones still not done.
 
 ## Daily growth review + self-tuning (12:52 run, every day)
 After the data review, write a "Tuning" block in posts/insights.md and apply it to the next posts (keep changes small, one at a time, and log them in `posts/tuning.md` with date, change, reason, and the metric to check):
@@ -90,7 +108,7 @@ Write `posts/DATE-pm/spec.json` in the format of `engine/make_post2.py` docstrin
 2. Public URL pattern: `https://raw.githubusercontent.com/mrudulraval74/fitdecoded-media/main/posts/<folder>/<file>` — confirm it returns HTTP 200 with curl before posting.
 3. Reel: Windsor `execute_action` → `create_video_post` with `video_url`, `share_to_feed: true`, `thumb_offset: 1500`, caption.
    Carousel: `create_carousel_post` with the slide URLs in order and caption.
-4. Caption format: hook line with emoji → "MYTH or FACT?" teaser → 4–6 short emoji lines of value → 3 action steps → `🔖 Save this for later & 📤 send it to a friend who <relatable situation>` (primary CTA) → a one-word-answer question + "I reply to every comment 💬" (no keyword CTA) → follow line → tagline → 8–10 hashtags, every one starting with # (#FitDecoded first).
+4. Caption format: hook line with emoji → "MYTH or FACT?" teaser → 4–6 short emoji lines of value → 3 action steps → `🔖 Save this for later & 📤 send it to a friend who <relatable situation>` (primary CTA) → a one-word-answer question + "I reply to every comment 💬" (no keyword CTA) → follow line → tagline → max 5 hashtags, every one starting with # (#FitDecoded first).
 5. Append to `posts/log.md`: `date | reel/carousel | topic | KEYWORD | media id | photos used`. Commit + push.
 
 ## Replying to comments (engagement)
