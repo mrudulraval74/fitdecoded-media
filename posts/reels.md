@@ -5,7 +5,7 @@ Clips: the owner's 3D exercise bundle in `library/videos.json` (GitHub Release a
 NEVER use the Drive folder 1dQhb6Ss5-VM9P82DTZtNX6M2l_2qHHjz (downloaded from another creator's Instagram).
 
 Spec must include "pace": "fast" and "music": true (~21 s). CTA in caption: one-word question, no keyword.
-Rules: 6 moves per Reel, beginner-friendly first; never reuse a clip used in the last 30 days (check posts/log.md);
+Rules: 5 moves per Reel (test from 2026-11-30, weekly review; was 6), beginner-friendly first; never reuse a clip used in the last 30 days (check posts/log.md);
 alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from any other feed post.
 
 ## Rotation (take the first [ ])
@@ -14,13 +14,15 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 - [x] 2026-11-27 Shoulders (men) — SHOULDERS
 - [x] 2026-11-28 Hips / glutes (girl) — GLUTES
 - [x] 2026-11-29 Abs (men) — ABS
-- [ ] Biceps + triceps (girl) — ARMS
-- [ ] Calves + cardio finisher (men) — CARDIO
-- [ ] Abs (girl) — CORE
-- [ ] Back (men) — BACK
-- [ ] Shoulders (girl) — SHOULDERS
-- [ ] Hips / glutes (men) — GLUTES
+<!-- Reordered 2026-11-29 (weekly review): chest (18 shares), glutes (6 comments) and legs (6 shares) led; shoulders weakest (152 reach, 0 shares) moved last. Keeps girl/men alternation (11-29 was men). -->
 - [ ] Chest (girl) — CHEST
+- [ ] Hips / glutes (men) — GLUTES
+- [ ] Legs / lower body at home (girl, Hips folder, clips not used on 11-28) — LEGS
+- [ ] Back (men) — BACK
+- [ ] Biceps + triceps (girl) — ARMS
 - [ ] Mix full body (men) — FULLBODY
+- [ ] Abs (girl) — CORE
+- [ ] Calves + cardio finisher (men) — CARDIO
 - [ ] Mix full body (girl) — FULLBODY
+- [ ] Shoulders (girl) — SHOULDERS
 - (when all are [x], append the same list again; pick different clips)

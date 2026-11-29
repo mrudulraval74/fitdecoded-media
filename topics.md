@@ -14,6 +14,20 @@
 - [x] 2026-11-27 (A, myth Reel) Sugar-free mithai is fat-free? (MYTH, calories from ghee + mawa) — keyword MITHAI (published as question CTA: KAJU KATLI or LADDOO?)
 - [x] 2026-11-29 (A, myth Reel) Paneer is a complete protein source? (FACT, but ~20 g fat/100 g) — question CTA: PANEER or SOYA?
 - [ ] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA  ← tuning test 2026-11-30
+<!-- Added 2026-11-29 weekly review (trends: winter foods, wedding season, protein + fibre craze, New Year resolutions). Hook style in [brackets]. -->
+- [ ] Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
+- [ ] Bajra roti vs wheat roti in winter: which keeps you fuller? (both fine; bajra has a bit more fibre; portion + dal matter) [versus] — question CTA
+- [ ] Shaadi season and the scale keeps going up? (3 buffet rules: half plate sabzi/salad, 1 sweet, water between) [problem] — question CTA
+- [ ] Greek yogurt vs homemade dahi: worth the price? (~10 g vs ~3-4 g protein per 100 g; hung curd at home = budget greek) [versus] — question CTA
+- [ ] Peanuts and chikki make you fat? (calorie-dense, handful is fine) [mummy/desi belief] — question CTA
+- [ ] Too cold to work out? 10-minute home routine that warms you up [problem] — question CTA
+- [ ] Do you burn more fat in winter? (MYTH: cold adds very little; activity drops, food goes up) [myth question] — question CTA
+- [ ] More fibre is always better? (fibremaxxing: add slowly + drink water, or bloating) [myth question] — question CTA
+- [ ] Shakarkand vs aloo for fat loss? (both fine boiled/roasted; frying is the issue) [versus] — question CTA
+- [ ] Stop treating protein bars as health food (read the label: sugar, calories; roasted chana/curd instead) [mistake] — question CTA
+- [ ] Soup before dinner helps you eat less? (FACT for clear veg soups, not cream soups) [myth question] — question CTA
+- [ ] Gajar halwa every winter night? (ghee + sugar + mawa add up; small katori, after a meal) [number shock, words only if unsure] — question CTA
+- [ ] Start your New Year goal now: 4 habits before Jan 1 (protein each meal, steps, sleep, 3 workouts) [list promise] — question CTA
 - [ ] How much protein is in your lunch thali? (NUMBER hook: dal + roti + sabzi + curd grams) — question CTA
 - [ ] Poha or paratha: which breakfast keeps you full longer? (protein + fibre angle) — question CTA
 - [ ] Mustard oil vs refined oil: type matters more than amount? (MYTH, portion first) — keyword OIL

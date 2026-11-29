@@ -1,5 +1,18 @@
 # FitDecoded insights
 
+## Weekly strategy review 2026-11-29
+| | This week (11-23..29) | Last week (11-16..22) |
+|---|---|---|
+| Account views | 2,689 | 623 (+332%) |
+| Reels posted | 14 | 4 |
+| Avg Reel views / reach | 190 / 166 | 166 / 146 |
+| Avg Reel shares / saves / comments | 2.7 / 0.3 / 1.6 | 27.5 (one 106-share Reel) / 0.2 / 0 |
+| Followers | 7 (+3) | 4 |
+- Worked: daily 3-Reel mix (views x4); food Reels win views (tips 209, myth 198 avg); problem/list workout Reels win shares (chest 18, legs 6); versus/question CTAs now bring comments (6, 6, 4).
+- Flopped: carousels (reach 3-7) and festival posts (3-6); shoulders Reel (0 shares); saves ~0 everywhere; every Reel stuck at 146-186 reach (no breakout).
+- Changes: exercise Reel 5 moves (~18 s); tips Reel max 6 rows + 4.5 s hold; ≥ 2 versus myth Reels/week. Full audit in posts/weekly.md, log in posts/tuning.md.
+- Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
+
 Review: 2026-11-29 13:05 IST (data Oct 30 – Nov 29; Windsor cache; posts < 24 h old excluded from scores)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
