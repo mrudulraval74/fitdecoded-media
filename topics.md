@@ -13,7 +13,7 @@
 - [x] 2026-11-26 (A, myth Reel) Namkeen and biscuits are "light" snacks? (MYTH) — question CTA
 - [x] 2026-11-27 (A, myth Reel) Sugar-free mithai is fat-free? (MYTH, calories from ghee + mawa) — keyword MITHAI (published as question CTA: KAJU KATLI or LADDOO?)
 - [x] 2026-11-29 (A, myth Reel) Paneer is a complete protein source? (FACT, but ~20 g fat/100 g) — question CTA: PANEER or SOYA?
-- [ ] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA  ← tuning test 2026-11-30
+- [x] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA (2026-11-30)
 <!-- Added 2026-11-29 weekly review (trends: winter foods, wedding season, protein + fibre craze, New Year resolutions). Hook style in [brackets]. -->
 - [ ] Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
 - [ ] Bajra roti vs wheat roti in winter: which keeps you fuller? (both fine; bajra has a bit more fibre; portion + dal matter) [versus] — question CTA
