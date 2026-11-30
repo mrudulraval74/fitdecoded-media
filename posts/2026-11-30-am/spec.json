@@ -1,0 +1,11 @@
+{
+ "topic": "Eating healthy but weight not dropping?",
+ "keyword": "OIL",
+ "scenes": [
+  {"type": "hook", "dur": 2.0, "photo": "FitDecoded_30.jpg", "focus": [0.5, 0.5], "label": "SOUND FAMILIAR?", "headline": "EATING HEALTHY, WEIGHT *STUCK*?", "sub": "Healthy khaate ho, phir bhi weight same?"},
+  {"type": "reveal", "dur": 2.2, "photo": "FitDecoded_29.jpg", "focus": [0.5, 0.5], "verdict": "MYTH", "headline": "Healthy food still has *calories*.", "sub": "Healthy ka matlab zero calories nahi"},
+  {"type": "explain", "dur": 3.6, "photo": "FitDecoded_20.jpg", "focus": [0.5, 0.5], "label": "HIDDEN CALORIES", "headline": "Small extras add up *daily*", "stats": [["bottle-droplet", "~120", "kcal", "1 tbsp oil"], ["mug-hot", "~20", "kcal", "1 tsp sugar"]], "sub": "Tadka, chai, namkeen: sab count hota hai"},
+  {"type": "list", "dur": 4.2, "photo": "FitDecoded_39.jpg", "focus": [0.5, 0.5], "label": "FIX IT TODAY", "items": [["spoon", "Measure The Oil", "Use a spoon, not a pour"], ["mug-hot", "Less Chai Sugar", "Cut one spoon per cup"], ["cookie", "Plate Your Namkeen", "One small katori, not packet"]], "sub": "Chhote changes, bada result"},
+  {"type": "cta", "dur": 2.8, "head": "COMMENT YOUR PICK", "tag": "OIL or SUGAR?", "body": "I reply to *every* comment"}
+ ]
+}
