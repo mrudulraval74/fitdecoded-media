@@ -1,0 +1,18 @@
+{
+ "label": "SAVE THIS",
+ "headline": "IS YOUR *THALI* BALANCED?",
+ "sub": "Easy plate rule · no counting, no weighing",
+ "photo": "FitDecoded_28.jpg",
+ "value_label": "plate",
+ "columns": [
+  {"name": "BUILD YOUR PLATE", "icon": "utensils", "items": [
+   ["1f966", "Sabzi", "any veg, less oil", "½", "fills you up, fibre"],
+   ["1f372", "Dal / paneer / egg", "your protein", "¼", "helps you stay full"],
+   ["1f35a", "Rice or roti", "1 katori or 2 roti", "¼", "energy, not the whole plate"],
+   ["1f963", "Curd or chaas", "1 small katori", "", "easy add-on"],
+   ["1f952", "Salad", "cucumber, onion, carrot", "", "extra crunch"]
+  ]}
+ ],
+ "tip": "Start with sabzi and dal, then rice or roti. Same food, better balance.",
+ "hold": 4.5
+}
