@@ -14,6 +14,7 @@
 - Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
 
 Review: 2026-11-30 12:53 IST (data Oct 31 – Nov 30; posts < 24 h old excluded from scores)
+- Slot B 18:25 update: today's Reels so far (cache): push-up 5-move Reel 128 views / 109 reach / 0 shares / 0 saves / 5 comments; hidden-calories myth Reel 142 views / 124 reach / 1 share / 0 saves (both < 15 h old). Evening: balanced thali tips Reel (1x5 rows, hold 4.5).
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
