@@ -1,0 +1,9 @@
+{"hook_photo": "FitDecoded_21.jpg", "focus": [0.5, 0.4], "label": "5 MOVES · START EASY", "hook": "CAN'T DO ONE *PUSH-UP*?", "hook_sub": "Box se shuru, floor tak. Save it!",
+ "outro_photo": "FitDecoded_03.jpg", "save": "for your next chest day", "pace": "fast", "music": true,
+ "moves": [
+  {"name": "Incline *Push-Up*", "clip": "girl__incline-push-ups.mp4", "targets": ["Chest", "Triceps", "Shoulders"], "cues": ["Hands on a box or bed edge", "Body straight, chest to edge"], "reps": "8-12 reps"},
+  {"name": "Floor *Push-Up*", "clip": "girl__push-ups.mp4", "targets": ["Chest", "Triceps", "Core"], "cues": ["Hands a bit wider than shoulders", "Knees down if needed"], "reps": "6-10 reps"},
+  {"name": "Band *High Fly*", "clip": "girl__band-high-fly.mp4", "targets": ["Lower Chest", "Front Shoulders"], "cues": ["Band anchored high", "Soft elbows, hug a big tree"], "reps": "12-15 reps"},
+  {"name": "Dumbbell *Press*", "clip": "girl__dumbbell-bench-press.mp4", "targets": ["Chest", "Triceps", "Shoulders"], "cues": ["Feet flat, back on bench", "Lower slow to chest level"], "reps": "10-12 reps"},
+  {"name": "Dumbbell *Fly*", "clip": "girl__dumbbell-fly.mp4", "targets": ["Chest", "Front Shoulders"], "cues": ["Light weight, elbows soft", "Open wide, stop at chest line"], "reps": "10-12 reps"}],
+ "outro": "Do *3 rounds*", "outro_sub": "Rest ~45-60 sec between rounds", "send": "Send this to your friend who can't do a push-up yet"}
