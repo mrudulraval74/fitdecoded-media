@@ -13,45 +13,47 @@
 - Changes: exercise Reel 5 moves (~18 s); tips Reel max 6 rows + 4.5 s hold; ≥ 2 versus myth Reels/week. Full audit in posts/weekly.md, log in posts/tuning.md.
 - Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
 
-Review: 2026-11-30 12:53 IST (data Oct 31 – Nov 30; posts < 24 h old excluded from scores)
-- Slot B 18:25 update: today's Reels so far (cache): push-up 5-move Reel 128 views / 109 reach / 0 shares / 0 saves / 5 comments; hidden-calories myth Reel 142 views / 124 reach / 1 share / 0 saves (both < 15 h old). Evening: balanced thali tips Reel (1x5 rows, hold 4.5).
+Review: 2026-12-01 12:55 IST (data Nov 17 – Dec 1; posts < 24 h old excluded from scores)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
-## Last 14 posts by score
-| Date | Topic | Format | Views | Reach | Shares | Saves | Follows | Score |
-|---|---|---|---|---|---|---|---|---|
-| 11-25 | 6 moves stronger chest (bundle clips) | reel | 163 | 146 | 18 | 0 | 0 | 236 |
-| 11-28 | Flat glutes? 6 moves | reel | 191 | 175 | 3 | 0 | 0 | 208 |
-| 11-27 | Before vs after gym: what to eat (tips) | reel | 218 | 174 | 3 | 0 | 0 | 207 |
-| 11-27 | High-protein Indian foods (tips) | reel | 214 | 175 | 1 | 2 | 0 | 196 |
-| 11-27 | Sugar-free mithai guilt-free? (myth) | reel | 201 | 176 | 1 | 0 | 0 | 193 |
-| 11-26 | Namkeen light snack? (myth) | reel | 207 | 182 | 0 | 0 | 0 | 191 |
-| 11-28 | High-protein breakfasts VEG vs EGG (tips) | reel | 223 | 188 | 0 | 0 | 0 | 188 |
-| 11-25 | 6 moves stronger legs | reel | 165 | 156 | 6 | 0 | 0 | 186 |
-| 11-24 | Lifting makes women bulky? | reel | 208 | 181 | 0 | 0 | 0 | 181 |
-| 11-29 | Weak core? 6 moves | reel | 176 | 161 | 1 | 1 | 0 | 171 |
-| 11-29 | Paneer complete protein? (myth) | reel | 184 | 161 | 2 | 0 | 0 | 171 |
-| 11-26 | Sit all day? 6 moves back | reel | 167 | 153 | 3 | 0 | 0 | 168 |
-| 11-27 | Flat shoulders? 6 moves | reel | 175 | 152 | 0 | 0 | 0 | 158 |
-| 11-25 | Chai sugar math (carousel) | car | 7 | 6 | 8 | 0 | 0 | 49 |
+## ⚠️ Anomaly (2026-11-29/30)
+- "Weak core? 6 moves" Reel (18354685465284047) shows 9,732 views and 1,208 likes but only 165 reach. Account 11-30: 1,236 accounts engaged, 1,230 likes, yet reach 356 and non-follower views 410. followers_count jumped 8 → 410.
+- Likes/views far above reach usually means automated or bought engagement (or an API glitch), not organic growth. Owner to check (Insights in the app, any promotion/"growth" service). Excluded from views averages below.
 
-Median Reel score ~188, median Reel reach ~174. Not scored yet: 11-29 fibre tips Reel (195 views / 163 reach at 18 h), today's 5-move push-up Reel (90 / 72 / 3 comments at 4 h).
-Account: yesterday (11-29) 421 views, 315 reach, 353 non-follower views, 6 accounts engaged. Followers 8 (+1 vs 7).
+## Last 14 posts by score
+| Date | Topic | Format | Views | Reach | Shares | Saves | Comments | Score |
+|---|---|---|---|---|---|---|---|---|
+| 11-25 | 6 moves stronger chest | reel | 164 | 146 | 18 | 0 | 0 | 236 |
+| 11-28 | Flat glutes? 6 moves | reel | 192 | 175 | 3 | 0 | 6 | 208 |
+| 11-27 | Before vs after gym (tips) | reel | 223 | 176 | 3 | 0 | 6 | 209 |
+| 11-27 | High-protein Indian foods (tips) | reel | 215 | 175 | 1 | 2 | 2 | 196 |
+| 11-27 | Sugar-free mithai (myth) | reel | 202 | 176 | 1 | 0 | 4 | 193 |
+| 11-26 | Namkeen light snack? (myth) | reel | 208 | 182 | 0 | 0 | 3 | 191 |
+| 11-28 | Protein breakfasts (tips) | reel | 228 | 190 | 0 | 0 | 0 | 190 |
+| 11-25 | 6 moves stronger legs | reel | 166 | 156 | 6 | 0 | 0 | 186 |
+| 11-30 | Balanced thali (tips) | reel | 198 | 166 | 3 | 0 | 0 | 181 |
+| 11-29 | Fibre Indian foods (tips) | reel | 198 | 165 | 0 | 1 | 0 | 170 |
+| 11-29 | Weak core? 6 moves | reel | (9,732?) | 165 | 1 | 1 | 0 | 175 |
+| 11-29 | Paneer complete protein? (myth) | reel | 186 | 161 | 2 | 0 | 0 | 171 |
+| 11-30 | Eating healthy, weight stuck? (myth, problem hook) | reel | 176 | 153 | 1 | 0 | 0 | 158 |
+| 11-30 | Can't do one push-up? 5 moves | reel | 145 | 125 | 0 | 0 | 5 | 140 |
+
+Median Reel score ~188, median Reel reach ~168. Not scored yet: 12-01 back workout carousel (6 views / 5 reach at 9 h).
+Account: yesterday (11-30) 2,518 views (see anomaly), 356 reach, 410 non-follower views, 1 comment, 4 shares. followers_count 410 (was 8).
 
 ## Learnings
-- Best theme: Indian food with numbers still tops views (tips Reels 214-223, myth Reels ~200); problem-hook workout lists still win shares (chest 18, legs 6).
-- Best cover style: bold problem/versus question on frame 1; the two newest Reels (core, paneer) slipped to 161 reach, so the ~170 ceiling holds.
-- Flopped: nothing below half the median; carousels/festivals remain retired. Saves are still ~0 on myth Reels.
+- Best theme: Indian food Reels still top views (tips 198-228, myth ~200); problem-hook workout lists win shares/comments.
+- Problem hook on a food myth (11-30 "weight stuck") did NOT beat plain food myths: 153 reach, 1 share (vs ~173 reach). Keep myth/versus hooks for food.
+- Flopped: 5-move push-up Reel 125 reach (lowest Reel; one data point, 5-move test runs to 12-06). Carousels still 5-6 reach.
 
-## Tuning (2026-11-30)
-- Reels vs Reels, 7 d (11-23..11-29, 14 Reels) vs prior 7 d (11-16..11-22, 4 Reels): avg views 192 vs 166 (+16%); avg reach 167 vs 146. Followers 8 (+1/day trend). Rising → no big change.
-- Best 3 by score: chest moves (problem, 18 shares), glutes (problem, 6 comments), before/after gym tips (food timing, 6 comments). Worst 3: shoulders, back, core/paneer (158-171, all > 0.8x median). No hook style retired.
-- Length: < 16 s Reels still ~200 views vs ~172 for 21 s exercise Reels → keep myth Reels ~15 s.
-- Change today: none new. Running yesterday's test: PROBLEM hook on a food myth ("EATING HEALTHY, WEIGHT STUCK?"). Check its shares/reach on 12-01 vs namkeen/mithai/paneer (0-2 shares, ~173 reach). Next myth Reel (12-01) = VERSUS "GUR or SUGAR?" (versus quota: 2/week).
+## Tuning (2026-12-01)
+- Reels 7 d (11-24..11-30) vs prior 7 d: avg reach ~166 vs ~160, flat; ceiling ~170 holds. Organic follows unclear because of the follower jump.
+- Change today: none new (versus quota, already planned). Problem-hook food test closed: result 0.91x median reach → back to myth/versus hooks on food topics.
+- Length: < 16 s still best → keep myth Reels ~15 s.
 
-## Plan for today (2026-11-30)
-- Slot A: myth Reel "EATING HEALTHY, WEIGHT STUCK?" (MYTH: healthy food still has calories; ~120 kcal per tbsp oil, ~20 kcal per tsp sugar; measure oil, less chai sugar, plate the namkeen); CTA "OIL or SUGAR?". Published ~12:55 IST, media id 18001975035029527. Photos FitDecoded_30, 29, 20, 39. FB Reel cross-posted; Threads not connected.
+## Plan for today (2026-12-01)
+- Slot A: myth Reel "GUR OR SUGAR?" (VERSUS, MYTH: gur is still sugar, ~20 kcal per tsp each). Rendered + pushed (posts/2026-12-01-am), but NOT published: the create_video_post call was blocked by the session's permission check. Topic stays [ ] until it goes live.
 - Slot B (6:22 PM): nutrition tips Reel (next in posts/nutrition.md). Not a major festival day.
 
 ## Best time (IST; lifetime reach per post; like with like, festivals excluded)

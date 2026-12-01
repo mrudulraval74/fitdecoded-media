@@ -1,0 +1,5 @@
+2026-12-01 ~13:00 IST: create_video_post was blocked by the session's permission check (no publish happened; confirmed via Windsor media list).
+Reel + cover + caption are ready:
+https://raw.githubusercontent.com/mrudulraval74/fitdecoded-media/main/posts/2026-12-01-am/reel.mp4
+https://raw.githubusercontent.com/mrudulraval74/fitdecoded-media/main/posts/2026-12-01-am/cover.jpg
+Caption: caption.txt. Topic left [ ] in topics.md so a later run can post it (no published.txt yet).

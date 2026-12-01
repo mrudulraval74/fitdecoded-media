@@ -31,7 +31,8 @@ Phase: EXPLORE (started 2026-11-20)
 | 2026-11-27 | A | ~13:46 (trigger 12:52; held for 3-h gap after 10:44 tips trial Reel) — myth Reel | Sugar-free mithai guilt-free? | 174 (lifetime, ~2 days) |
 | 2026-11-28 | A | no Slot A myth Reel (no -am folder) | – | – |
 | 2026-11-29 | A | ~13:00 (trigger 12:52) — myth Reel | Paneer complete protein? | 161 (~24 h) |
-| 2026-11-30 | A | ~12:55 (trigger 12:52) — myth Reel | Eating healthy, weight stuck? | (pending) |
+| 2026-11-30 | A | ~12:55 (trigger 12:52) — myth Reel | Eating healthy, weight stuck? | 153 (~29 h) |
+| 2026-12-01 | A | not published (publish call blocked by permission check; Reel rendered in posts/2026-12-01-am) | Gur or sugar? | – |
 | 2026-11-21 | B | 18:25 (actual IG time) | Tulsi Vivah greeting (festival) | not counted (festival; 2) |
 | 2026-11-22 | B | 18:24 (actual IG time) | Pradosh Vrat greeting (festival) | not counted (festival; 4) |
 | 2026-11-23 | B | 18:27 (actual IG time; 20:22 change never applied) | Vaikuntha Chaturdashi greeting (festival) | not counted (festival; 3) |
@@ -39,6 +40,7 @@ Phase: EXPLORE (started 2026-11-20)
 | 2026-11-25 | B | no post (Slot A carousel already live; 3-h gap) | – | – |
 
 ## Current settings
+- 2026-12-01 run: Slot A Reel counts: 12:52 = 5 (181, 174, 161, 153; today not published), 15:22 = 0. Explore rule → 15:22 for 2026-12-02. update_trigger blocked again (scheduled runs need owner approval). Owner can apply manually: CRON_TZ=Asia/Kolkata 22 15 * * * — trigger stays at 12:52 until then.
 - 2026-11-30 run: Slot A Reel counts: 12:52 = 4 (181, 174, 161, today pending), 15:22 = 0. Explore rule → 15:22 for 2026-12-01 (6 h after 9:07, 3 h before 18:22). update_trigger blocked again (scheduled runs need owner approval). Owner can apply manually: CRON_TZ=Asia/Kolkata 22 15 * * * — trigger stays at 12:52 until then.
 - 2026-11-29 run: Slot A Reel counts: 12:52 = 3 (11-26 181 reach, 11-27 174, 11-29 pending), 15:22 = 0. Explore rule → 15:22 for 2026-11-30 (6 h after 9:07, 3 h before 18:22). update_trigger blocked again (scheduled runs need owner approval). Owner can apply manually: CRON_TZ=Asia/Kolkata 22 15 * * * — trigger stays at 12:52 until then.
 - 2026-11-27 run: Reel counts for Slot A: 12:52 = 2 (11-26, 11-27 published ~13:46), 15:22 = 0. Explore rule → 15:22 for 2026-11-28 (exactly 3 h before the 18:22 tips Reel, 6 h after 9:07). update_trigger blocked again (scheduled runs need owner approval). Owner can apply manually: CRON_TZ=Asia/Kolkata 22 15 * * * — trigger stays at 12:52 until then.
