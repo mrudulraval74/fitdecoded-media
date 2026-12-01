@@ -53,6 +53,7 @@ Account: yesterday (11-30) 2,518 views (see anomaly), 356 reach, 410 non-followe
 - Length: < 16 s still best → keep myth Reels ~15 s.
 
 ## Plan for today (2026-12-01)
+- Slot B 18:25 IST: tips Reel "6 PM HUNGER SWAPS" published (18137548216752951, FB ✓). No Reel went live earlier today (Slot A myth Reel blocked); back carousel at ~9 h: 24 views, 9 reach, 0 shares, 0 saves.
 - Slot A: myth Reel "GUR OR SUGAR?" (VERSUS, MYTH: gur is still sugar, ~20 kcal per tsp each). Rendered + pushed (posts/2026-12-01-am), but NOT published: the create_video_post call was blocked by the session's permission check. Topic stays [ ] until it goes live.
 - Slot B (6:22 PM): nutrition tips Reel (next in posts/nutrition.md). Not a major festival day.
 

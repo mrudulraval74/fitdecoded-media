@@ -20,7 +20,7 @@ Rules:
 - [x] 2026-11-29 Fibre-rich Indian foods (whole fruit, rajma, chana, oats, whole-wheat roti, sabzi)
 - [x] 2026-11-30 Make your thali balanced (½ sabzi, ¼ dal/paneer/protein, ¼ rice/roti, curd/salad)
 - [ ] Chai time swaps (sugar → less sugar, biscuits → roasted chana, 4 cups → 2 cups)
-- [ ] 4 easy snack swaps (SKIP vs EAT) — start from posts/sample-tips2/spec.json (not before 2026-11-30: myth Reel 2026-11-26 covered namkeen/biscuits)
+- [x] 2026-12-01 (as "6 PM hunger swaps", 3 rows x 2) 4 easy snack swaps (SKIP vs EAT) — start from posts/sample-tips2/spec.json (not before 2026-11-30: myth Reel 2026-11-26 covered namkeen/biscuits)
 - [ ] Hydration tips (water, chaas, nimbu pani without sugar, coconut water, fruits like watermelon/cucumber)
 - [ ] Winter healthy foods in India (seasonal: carrots, amla, guava, oranges, peanuts, sweet potato)
 - [ ] Late-night craving swaps (namkeen → makhana, ice cream → curd + fruit, maggi → besan chilla)
