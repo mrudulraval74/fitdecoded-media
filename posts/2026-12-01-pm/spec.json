@@ -1,0 +1,21 @@
+{
+ "label": "SAVE THIS",
+ "headline": "6 PM *HUNGER* SWAPS",
+ "sub": "Same craving, better choice · keep it ready at home",
+ "photo": "FitDecoded_33.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "SKIP", "icon": "xmark", "items": [
+   ["1f36a", "Cream biscuits", "4-5 with chai", "", "sugar + maida"],
+   ["1f35f", "Chips / namkeen", "1 small pack", "", "lots of oil and salt"],
+   ["1f964", "Cold drink", "1 bottle", "", "liquid sugar"]
+  ]},
+  {"name": "EAT", "icon": "check", "items": [
+   ["1fad8", "Roasted chana", "1 small katori", "", "protein, keeps you full"],
+   ["1f37f", "Makhana", "roasted, light salt", "", "crunchy, less oil"],
+   ["1f95b", "Chaas", "1 glass", "", "cool, no added sugar"]
+  ]}
+ ],
+ "tip": "You eat what you see. Keep the better snack on the counter.",
+ "hold": 4.5
+}
