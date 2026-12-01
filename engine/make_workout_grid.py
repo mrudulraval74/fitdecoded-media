@@ -10,7 +10,11 @@ Spec:
  "dose": "3 SETS x 10-12 REPS EACH", "note": "Start light. Slow, controlled reps."
 }
 anim: curl | hammer | reverse | overhead | kickback | wrist     map: front | back
-muscles: biceps, triceps, forearms
+muscles: biceps, triceps, forearms (arm map) + full-body map regions: chest, shoulders, abs, quads, traps,
+         upper back, lats, rear delts, lower back, glutes, hamstrings, calves
+Instead of "anim", a move may give "clip": a licensed bundle clip (library/videos.json file name, looked up in
+engine/clips/ or downloaded from its release url). Clip cards show the clip in a white panel + the full-body map.
+Optional "loop": seconds of video (default 6).
 """
 import json, math, os, shutil, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFilter
@@ -144,6 +148,74 @@ def muscle_map(img, cx, top, s, view, muscles):
     d.text((cx - d.textlength(t, font=f) / 2, top + 88 * s), t, font=f, fill=(140, 150, 156))
 
 
+ARM_SET = {"biceps", "triceps", "forearms"}
+
+
+def body_map(img, cx, top, s, view, muscles):
+    """Full-body mini map (front or back view), worked regions in lime."""
+    d = ImageDraw.Draw(img)
+    P = lambda x, y: (cx + x * s, top + y * s)
+    col = lambda m: F.LIME if m in muscles else DIM
+    base = (52, 60, 66)
+    d.ellipse([*P(-7, 0), *P(7, 14)], fill=base)
+    d.polygon([P(-18, 17), P(18, 17), P(15, 60), P(-15, 60)], fill=base)  # torso base
+    for sd in (-1, 1):
+        d.ellipse([*P(sd * 20 - 6, 17), *P(sd * 20 + 6, 29)], fill=col("shoulders" if view == "front" else "rear delts"))
+        d.polygon([P(sd * 22, 29), P(sd * 28, 31), P(sd * 30, 48), P(sd * 24, 48)], fill=col("biceps" if view == "front" else "triceps"))
+        d.polygon([P(sd * 24, 50), P(sd * 30, 50), P(sd * 33, 70), P(sd * 28, 70)], fill=col("forearms"))
+        d.polygon([P(sd * 2, 66), P(sd * 14, 66), P(sd * 12, 96), P(sd * 4, 96)], fill=col("quads" if view == "front" else "hamstrings"))
+        d.polygon([P(sd * 4, 99), P(sd * 12, 99), P(sd * 10, 120), P(sd * 6, 120)], fill=col("calves") if view == "back" else base)
+    if view == "front":
+        for sd in (-1, 1):
+            d.polygon([P(sd * 2, 19), P(sd * 15, 19), P(sd * 14, 33), P(sd * 2, 35)], fill=col("chest"))
+        d.rounded_rectangle([*P(-8, 37), *P(8, 59)], radius=int(3 * s), fill=col("abs"))
+        d.polygon([P(-15, 60), P(15, 60), P(13, 66), P(-13, 66)], fill=base)
+    else:
+        d.polygon([P(-9, 16), P(9, 16), P(14, 21), P(-14, 21)], fill=col("traps"))
+        d.polygon([P(-13, 23), P(13, 23), P(9, 37), P(-9, 37)], fill=col("upper back"))
+        for sd in (-1, 1):
+            d.polygon([P(sd * 10, 38), P(sd * 16, 25), P(sd * 15, 50), P(sd * 7, 55)], fill=col("lats"))
+            d.ellipse([*P(sd * 7 - 7, 58), *P(sd * 7 + 7, 70)], fill=col("glutes"))
+        d.rounded_rectangle([*P(-6, 40), *P(6, 58)], radius=int(3 * s), fill=col("lower back"))
+    f = F.font("xbold", int(16 * s))
+    t = view.upper()
+    d.text((cx - d.textlength(t, font=f) / 2, top + 124 * s), t, font=f, fill=(140, 150, 156))
+
+
+def find_clip(name):
+    here = os.path.dirname(os.path.abspath(__file__))
+    local = os.path.join(here, "clips", os.path.basename(name))
+    if os.path.exists(name): return name
+    if os.path.exists(local): return local
+    vids = json.load(open(os.path.join(here, "..", "library", "videos.json")))
+    url = next(v["url"] for v in vids if v["file"] == os.path.basename(name))
+    os.makedirs(os.path.dirname(local), exist_ok=True)
+    subprocess.run(["curl", "-sL", "-o", local, url], check=True)
+    return local
+
+
+def load_clip_fit(name, w, h):
+    """Decode clip at FPS, whiten its background, crop to the figure's bounding box (all frames), fit in w x h."""
+    import numpy as np
+    path = find_clip(name)
+    pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                         "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip().split(",")
+    iw, ih = int(pr[0]), int(pr[1])
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", f"fps={FPS}", "-f", "rawvideo",
+                          "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+    arr = np.frombuffer(raw, np.uint8).reshape(-1, ih, iw, 3).copy()
+    white = (arr > 240).all(axis=3)
+    arr[white] = 255
+    ink = (~white).any(axis=0)
+    ys, xs = np.where(ink)
+    pad = 8
+    x0, x1 = max(0, xs.min() - pad), min(iw, xs.max() + pad)
+    y0, y1 = max(0, ys.min() - pad), min(ih, ys.max() + pad)
+    sc = min(w / (x1 - x0), h / (y1 - y0))
+    ow, oh = int((x1 - x0) * sc), int((y1 - y0) * sc)
+    return [Image.fromarray(a[y0:y1, x0:x1]).resize((ow, oh), Image.LANCZOS) for a in arr]
+
+
 def static_layer(spec):
     img = F.dark_canvas(W, H, None, "right").convert("RGBA")
     F.logo(img, 56, 46, 0.8)
@@ -164,7 +236,18 @@ def static_layer(spec):
             d.text((x + 82, ty), ln, font=fn, fill=F.WHITE); ty += 34
         if m.get("grip"):
             d.text((x + 82, ty + 2), m["grip"], font=fg, fill=F.LIME)
-        muscle_map(img, x + cw - 44, yy + ch - 118, 1.0, m["map"], m["muscles"])
+        if m.get("clip"):
+            d.rounded_rectangle([x + 12, yy + 112, x + cw - 12, yy + 306], radius=16, fill=(255, 255, 255, 255))
+            body_map(img, x + cw - 40, yy + 314, 0.6, m["map"], m["muscles"])
+            d = ImageDraw.Draw(img)
+            fm = F.font("xbold", 21)
+            ty = yy + 318
+            for mu in m["muscles"]:
+                d.text((x + 18, ty), "• " + mu.upper(), font=fm, fill=F.LIME); ty += 25
+        elif set(m["muscles"]) - ARM_SET:
+            body_map(img, x + cw - 44, yy + ch - 130, 0.85, m["map"], m["muscles"])
+        else:
+            muscle_map(img, x + cw - 44, yy + ch - 118, 1.0, m["map"], m["muscles"])
         cards.append((x, yy, cw, ch, m))
     fy = gy0 + 2 * ch + gap + 22
     d = ImageDraw.Draw(img)
@@ -180,9 +263,13 @@ def static_layer(spec):
     return img, cards
 
 
-def frame(static, cards, t):
+def frame(static, cards, t, clips=None):
     img = static.copy()
     for i, (x, y, cw, ch, m) in enumerate(cards):
+        if clips and clips.get(i):
+            fr = clips[i][int(t * FPS) % len(clips[i])]
+            img.paste(fr, (int(x + 12 + (cw - 24 - fr.width) / 2), int(y + 112 + (194 - fr.height) / 2)))
+            continue
         draw_move(img, m["anim"], x + cw * 0.36, y + ch - 24, 1.12 if m["anim"] != "overhead" else 0.98, t)
     return img.convert("RGB")
 
@@ -190,11 +277,12 @@ def frame(static, cards, t):
 def main(spec_path, out):
     spec = json.load(open(spec_path))
     static, cards = static_layer(spec)
+    clips = {i: load_clip_fit(c[4]["clip"], c[2] - 40, 182) for i, c in enumerate(cards) if c[4].get("clip")}
     tmp = tempfile.mkdtemp()
-    n = int(LOOP * LOOPS * FPS)
+    n = int(spec.get("loop", LOOP * LOOPS) * FPS)
     for i in range(n):
-        frame(static, cards, i / FPS).save(os.path.join(tmp, f"f{i:04d}.png"))
-    frame(static, cards, LOOP * 0.5).save(out + ".jpg", quality=92)
+        frame(static, cards, i / FPS, clips).save(os.path.join(tmp, f"f{i:04d}.png"))
+    frame(static, cards, LOOP * 0.5 if not clips else 1.5, clips).save(out + ".jpg", quality=92)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%04d.png"),
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-movflags", "+faststart", out + ".mp4"], check=True)
     shutil.rmtree(tmp)

@@ -1,0 +1,10 @@
+{"title": "6 MOVES FOR A *STRONG BACK*", "sub": "Dumbbells + band · home or gym",
+ "loop": 6.5,
+ "moves": [
+  {"name": "One-Arm DB Row", "grip": "Elbow to hip", "clip": "men__dumbbell-bent-over-row.mp4", "map": "back", "muscles": ["lats", "upper back"]},
+  {"name": "Band Row", "grip": "Pull to belly", "clip": "men__band-bent-over-row.mp4", "map": "back", "muscles": ["lats", "upper back"]},
+  {"name": "Reverse-Grip Row", "grip": "Palms forward", "clip": "men__dumbbell-reverse-grip-row.mp4", "map": "back", "muscles": ["lats", "upper back"]},
+  {"name": "Rear Delt Row", "grip": "Elbow out wide", "clip": "men__dumbbell-rear-delt-row.mp4", "map": "back", "muscles": ["rear delts", "upper back"]},
+  {"name": "Band Seated Row", "grip": "Sit tall", "clip": "men__band-seated-row.mp4", "map": "back", "muscles": ["upper back", "lats"]},
+  {"name": "Romanian Deadlift", "grip": "Hips back", "clip": "men__dumbbell-stiff-leg-deadlift.mp4", "map": "back", "muscles": ["lower back", "glutes", "hamstrings"]}],
+ "dose": "3 SETS x 10-12 REPS EACH", "note": "Start light. Flat back, slow reps. Rest ~60-90 sec."}

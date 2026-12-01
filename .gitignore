@@ -1,3 +1,4 @@
 engine/icons
 __pycache__/
 *.wav
+engine/clips/

@@ -1,0 +1,18 @@
+{"topic": "Workout series #4: 6 moves for a strong back", "keyword": "-", "page_offset": 1,
+ "slides": [
+  {"type": "list", "photo": "FitDecoded_15.jpg", "focus": [0.5, 0.4], "label": "HOW TO DO IT", "headline": "The *rows:*",
+   "items": [["dumbbell", "01 One-Arm DB Row", "Hand on bench, elbow to hip."],
+             ["arrows-up-down", "02 Band Row", "Hinge, flat back, pull to belly."],
+             ["hand", "03 Reverse-Grip Row", "Palms forward, elbows close."]]},
+  {"type": "list", "photo": "FitDecoded_42.jpg", "focus": [0.5, 0.35], "label": "HOW TO DO IT", "headline": "Upper + *lower back:*",
+   "items": [["arrows-left-right", "04 Rear Delt Row", "Elbow out wide, squeeze shoulders."],
+             ["chair", "05 Band Seated Row", "Sit tall, pull band to ribs."],
+             ["arrow-down", "06 Romanian Deadlift", "Hips back, soft knees, flat back."]]},
+  {"type": "truth", "photo": "FitDecoded_12.jpg",
+   "focus": ["Flat back on every rep", "Pull with elbows, not hands", "Add 1 rep or a little weight weekly"],
+   "truth": "A strong back comes from slow, controlled rows and lifting a bit more over time.",
+   "cta": "ROWS or DEADLIFTS? Tell me below"},
+  {"type": "follow", "photo": "FitDecoded_47.jpg", "focus": [0.5, 0.4], "headline": "Train *smarter*, not just harder.",
+   "perks": ["1 animated workout every week", "1 myth decoded every day", "Simple, safe tips"],
+   "send": "Send this to your friend who only trains chest"}
+ ]}
