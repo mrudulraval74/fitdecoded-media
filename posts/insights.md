@@ -57,6 +57,9 @@ Account: yesterday (11-30) 2,518 views (see anomaly), 356 reach, 410 non-followe
 - Slot A: myth Reel "GUR OR SUGAR?" (VERSUS, MYTH: gur is still sugar, ~20 kcal per tsp each). Rendered + pushed (posts/2026-12-01-am), but NOT published: the create_video_post call was blocked by the session's permission check. Topic stays [ ] until it goes live.
 - Slot B (6:22 PM): nutrition tips Reel (next in posts/nutrition.md). Not a major festival day.
 
+## Today (2026-12-02)
+- Slot B ~18:35 IST: winter hydration tips Reel published (18044587445849322, FB ✓), first tips Reel with Hindi VO + 3D (20 s, longer than the usual ~11 s because of the voice; watch views vs the ~180-210 tips average). Earlier Reels today: bajra vs wheat myth (08:50, Hindi VO trial) 186 views / 169 reach / 0 shares / 0 saves; flat glutes exercise (11:52, VO + 3D) 164 views / 154 reach / 0 shares / 0 saves (cached data, both < 12 h old).
+
 ## Best time (IST; lifetime reach per post; like with like, festivals excluded)
 | Time bucket | Reels | Avg reach | Carousels/images | Avg reach |
 |---|---|---|---|---|
