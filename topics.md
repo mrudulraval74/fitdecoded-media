@@ -16,7 +16,7 @@
 - [x] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA (2026-11-30)
 <!-- Added 2026-11-29 weekly review (trends: winter foods, wedding season, protein + fibre craze, New Year resolutions). Hook style in [brackets]. -->
 - [ ] Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
-- [ ] Bajra roti vs wheat roti in winter: which keeps you fuller? (both fine; bajra has a bit more fibre; portion + dal matter) [versus] — question CTA
+- [x] (2026-12-02) Bajra roti vs wheat roti in winter: which keeps you fuller? (both fine; bajra has a bit more fibre; portion + dal matter) [versus] — question CTA
 - [ ] Shaadi season and the scale keeps going up? (3 buffet rules: half plate sabzi/salad, 1 sweet, water between) [problem] — question CTA
 - [ ] Greek yogurt vs homemade dahi: worth the price? (~10 g vs ~3-4 g protein per 100 g; hung curd at home = budget greek) [versus] — question CTA
 - [ ] Peanuts and chikki make you fat? (calorie-dense, handful is fine) [mummy/desi belief] — question CTA
