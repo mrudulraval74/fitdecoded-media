@@ -31,6 +31,14 @@ Data (Nov 12–25): Reels 100–205 views each, ~90% non-followers; carousels 1�
 - Never post clips downloaded from other creators (e.g. Drive folder 1dQhb6Ss5-VM9P82DTZtNX6M2l_2qHHjz): ideas only. Music: only our own generated beat.
 - Owner's manual part (remind in the Monday daily update): reply to comments fast, comment on 10–15 bigger Indian fitness accounts daily, add a trending sound in the app when possible, look for collab partners (create_* actions accept `collaborators`).
 
+## Hindi voiceover + Hindi subtitles (owner request 2026-12-02: every Reel)
+Every Reel (exercise, myth, nutrition tips) gets a Hindi voiceover with Hindi subtitles burned in, using `engine/voiceover.py` (open Piper hi_IN voices, fetched once into engine/voices/, not committed; needs `pip install --break-system-packages piper-tts`). Trial: posts/2026-12-02-am.
+1. Before rendering, write `vo.json` in the post folder (format in the voiceover.py docstring): voice "rohan", speed 1.05, one line per scene, `t` = that scene's start time + 0.1. Text in **Devanagari** only (English words written in Devanagari: प्रोटीन, कैलोरी, डम्बल), short spoken Hindi like a friend, same facts as the screen (never new numbers). CTA line asks the one-word question and ends "कमेंट करो"; give it `"sub_y": 1260` on myth/tips Reels so it sits above the like/share icons.
+2. `python3 voiceover.py measure ../posts/DATE/vo.json` prints each line's length. Make every scene `dur` ≥ its line length + 0.4 s (lengthen scenes in spec.json; on exercise Reels shorten the line instead if it would make the Reel much longer than the playbook length). Then fix the `t` values to the new scene starts.
+3. Render the Reel to a scratch file, then `python3 voiceover.py mix /tmp/raw.mp4 ../posts/DATE/vo.json ../posts/DATE/reel.mp4` (keeps our generated beat quieter under the voice, exports at higher quality: CRF 17, 192k audio).
+4. In the contact sheet, check that the Hindi subtitles don't overlap other text or icons (move with `sub_y` / per-line `sub_y`; keep 1200-1560) and the Devanagari renders properly. Add "🔊 Hindi voiceover, sound on!" as a caption line before the save CTA.
+5. If voiceover.py fails, post the Reel without voice rather than skipping the post, and say "VO ✗ <reason>" in the notification.
+
 ## Pre-publish check (owner-approved 2026-11-29, every post, before execute_action) — overrides older caption rules
 Ideas adapted from github.com/Jakeschincariol/instagram-agent-skill (MIT). Do every step; fix and re-check until all pass.
 1. **3 hooks, pick 1.** Write 3 hook options for the cover/first frame and caption line 1, each in a different style from the bank below. Score each 1-5 on: names a real problem or belief the viewer has, specific (food/number/situation), ≤ 6 words on screen, curiosity (answer not given away). Use the highest total; write all 3 + scores in the post folder's `hooks.md`.

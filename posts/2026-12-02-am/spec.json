@@ -1,0 +1,91 @@
+{
+ "topic": "Bajra roti vs wheat roti in winter: which keeps you fuller?",
+ "keyword": "BAJRA",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "photo": "FitDecoded_28.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "WINTER QUESTION",
+   "headline": "BAJRA OR *WHEAT* ROTI?",
+   "sub": "Sardi mein kaunsi roti?"
+  },
+  {
+   "type": "reveal",
+   "dur": 3.6,
+   "photo": "FitDecoded_14.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "verdict": "MYTH",
+   "headline": "Bajra isn't *magic*.",
+   "sub": "Dono achhi hain"
+  },
+  {
+   "type": "explain",
+   "dur": 5.6,
+   "photo": "FitDecoded_23.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "ALMOST EQUAL",
+   "headline": "Calories are nearly *same*",
+   "stats": [
+    [
+     "wheat-awn",
+     "~360",
+     "kcal",
+     "100 g bajra atta"
+    ],
+    [
+     "wheat-awn",
+     "~340",
+     "kcal",
+     "100 g wheat atta"
+    ]
+   ],
+   "sub": "Bajra: thoda zyada fibre + iron"
+  },
+  {
+   "type": "list",
+   "dur": 5.6,
+   "photo": "FitDecoded_39.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "STAY FULL LONGER",
+   "items": [
+    [
+     "bowl-food",
+     "Add Dal Or Paneer",
+     "Protein keeps you full"
+    ],
+    [
+     "carrot",
+     "Half Plate Sabzi",
+     "More fibre, less hunger"
+    ],
+    [
+     "scale-balanced",
+     "Count Your Rotis",
+     "Portion matters most"
+    ]
+   ],
+   "sub": "Plate matters more than roti"
+  },
+  {
+   "type": "cta",
+   "dur": 5.4,
+   "head": "COMMENT YOUR PICK",
+   "tag": "BAJRA or WHEAT?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}
