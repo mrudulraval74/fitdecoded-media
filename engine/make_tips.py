@@ -22,7 +22,8 @@ Spec:
  "addons_title": "EASY ADD-ONS",             # optional strip of up to 3 [emoji, text, value]
  "addons": [["1f95b", "Milk, 1 glass", "~8g"], ...],
  "tip": "Aim for ~20-30g protein in each main meal.",
- "hold": 4.5                                  # optional: seconds the full list stays on screen at the end (default 3.0)
+ "hold": 4.5,                                 # optional: seconds the full list stays on screen at the end (default 3.0)
+ "hook": 1.6, "step": 0.75                    # optional: hook-frame and per-row reveal seconds (lengthen for a Hindi voiceover)
 }
 Emoji codes are Fluent 3D icons in engine/icons/<code>.webp (run setup.sh); e.g. 1f9c0 cheese,
 1f95a egg, 1f357 chicken leg, 1f41f fish, 1f963 bowl, 1f95b milk, 1f95c peanuts, 1fad8 beans,
@@ -208,7 +209,8 @@ def reel(s, out, cover_out, hook_t=1.6, step_t=0.75, hold_t=3.0, fade=0.25):
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1]))
     if "--reel" in sys.argv:
-        reel(spec, sys.argv[2], sys.argv[3], hold_t=float(spec.get("hold", 3.0)))
+        reel(spec, sys.argv[2], sys.argv[3], hook_t=float(spec.get("hook", 1.6)),
+             step_t=float(spec.get("step", 0.75)), hold_t=float(spec.get("hold", 3.0)))
     else:
         render(spec).save(sys.argv[2], quality=93)
         print("saved", sys.argv[2])

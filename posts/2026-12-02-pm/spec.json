@@ -1,0 +1,67 @@
+{
+ "label": "WINTER HYDRATION",
+ "headline": "NO THIRST? STILL SIP *WATER*",
+ "sub": "Winter air is dry \u00b7 6 easy ways to drink and eat more water",
+ "photo": "FitDecoded_32.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "SIP",
+   "icon": "glass-water",
+   "items": [
+    [
+     "2615",
+     "Warm water",
+     "1 glass on waking",
+     "",
+     "Easy to drink in the cold"
+    ],
+    [
+     "1f95b",
+     "Chaas",
+     "1 glass with lunch",
+     "",
+     "No added sugar"
+    ],
+    [
+     "1f963",
+     "Soup",
+     "dal or tomato, 1 bowl",
+     "",
+     "Warm and filling"
+    ]
+   ]
+  },
+  {
+   "name": "EAT",
+   "icon": "check",
+   "items": [
+    [
+     "1f952",
+     "Cucumber",
+     "in your salad",
+     "",
+     "~95% water"
+    ],
+    [
+     "1f34a",
+     "Orange",
+     "winter fruit, 1 a day",
+     "",
+     "Juicy and full of water"
+    ],
+    [
+     "1f345",
+     "Tomato",
+     "salad or sabzi",
+     "",
+     "Mostly water too"
+    ]
+   ]
+  }
+ ],
+ "tip": "Keep a bottle on your desk and sip through the day.",
+ "hook": 3.1,
+ "step": 3.1,
+ "hold": 4.5
+}
