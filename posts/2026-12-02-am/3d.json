@@ -1,0 +1,5 @@
+{"items":[
+ {"obj":"roti","t":0.0,"dur":3.0,"x":560,"y":140,"size":500,"motion":"fly"},
+ {"obj":"roti","t":6.6,"dur":5.6,"x":40,"y":1120,"size":360,"motion":"spin"},
+ {"obj":"bowl","t":12.2,"dur":5.6,"x":580,"y":1130,"size":440,"motion":"fly"}
+]}

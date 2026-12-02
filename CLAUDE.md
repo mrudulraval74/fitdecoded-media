@@ -39,6 +39,13 @@ Every Reel (exercise, myth, nutrition tips) gets a Hindi voiceover with Hindi su
 4. In the contact sheet, check that the Hindi subtitles don't overlap other text or icons (move with `sub_y` / per-line `sub_y`; keep 1200-1560) and the Devanagari renders properly. Add "🔊 Hindi voiceover, sound on!" as a caption line before the save CTA.
 5. If voiceover.py fails, post the Reel without voice rather than skipping the post, and say "VO ✗ <reason>" in the notification.
 
+## 3D motion objects (owner request 2026-12-02: every Reel)
+Real Three.js 3D objects (lime/black brand materials, soft shadow) fly in and spin on top of the Reel. Setup once per session: `sh engine/setup3d.sh` (Chrome + Playwright are preinstalled). Example: posts/2026-12-02-am/3d.json.
+1. Write `3d.json` in the post folder (format in `engine/add_3d.py` docstring): 2-3 items, each tied to one scene (`t` = scene start, `dur` = scene length). Objects: dumbbell, kettlebell, plate, shaker (protein/whey), roti, bowl (dal/curd/sabzi), apple (fruit), egg, text (short 3D word). Pick ones that match the scene (exercise Reels: dumbbell/kettlebell/plate on hook and outro; food Reels: roti/bowl/apple/egg/shaker). Hook item `motion: "fly"`, others "spin".
+2. Place on empty photo areas only, size 360-500: hook top-right (x ~560, y ~140); explain scenes bottom-left (x ~40, y ~1120) because HUD stats sit top-right; list scenes bottom-right (x ~580, y ~1130). Never cover headlines, stat cards, list rows, exercise clips, subtitles or CTA buttons.
+3. Order: render to /tmp/raw.mp4 → `python3 add_3d.py /tmp/raw.mp4 ../posts/DATE/3d.json /tmp/raw3d.mp4` → `python3 voiceover.py mix /tmp/raw3d.mp4 ../posts/DATE/vo.json ../posts/DATE/reel.mp4`. Check the contact sheet for overlap and move items if needed.
+4. If add_3d.py fails, continue without 3D (use /tmp/raw.mp4) and say "3D ✗ <reason>" in the notification.
+
 ## Pre-publish check (owner-approved 2026-11-29, every post, before execute_action) — overrides older caption rules
 Ideas adapted from github.com/Jakeschincariol/instagram-agent-skill (MIT). Do every step; fix and re-check until all pass.
 1. **3 hooks, pick 1.** Write 3 hook options for the cover/first frame and caption line 1, each in a different style from the bank below. Score each 1-5 on: names a real problem or belief the viewer has, specific (food/number/situation), ≤ 6 words on screen, curiosity (answer not given away). Use the highest total; write all 3 + scores in the post folder's `hooks.md`.

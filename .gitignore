@@ -3,3 +3,4 @@ __pycache__/
 *.wav
 engine/clips/
 engine/voices/
+engine/node_modules/
