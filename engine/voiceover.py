@@ -118,7 +118,7 @@ def mix(inp, spec, out):
     if spec.get("subs", True):
         ass = os.path.join(tmp, "s.ass")
         write_ass(lines, ass, int(spec.get("sub_y", 1500)))
-        vf += f",subtitles={ass}:fontsdir={FONT_DIR}"
+        vf += f",ass={ass}:fontsdir={FONT_DIR}:shaping=complex"   # complex = correct Devanagari matras
     has_a = b"audio" in subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type",
                                                  "-of", "csv=p=0", inp])
     mv = float(spec.get("music_vol", 0.22))

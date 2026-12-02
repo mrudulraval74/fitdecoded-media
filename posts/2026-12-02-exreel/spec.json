@@ -1,0 +1,86 @@
+{
+ "hook_photo": "FitDecoded_45.jpg",
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "label": "5 MOVES \u00b7 HOME + BAND",
+ "hook": "SIT ALL DAY, FLAT *GLUTES*?",
+ "hook_sub": "Desk job? Ghar pe fix karo. Save it!",
+ "outro_photo": "FitDecoded_22.jpg",
+ "save": "for your next leg day",
+ "pace": "fast",
+ "outro_t": 3.1,
+ "music": true,
+ "moves": [
+  {
+   "name": "Air *Squat*",
+   "clip": "men__squat.mp4",
+   "targets": [
+    "Glutes",
+    "Quads"
+   ],
+   "cues": [
+    "Feet shoulder-width, chest up",
+    "Sit back, knees follow toes"
+   ],
+   "reps": "12-15 reps"
+  },
+  {
+   "name": "Glute *Bridge*",
+   "clip": "men__rear-decline-bridge.mp4",
+   "targets": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Feet flat, close to hips",
+    "Squeeze glutes at the top"
+   ],
+   "reps": "15 reps"
+  },
+  {
+   "name": "Band *Side Kick*",
+   "clip": "men__band-hip-abduction.mp4",
+   "targets": [
+    "Side Glutes",
+    "Hips"
+   ],
+   "cues": [
+    "Hold support, stand tall",
+    "Leg out slow, no swinging"
+   ],
+   "reps": "12 each leg"
+  },
+  {
+   "name": "Band *Kickback*",
+   "clip": "men__band-standing-hip-extension.mp4",
+   "targets": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Lean slightly, core tight",
+    "Push back, squeeze, return slow"
+   ],
+   "reps": "12 each leg"
+  },
+  {
+   "name": "Forward *Lunge*",
+   "clip": "men__dumbbell-lunge.mp4",
+   "targets": [
+    "Glutes",
+    "Quads",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Dumbbells at sides, long step",
+    "Back knee just above floor"
+   ],
+   "reps": "10 each leg"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~45-60 sec between rounds",
+ "send": "Send this to your desk-job friend"
+}

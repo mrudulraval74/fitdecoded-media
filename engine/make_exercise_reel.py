@@ -259,6 +259,7 @@ def main(spec_path, out, cover_out):
     spec = json.load(open(spec_path))
     if spec.get("pace") == "fast":
         HOOK_T, MOVE_T, OUT_T = FAST
+    OUT_T = float(spec.get("outro_t", OUT_T))   # optional: longer outro so the voiceover CTA fits
     n = len(spec["moves"])
     wav = None
     if spec.get("music"):                 # opt-in: our own generated beat (no licensed music)
