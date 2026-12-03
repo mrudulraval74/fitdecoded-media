@@ -1,0 +1,91 @@
+{
+ "topic": "Gur (jaggery) is healthier than sugar?",
+ "keyword": "GUR",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.9,
+   "photo": "FitDecoded_37.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "WINTER QUESTION",
+   "headline": "GUR OR *SUGAR*?",
+   "sub": "Gur wali chai healthy hai kya?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.2,
+   "photo": "FitDecoded_44.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "verdict": "MYTH",
+   "headline": "Gur is still *sugar*.",
+   "sub": "Naam alag, kaam same"
+  },
+  {
+   "type": "explain",
+   "dur": 4.3,
+   "photo": "FitDecoded_46.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "SAME CALORIES",
+   "headline": "Spoon for spoon, almost *equal*",
+   "stats": [
+    [
+     "cubes",
+     "~20",
+     "kcal",
+     "1 tsp sugar"
+    ],
+    [
+     "jar",
+     "~20",
+     "kcal",
+     "1 tsp gur"
+    ]
+   ],
+   "sub": "Minerals hain, par bahut thode"
+  },
+  {
+   "type": "list",
+   "dur": 4.3,
+   "photo": "FitDecoded_11.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "DO THIS INSTEAD",
+   "items": [
+    [
+     "spoon",
+     "Use Less Of Either",
+     "Cut half a spoon per cup"
+    ],
+    [
+     "mug-hot",
+     "Count Gur Too",
+     "Gur chai still adds up"
+    ],
+    [
+     "apple-whole",
+     "Fruit For Cravings",
+     "Sweet tooth? Fruit first"
+    ]
+   ],
+   "sub": "Kam meetha, zyada fayda"
+  },
+  {
+   "type": "cta",
+   "dur": 3.9,
+   "head": "COMMENT YOUR PICK",
+   "tag": "GUR or SUGAR?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}

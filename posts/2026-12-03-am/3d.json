@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "obj": "text",
+   "text": "GUR?",
+   "t": 0.0,
+   "dur": 2.9,
+   "x": 560,
+   "y": 140,
+   "size": 460,
+   "motion": "fly"
+  },
+  {
+   "obj": "bowl",
+   "t": 5.1,
+   "dur": 4.3,
+   "x": 60,
+   "y": 250,
+   "size": 380,
+   "motion": "spin"
+  },
+  {
+   "obj": "apple",
+   "t": 9.4,
+   "dur": 4.3,
+   "x": 770,
+   "y": 1200,
+   "size": 320,
+   "motion": "spin"
+  }
+ ]
+}
