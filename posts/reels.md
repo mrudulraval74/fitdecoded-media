@@ -17,7 +17,7 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 <!-- Reordered 2026-11-29 (weekly review): chest (18 shares), glutes (6 comments) and legs (6 shares) led; shoulders weakest (152 reach, 0 shares) moved last. Keeps girl/men alternation (11-29 was men). -->
 - [x] 2026-11-30 Chest (girl) — CHEST
 - [x] 2026-12-02 Hips / glutes (men) — GLUTES
-- [ ] Legs / lower body at home (girl, Hips folder, clips not used on 11-28) — LEGS
+- [x] 2026-12-03 Legs / lower body at home (girl, Hips folder, clips not used on 11-28) — LEGS
 - [ ] Back (men) — BACK
 - [ ] Biceps + triceps (girl) — ARMS
 - [ ] Mix full body (men) — FULLBODY
