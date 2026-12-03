@@ -1,0 +1,67 @@
+{
+ "label": "WINTER FOODS",
+ "headline": "6 WINTER FOODS YOU'RE *SKIPPING*",
+ "sub": "Gajar is not just for halwa · eat these this season",
+ "photo": "FitDecoded_14.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "SABZI",
+   "icon": "carrot",
+   "items": [
+    [
+     "1f955",
+     "Gajar",
+     "raw in salad or sabzi",
+     "",
+     "Rich in vitamin A"
+    ],
+    [
+     "1f360",
+     "Shakarkandi",
+     "roasted or boiled",
+     "",
+     "Filling, with fibre"
+    ],
+    [
+     "1f96c",
+     "Palak, methi",
+     "sabzi or in roti",
+     "",
+     "Fibre + iron"
+    ]
+   ]
+  },
+  {
+   "name": "FRUIT & SNACK",
+   "icon": "apple-whole",
+   "items": [
+    [
+     "1f34a",
+     "Orange",
+     "1 a day, whole fruit",
+     "",
+     "Rich in vitamin C"
+    ],
+    [
+     "1f95c",
+     "Peanuts",
+     "1 small handful",
+     "",
+     "Protein + good fats"
+    ],
+    [
+     "1f34e",
+     "Apple",
+     "eat it with the peel",
+     "",
+     "Peel has the fibre"
+    ]
+   ]
+  }
+ ],
+ "tip": "Add 1 seasonal sabzi or fruit to every meal.",
+ "hook": 3.1,
+ "step": 3.5,
+ "hold": 4.5
+}
