@@ -22,7 +22,7 @@ Rules:
 - [x] 2026-12-02 SKIPPED (already covered by the 2026-11-25 chai carousel, never repeat) Chai time swaps (sugar → less sugar, biscuits → roasted chana, 4 cups → 2 cups)
 - [x] 2026-12-01 (as "6 PM hunger swaps", 3 rows x 2) 4 easy snack swaps (SKIP vs EAT) — start from posts/sample-tips2/spec.json (not before 2026-11-30: myth Reel 2026-11-26 covered namkeen/biscuits)
 - [x] 2026-12-02 (winter angle: SIP warm water/chaas/soup vs EAT cucumber/orange/tomato, Hindi VO + 3D) Hydration tips (water, chaas, nimbu pani without sugar, coconut water, fruits like watermelon/cucumber)
-- [ ] Winter healthy foods in India (seasonal: carrots, amla, guava, oranges, peanuts, sweet potato)
+- [x] 2026-12-03 (as "6 winter foods you're skipping": gajar, shakarkandi, palak-methi, orange, peanuts, apple; Hindi VO + 3D) Winter healthy foods in India (seasonal: carrots, amla, guava, oranges, peanuts, sweet potato)
 - [ ] Late-night craving swaps (namkeen → makhana, ice cream → curd + fruit, maggi → besan chilla)
 - [ ] Eating out smarter (tandoori vs butter, roti vs naan, dal vs dal makhani, chaas vs cold drink)
 - [ ] Wedding season eating tips (fill half plate salad/sabzi, pick 1 sweet, water between, walk after)

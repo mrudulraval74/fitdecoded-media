@@ -54,7 +54,8 @@ Account yesterday (12-02): 389 views, 309 reach, 339 non-follower views, 3 accou
 
 ## Plan for today (2026-12-03)
 - Slot A ~13:05 IST: myth Reel "GUR OR SUGAR?" (VERSUS 2/2 this week, MYTH, ~20 kcal per tsp each), Hindi VO + 3D. Published 17958896724333511, FB ✓, Threads not connected.
-- Slot B 6:22 PM: nutrition tips Reel (next in posts/nutrition.md). Not a major festival day.
+- Slot B ~18:33 IST: tips Reel "6 WINTER FOODS YOU'RE SKIPPING" (21.6 s, VO + 3D), published 17918812080473088, FB ✓, Threads not connected.
+- 18:30 check: today's Reels so far: leg-moves exercise Reel 129 views / 119 reach, gur-or-sugar myth Reel 136 / 124 (5.5 h old); 0 shares, 0 saves, 0 comments on both. Yesterday's 3 Reels sit at 153-187 views, also 0 shares/saves: saves and shares are stuck at zero since VO started (watch on 12-06).
 
 ## Best time (IST; lifetime reach per post; like with like, festivals excluded)
 | Time bucket | Reels | Avg reach | Carousels/images | Avg reach |
