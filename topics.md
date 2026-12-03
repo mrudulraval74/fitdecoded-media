@@ -15,7 +15,9 @@
 - [x] 2026-11-29 (A, myth Reel) Paneer is a complete protein source? (FACT, but ~20 g fat/100 g) — question CTA: PANEER or SOYA?
 - [x] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA (2026-11-30)
 <!-- Added 2026-11-29 weekly review (trends: winter foods, wedding season, protein + fibre craze, New Year resolutions). Hook style in [brackets]. -->
-- [ ] Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
+- [x] (2026-12-03) Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
+- [ ] Mummy says winter laddoo (methi/gond) is a must? (nutritious but ghee + gur add up; 1 small laddoo, not 3) [mummy/desi belief] — question CTA
+- [ ] Is your "healthy" breakfast full of sugar? (flavoured oats, muesli, packaged juice: read the label; plain oats + fruit) [mistake] — question CTA
 - [x] (2026-12-02) Bajra roti vs wheat roti in winter: which keeps you fuller? (both fine; bajra has a bit more fibre; portion + dal matter) [versus] — question CTA
 - [ ] Shaadi season and the scale keeps going up? (3 buffet rules: half plate sabzi/salad, 1 sweet, water between) [problem] — question CTA
 - [ ] Greek yogurt vs homemade dahi: worth the price? (~10 g vs ~3-4 g protein per 100 g; hung curd at home = budget greek) [versus] — question CTA
