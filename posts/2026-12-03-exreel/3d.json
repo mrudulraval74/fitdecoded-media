@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "obj": "dumbbell",
+   "t": 0.0,
+   "dur": 1.8,
+   "x": 560,
+   "y": 150,
+   "size": 460,
+   "motion": "fly"
+  },
+  {
+   "obj": "kettlebell",
+   "t": 15.8,
+   "dur": 3.5,
+   "x": 700,
+   "y": 110,
+   "size": 360,
+   "motion": "spin"
+  }
+ ]
+}

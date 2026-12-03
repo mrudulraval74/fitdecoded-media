@@ -1,0 +1,83 @@
+{
+ "hook_photo": "FitDecoded_02.jpg",
+ "focus": [
+  0.5,
+  0.3
+ ],
+ "label": "5 MOVES · HOME + BAND",
+ "hook": "STAIRS TIRE YOUR *LEGS*?",
+ "hook_sub": "Ghar pe strong legs banao. Save it!",
+ "outro_photo": "FitDecoded_18.jpg",
+ "save": "for your next leg day",
+ "pace": "fast",
+ "outro_t": 3.5,
+ "music": true,
+ "moves": [
+  {
+   "name": "Dumbbell *Squat*",
+   "clip": "girl__dumbbell-squat.mp4",
+   "targets": [
+    "Quads",
+    "Glutes"
+   ],
+   "cues": [
+    "Light dumbbells at sides",
+    "Sit back, knees follow toes"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Sumo *Squat*",
+   "clip": "girl__dumbbell-bar-grip-sumo-squat.mp4",
+   "targets": [
+    "Inner Thighs",
+    "Glutes",
+    "Quads"
+   ],
+   "cues": [
+    "Wide stance, toes out",
+    "Chest up, go down slow"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Band Leg *Extension*",
+   "clip": "girl__band-seated-leg-extension.mp4",
+   "targets": [
+    "Quads"
+   ],
+   "cues": [
+    "Sit tall, band at ankle",
+    "Straighten slow, lower slow"
+   ],
+   "reps": "12 each leg"
+  },
+  {
+   "name": "Band Leg *Curl*",
+   "clip": "girl__band-standing-leg-curl.mp4",
+   "targets": [
+    "Hamstrings"
+   ],
+   "cues": [
+    "Hold support, stand tall",
+    "Heel to glute, no swinging"
+   ],
+   "reps": "12 each leg"
+  },
+  {
+   "name": "Single-Leg *Calf Raise*",
+   "clip": "girl__dumbbell-single-leg-calf-raise.mp4",
+   "targets": [
+    "Calves"
+   ],
+   "cues": [
+    "Hold a wall for balance",
+    "Rise high, lower slow"
+   ],
+   "reps": "12 each leg"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~45-60 sec between rounds",
+ "send": "Send this to your stairs-hater friend"
+}
