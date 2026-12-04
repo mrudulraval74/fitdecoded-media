@@ -14,6 +14,15 @@
 - [x] 2026-11-27 (A, myth Reel) Sugar-free mithai is fat-free? (MYTH, calories from ghee + mawa) — keyword MITHAI (published as question CTA: KAJU KATLI or LADDOO?)
 - [x] 2026-11-29 (A, myth Reel) Paneer is a complete protein source? (FACT, but ~20 g fat/100 g) — question CTA: PANEER or SOYA?
 - [x] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA (2026-11-30)
+<!-- Added 2026-12-04 (owner asked for more exercise + trending content; trends: Japanese/interval walking, 75 Hard, HYROX, Pilates, mobility, cold plunge, run clubs). Hook style in [brackets]. -->
+- [x] (2026-12-04) 10K steps or Japanese walking? (FACT: 3 min fast / 3 min slow x 5 rounds builds more fitness than one easy pace; steps still count) [versus] — question CTA
+- [ ] 75 Hard: two workouts a day = faster results? (MYTH for beginners: recovery + consistency win; 1 good session + steps) [myth question] — question CTA
+- [ ] Stop doing 100 crunches for belly fat (spot reduction is a myth; plank, dead bug, food + steps) [mistake] — question CTA
+- [ ] Pilates or weights for women? (both build strength; weights for bone + muscle, pilates for control; mix) [versus] — question CTA
+- [ ] Stiff back after sitting all day? 5-min mobility routine (cat-cow, hip flexor stretch, thoracic twist) [problem] — question CTA
+- [ ] Ice bath after gym builds more muscle? (MYTH: right after lifting it may slow muscle gains; sleep + protein first) [myth question] — question CTA
+- [ ] HYROX-style home workout: 4 moves, no machines (squat, lunges, burpees, carry with water bottles) [list promise] — question CTA
+- [ ] Start running from zero? Walk-run plan (1 min jog, 2 min walk; run club tips) [problem] — question CTA
 <!-- Added 2026-11-29 weekly review (trends: winter foods, wedding season, protein + fibre craze, New Year resolutions). Hook style in [brackets]. -->
 - [x] (2026-12-03) Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
 - [ ] Mummy says winter laddoo (methi/gond) is a must? (nutritious but ghee + gur add up; 1 small laddoo, not 3) [mummy/desi belief] — question CTA
