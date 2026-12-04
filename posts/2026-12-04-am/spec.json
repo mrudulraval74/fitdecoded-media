@@ -1,0 +1,91 @@
+{
+ "topic": "10K steps or Japanese walking?",
+ "keyword": "WALK",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.9,
+   "photo": "FitDecoded_19.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "TRENDING WALK",
+   "headline": "STEPS OR *JAPANESE* WALKING?",
+   "sub": "Japanese walking kya hai?"
+  },
+  {
+   "type": "reveal",
+   "dur": 3.0,
+   "photo": "FitDecoded_16.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "verdict": "FACT",
+   "headline": "Fast-slow intervals *win*.",
+   "sub": "Same walk, zyada fitness"
+  },
+  {
+   "type": "explain",
+   "dur": 4.1,
+   "photo": "FitDecoded_08.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "THE METHOD",
+   "headline": "Switch every *3 min*",
+   "stats": [
+    [
+     "person-running",
+     "3",
+     "min",
+     "fast walk"
+    ],
+    [
+     "person-walking",
+     "3",
+     "min",
+     "slow walk"
+    ]
+   ],
+   "sub": "5 rounds, ~30 minute"
+  },
+  {
+   "type": "list",
+   "dur": 3.9,
+   "photo": "FitDecoded_34.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "TRY IT THIS WEEK",
+   "items": [
+    [
+     "stopwatch",
+     "5 Rounds",
+     "~30 min, 4 days a week"
+    ],
+    [
+     "person-running",
+     "Fast = Puffing",
+     "Can talk, can't sing"
+    ],
+    [
+     "shoe-prints",
+     "Steps Still Count",
+     "Keep moving all day"
+    ]
+   ],
+   "sub": "Aaj shaam se shuru karo"
+  },
+  {
+   "type": "cta",
+   "dur": 4.1,
+   "head": "COMMENT YOUR PICK",
+   "tag": "STEPS or INTERVALS?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}
