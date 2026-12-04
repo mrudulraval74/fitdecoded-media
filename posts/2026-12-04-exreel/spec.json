@@ -1,0 +1,87 @@
+{
+ "hook_photo": "FitDecoded_42.jpg",
+ "focus": [
+  0.5,
+  0.3
+ ],
+ "label": "5 MOVES · BACK DAY",
+ "hook": "HUNCHED AT YOUR *DESK*?",
+ "hook_sub": "Strong back, seedhi body. Save it!",
+ "outro_photo": "FitDecoded_15.jpg",
+ "save": "for your next back day",
+ "pace": "fast",
+ "outro_t": 3.5,
+ "music": true,
+ "moves": [
+  {
+   "name": "Kneeling Band *Pulldown*",
+   "clip": "men__band-kneeling-one-arm-pulldown.mp4",
+   "targets": [
+    "Lats",
+    "Biceps"
+   ],
+   "cues": [
+    "Band tied high, kneel tall",
+    "Pull elbow down to ribs"
+   ],
+   "reps": "12 each arm"
+  },
+  {
+   "name": "Band Seated *Row*",
+   "clip": "men__band-straight-back-seated-row.mp4",
+   "targets": [
+    "Mid Back",
+    "Lats"
+   ],
+   "cues": [
+    "Sit tall, band round feet",
+    "Squeeze shoulder blades"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Dumbbell *Deadlift*",
+   "clip": "men__dumbbell-deadlift.mp4",
+   "targets": [
+    "Lower Back",
+    "Glutes",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Flat back, hips go back",
+    "Dumbbells close to legs"
+   ],
+   "reps": "10 reps"
+  },
+  {
+   "name": "Dumbbell *Row*",
+   "clip": "men__dumbbell-palm-rotational-bent-over-row.mp4",
+   "targets": [
+    "Lats",
+    "Mid Back"
+   ],
+   "cues": [
+    "Hinge forward, flat back",
+    "Pull to belly, lower slow"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Chair Inverted *Row*",
+   "clip": "men__inverted-row-between-chairs.mp4",
+   "targets": [
+    "Lats",
+    "Mid Back",
+    "Biceps"
+   ],
+   "cues": [
+    "2 sturdy chairs + strong rod",
+    "Body straight, chest to rod"
+   ],
+   "reps": "8 reps"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~45-60 sec between rounds",
+ "send": "Send this to your desk-job friend"
+}
