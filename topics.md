@@ -16,7 +16,7 @@
 - [x] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA (2026-11-30)
 <!-- Added 2026-12-04 (owner asked for more exercise + trending content; trends: Japanese/interval walking, 75 Hard, HYROX, Pilates, mobility, cold plunge, run clubs). Hook style in [brackets]. -->
 - [x] (2026-12-04) 10K steps or Japanese walking? (FACT: 3 min fast / 3 min slow x 5 rounds builds more fitness than one easy pace; steps still count) [versus] — question CTA
-- [ ] 75 Hard: two workouts a day = faster results? (MYTH for beginners: recovery + consistency win; 1 good session + steps) [myth question] — question CTA
+- [x] (2026-12-05) 75 Hard: two workouts a day = faster results? (MYTH for beginners: recovery + consistency win; 1 good session + steps) [myth question] — question CTA
 - [ ] Stop doing 100 crunches for belly fat (spot reduction is a myth; plank, dead bug, food + steps) [mistake] — question CTA
 - [ ] Pilates or weights for women? (both build strength; weights for bone + muscle, pilates for control; mix) [versus] — question CTA
 - [ ] Stiff back after sitting all day? 5-min mobility routine (cat-cow, hip flexor stretch, thoracic twist) [problem] — question CTA
