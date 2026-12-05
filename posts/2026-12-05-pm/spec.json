@@ -1,0 +1,67 @@
+{
+ "label": "WEEKEND SAVE",
+ "headline": "EATING OUT? ORDER *THIS* INSTEAD",
+ "sub": "Same restaurant, smarter plate · no need to skip dinner out",
+ "photo": "FitDecoded_28.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "SKIP",
+   "icon": "xmark",
+   "items": [
+    [
+     "1f9c8",
+     "Butter naan",
+     "maida + extra butter",
+     "",
+     "heavy, fills you less"
+    ],
+    [
+     "1f35b",
+     "Butter chicken",
+     "or paneer makhani",
+     "",
+     "cream + butter gravy"
+    ],
+    [
+     "1f964",
+     "Cold drink",
+     "1 bottle",
+     "",
+     "liquid sugar"
+    ]
+   ]
+  },
+  {
+   "name": "PICK",
+   "icon": "check",
+   "items": [
+    [
+     "1fad3",
+     "Tandoori roti",
+     "ask: no butter",
+     "",
+     "lighter, still filling"
+    ],
+    [
+     "1f357",
+     "Tikka",
+     "chicken or paneer",
+     "",
+     "grilled, more protein"
+    ],
+    [
+     "1f95b",
+     "Chaas",
+     "1 glass",
+     "",
+     "cool, no added sugar"
+    ]
+   ]
+  }
+ ],
+ "tip": "Order a salad first and share the dessert.",
+ "hook": 3.4,
+ "step": 3.6,
+ "hold": 4.5
+}
