@@ -23,8 +23,8 @@ Rules:
 - [x] 2026-12-01 (as "6 PM hunger swaps", 3 rows x 2) 4 easy snack swaps (SKIP vs EAT) — start from posts/sample-tips2/spec.json (not before 2026-11-30: myth Reel 2026-11-26 covered namkeen/biscuits)
 - [x] 2026-12-02 (winter angle: SIP warm water/chaas/soup vs EAT cucumber/orange/tomato, Hindi VO + 3D) Hydration tips (water, chaas, nimbu pani without sugar, coconut water, fruits like watermelon/cucumber)
 - [x] 2026-12-03 (as "6 winter foods you're skipping": gajar, shakarkandi, palak-methi, orange, peanuts, apple; Hindi VO + 3D) Winter healthy foods in India (seasonal: carrots, amla, guava, oranges, peanuts, sweet potato)
-- [ ] Late-night craving swaps (namkeen → makhana, ice cream → curd + fruit, maggi → besan chilla)
-- [ ] Eating out smarter (tandoori vs butter, roti vs naan, dal vs dal makhani, chaas vs cold drink)
+- [ ] Late-night craving swaps (ice cream → curd + fruit, maggi → besan chilla; avoid makhana/namkeen rows, already in the 2026-12-01 6 PM swaps Reel)
+- [x] 2026-12-05 (as "Eating out? Order this instead": SKIP butter naan/butter chicken/cold drink vs PICK tandoori roti/tikka/chaas, Hindi VO + 3D) Eating out smarter (tandoori vs butter, roti vs naan, dal vs dal makhani, chaas vs cold drink)
 - [ ] Wedding season eating tips (fill half plate salad/sabzi, pick 1 sweet, water between, walk after)
 - [ ] Healthy fats in Indian food (nuts, seeds, ghee in small amounts, mustard oil, peanuts) — no claims
 - [ ] Office lunch box ideas (rajma-rice, paneer roll, egg bhurji + roti, curd rice + sprouts)

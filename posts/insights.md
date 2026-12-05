@@ -53,7 +53,8 @@ Account yesterday (12-04): 401 views, 204 reach, 145 non-follower views, 2 accou
 
 ## Plan for today (2026-12-05)
 - Slot A 12:57 IST: myth Reel "2 WORKOUTS A DAY = FASTER?" (MYTH, 18.4 s, Hindi VO + 3D). Published 18042374600849098, FB ✓, Threads not connected.
-- Slot B 18:22: tips Reel (posts/nutrition.md).
+- Slot B 18:40 IST: tips Reel "EATING OUT? ORDER THIS INSTEAD" (SKIP vs PICK, 22.3 s, Hindi VO + 3D). Published 18115270979605592, FB ✓, Threads not connected.
+- 18:35 check (Windsor cache): today's arms Reel 36 views / 31 reach, 75 Hard myth Reel 21 / 13 (both 0 shares, 0 saves, still young). Yesterday's Japanese walking Reel is at 207 views / 178 reach, 1 share. Also a non-agent motivational IMAGE post went out 12-04 21:08 IST (65 views / 51 reach).
 
 ## Best time (IST; Reels Nov 21 – Dec 4, lifetime reach; carousels from the 12-04 table)
 | Time bucket | Reels | Avg reach | Carousels/images | Avg reach |
