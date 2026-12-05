@@ -1,0 +1,91 @@
+{
+ "topic": "75 Hard: two workouts a day = faster results?",
+ "keyword": "REST",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.4,
+   "photo": "FitDecoded_36.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "75 HARD TREND",
+   "headline": "2 WORKOUTS A DAY = *FASTER*?",
+   "sub": "Double workout, double result?"
+  },
+  {
+   "type": "reveal",
+   "dur": 3.2,
+   "photo": "FitDecoded_40.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "verdict": "MYTH",
+   "headline": "Recovery builds the *results*.",
+   "sub": "Zyada nahi, regular karo"
+  },
+  {
+   "type": "explain",
+   "dur": 4.4,
+   "photo": "FitDecoded_26.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "WHY REST WINS",
+   "headline": "Grow while you *rest*",
+   "stats": [
+    [
+     "bed",
+     "7-9",
+     "hrs",
+     "sleep"
+    ],
+    [
+     "calendar-check",
+     "2-4",
+     "days",
+     "strength / week"
+    ]
+   ],
+   "sub": "Neend bhi workout ka part hai"
+  },
+  {
+   "type": "list",
+   "dur": 4.0,
+   "photo": "FitDecoded_12.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "BEGINNER PLAN",
+   "items": [
+    [
+     "dumbbell",
+     "1 Good Session",
+     "~45 min, 3-4 days a week"
+    ],
+    [
+     "person-walking",
+     "Daily Steps",
+     "Walk on rest days"
+    ],
+    [
+     "bed",
+     "Sleep 7+ Hours",
+     "Recovery = results"
+    ]
+   ],
+   "sub": "Simple plan, roz follow karo"
+  },
+  {
+   "type": "cta",
+   "dur": 3.4,
+   "head": "COMMENT YOUR PICK",
+   "tag": "1 WORKOUT or 2?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}

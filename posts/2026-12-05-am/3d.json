@@ -1,0 +1,23 @@
+{
+ "items": [
+  {
+   "obj": "dumbbell",
+   "t": 0.0,
+   "dur": 3.4,
+   "x": 560,
+   "y": 140,
+   "size": 460,
+   "motion": "fly"
+  },
+  {
+   "obj": "text",
+   "text": "REST",
+   "t": 11.0,
+   "dur": 4.0,
+   "x": 580,
+   "y": 1130,
+   "size": 400,
+   "motion": "spin"
+  }
+ ]
+}
