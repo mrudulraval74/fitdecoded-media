@@ -1,0 +1,22 @@
+{
+ "hook_photo": "FitDecoded_01.jpg",
+ "focus": [0.55, 0.3],
+ "label": "5 MOVES · ARM DAY",
+ "hook": "SABZI BAGS FEEL *HEAVY*?",
+ "hook_sub": "Strong arms, ghar pe hi. Save it!",
+ "outro_photo": "FitDecoded_50.jpg",
+ "save": "for your next arm day",
+ "pace": "fast",
+ "outro_t": 3.5,
+ "music": true,
+ "moves": [
+  {"name": "Dumbbell *Curl*", "clip": "girl__dumbbell-biceps-curl.mp4", "targets": ["Biceps", "Forearms"], "cues": ["Elbows close to body", "Lift up, lower slow"], "reps": "12 reps"},
+  {"name": "Cross-Body *Hammer* Curl", "clip": "girl__dumbbell-cross-body-hammer-curl.mp4", "targets": ["Biceps", "Forearms"], "cues": ["Thumbs up grip", "Curl to opposite chest"], "reps": "10 each arm"},
+  {"name": "Overhead *Extension*", "clip": "girl__dumbbell-seated-triceps-extension.mp4", "targets": ["Triceps"], "cues": ["Sit tall, core tight", "Elbows point up"], "reps": "12 reps"},
+  {"name": "Dumbbell *Kickback*", "clip": "girl__dumbbell-kickback.mp4", "targets": ["Triceps"], "cues": ["Flat back, elbow high", "Straighten arm back"], "reps": "12 each arm"},
+  {"name": "Bench *Dips*", "clip": "girl__bench-dips.mp4", "targets": ["Triceps", "Chest", "Shoulders"], "cues": ["Use a sturdy chair or bed", "Bend elbows, push up"], "reps": "8 reps"}
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~45-60 sec between rounds",
+ "send": "Send this to your gym buddy"
+}
