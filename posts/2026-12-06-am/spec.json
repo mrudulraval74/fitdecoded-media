@@ -1,0 +1,91 @@
+{
+ "topic": "100 crunches a day burn belly fat? (spot reduction myth)",
+ "keyword": "CORE",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.7,
+   "photo": "FitDecoded_29.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "BELLY FAT MYTH",
+   "headline": "100 CRUNCHES, STILL *BELLY*?",
+   "sub": "Roz crunches, phir bhi pet?"
+  },
+  {
+   "type": "reveal",
+   "dur": 3.5,
+   "photo": "FitDecoded_48.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "verdict": "MYTH",
+   "headline": "You can't burn fat from *one spot*.",
+   "sub": "Pet ki fat alag se nahi jaati"
+  },
+  {
+   "type": "explain",
+   "dur": 4.3,
+   "photo": "FitDecoded_14.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "WHAT WORKS",
+   "headline": "Fat drops from the *whole body*",
+   "stats": [
+    [
+     "person-walking",
+     "~7K+",
+     "steps",
+     "a day"
+    ],
+    [
+     "dumbbell",
+     "2-3",
+     "days",
+     "strength / week"
+    ]
+   ],
+   "sub": "Khana + steps + strength"
+  },
+  {
+   "type": "list",
+   "dur": 3.8,
+   "photo": "FitDecoded_21.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "label": "DO THIS INSTEAD",
+   "items": [
+    [
+     "utensils",
+     "Fix Your Plate",
+     "Dal, sabzi, less fried"
+    ],
+    [
+     "person-walking",
+     "Walk Daily",
+     "Steps burn fat everywhere"
+    ],
+    [
+     "shield-halved",
+     "Plank + Dead Bug",
+     "Strong core, safe back"
+    ]
+   ],
+   "sub": "Crunches kam, plank zyada"
+  },
+  {
+   "type": "cta",
+   "dur": 3.4,
+   "head": "COMMENT YOUR PICK",
+   "tag": "PLANK or CRUNCHES?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}
