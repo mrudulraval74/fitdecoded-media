@@ -14,6 +14,20 @@
 - [x] 2026-11-27 (A, myth Reel) Sugar-free mithai is fat-free? (MYTH, calories from ghee + mawa) — keyword MITHAI (published as question CTA: KAJU KATLI or LADDOO?)
 - [x] 2026-11-29 (A, myth Reel) Paneer is a complete protein source? (FACT, but ~20 g fat/100 g) — question CTA: PANEER or SOYA?
 - [x] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA (2026-11-30)
+<!-- Added 2026-12-06 weekly review (winners: trending exercise comparisons + Indian-food versus; trends: Japanese walking, incline walking, zone 2, HYROX, wedding season, winter, New Year prep; no major festival Dec 7-20). Hook style in [brackets]. Keep myth Reels ≤ 16 s. -->
+- [ ] Incline walk or running for fat loss? (both work; incline walk is easier on joints, running burns more per minute; pick the one you'll repeat) [versus] — question CTA
+- [ ] Zone 2 cardio = just a slow walk? (MYTH: breathing a bit harder but can still talk in full sentences; brisk walk, easy cycle) [myth question] — question CTA
+- [ ] Skipping rope or running: which is better at home? (both great cardio; rope fits a small room, start with 30 s rounds) [versus] — question CTA
+- [ ] 10-min walk after meals really helps? (FACT: a short walk after eating can help lower the after-meal blood sugar rise; easy habit after lunch/dinner) [myth question] — question CTA
+- [ ] Neck stiff from phone all day? 4 moves (chin tuck, wall angel, doorway stretch, band pull-apart) [problem] — question CTA
+- [ ] Knees hurt when you squat? 3 form fixes (knees follow toes, sit back, smaller range first; pain that stays = see a physio) [problem] — question CTA
+- [ ] Makhana or peanuts: better evening snack? (makhana = big bowl, fewer calories; peanuts = more protein but calorie-dense, 1 handful) [versus] — question CTA
+- [ ] Masala oats or poha: which breakfast is healthier? (packet masala oats = salt + flavour; poha with peas + peanuts + curd works well) [versus] — question CTA
+- [ ] Brown rice or white rice for weight loss? (brown has more fibre, calories almost the same; katori size + dal matter more) [versus] — question CTA
+- [ ] Ghee or butter: which is healthier? (both mostly fat, similar calories per spoon; 1-2 tsp a meal is the real rule) [versus] — question CTA
+- [ ] Nimbu pani or sports drink after the gym? (for a normal 1-hour workout, water or nimbu pani is enough) [versus] — question CTA
+- [ ] Sabudana khichdi is a light fasting food? (MYTH: mostly starch + oil; add peanuts, curd, smaller plate) [myth question] — question CTA
+- [ ] Atta noodles healthier than Maggi? (read the label: similar calories, maida often still in; add veg + egg/paneer) [versus] — question CTA
 <!-- Added 2026-12-04 (owner asked for more exercise + trending content; trends: Japanese/interval walking, 75 Hard, HYROX, Pilates, mobility, cold plunge, run clubs). Hook style in [brackets]. -->
 - [x] (2026-12-04) 10K steps or Japanese walking? (FACT: 3 min fast / 3 min slow x 5 rounds builds more fitness than one easy pace; steps still count) [versus] — question CTA
 - [x] (2026-12-05) 75 Hard: two workouts a day = faster results? (MYTH for beginners: recovery + consistency win; 1 good session + steps) [myth question] — question CTA
