@@ -7,8 +7,8 @@
 | Account views without the odd spike day (11-30 / 11-29) | 2,362 | 2,398 (-1.5%) |
 | Account reach | 1,988 | 2,374 (-16%) |
 | Reels posted | 17 | 14 |
-| Avg Reel views / reach (≥ 2 days old) | ~162 / ~140 | ~190 / ~167 |
-| Avg Reel shares / saves / comments | 0.9 / 0.1 / 0.7 | 2.7 / 0.3 / 1.6 |
+| Avg Reel views / reach (11-30..12-04, 12 Reels) | ~166 / ~145 | ~190 / ~167 |
+| Avg Reel shares / saves / comments | 1.0 / 0.1 / 0.7 | 2.7 / 0.3 / 1.6 |
 | Followers | 517 (0 organic follows) | 7 → 863 (unexplained jump) |
 - Worked: trending exercise + versus myth Reels ("10K steps or Japanese walking?" 1.12x, "Bajra or wheat?" 1.08x); short tips Reels before 12-02 (balanced thali 1.09x); winter-foods list got the most sends (6 shares, 51 per 1k reach).
 - Flopped: 5-move exercise Reels (127 reach, 0 shares); 20-22 s tips Reels with 4.5 s hold (~125 reach, saves did not rise); 12-05/12-06 morning Reels (24-37 reach so far).
