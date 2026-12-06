@@ -55,6 +55,7 @@ Median Reel reach (last 14 reliable) ~163. Account yesterday (12-05): 258 views,
 ## Plan for today (2026-12-06)
 - Slot A 12:57 IST: myth Reel "100 CRUNCHES, STILL BELLY?" (MYTH, problem hook, 18.7 s, Hindi VO + 3D). Published 18039136220890644, FB ✓, Threads not connected.
 - Slot B 18:22: tips Reel from posts/nutrition.md (no major festival today).
+- Slot B 18:26 update (Windsor cache ~5 h old): today's exercise Reel (full body at home) 48 views / 35 reach / 0 shares / 0 saves; myth Reel (100 crunches) 45 views / 35 reach / 0 shares / 0 saves. Yesterday's eating-out tips Reel now 129 views / 107 reach, 0 shares. Posted late-night craving swaps (tips Reel).
 
 ## Best time (IST; Reels Nov 21 – Dec 4, unchanged 12-06 because the newest data is stale, lifetime reach; carousels from the 12-04 table)
 | Time bucket | Reels | Avg reach | Carousels/images | Avg reach |
