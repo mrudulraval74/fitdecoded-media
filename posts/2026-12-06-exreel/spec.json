@@ -1,0 +1,88 @@
+{
+ "hook_photo": "FitDecoded_31.jpg",
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "label": "5 MOVES · FULL BODY",
+ "hook": "NO TIME FOR *GYM*?",
+ "hook_sub": "Full body, ghar pe, ~15 min. Save it!",
+ "outro_photo": "FitDecoded_18.jpg",
+ "save": "for your next busy day",
+ "pace": "fast",
+ "outro_t": 3.5,
+ "music": true,
+ "moves": [
+  {
+   "name": "Jumping *Jack*",
+   "clip": "men__jumping-jack.mp4",
+   "targets": [
+    "Full body",
+    "Heart"
+   ],
+   "cues": [
+    "Land soft on toes",
+    "Arms up, legs out"
+   ],
+   "reps": "30 sec"
+  },
+  {
+   "name": "Goblet *Squat*",
+   "clip": "men__dumbbell-goblet-squat.mp4",
+   "targets": [
+    "Quads",
+    "Glutes",
+    "Core"
+   ],
+   "cues": [
+    "Hold dumbbell at chest",
+    "Knees follow toes"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Kettlebell *Deadlift*",
+   "clip": "men__kettlebell-deadlift.mp4",
+   "targets": [
+    "Glutes",
+    "Hamstrings",
+    "Back"
+   ],
+   "cues": [
+    "Push hips back",
+    "Flat back, stand tall"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Deep *Push-Up*",
+   "clip": "men__deep-push-ups.mp4",
+   "targets": [
+    "Chest",
+    "Triceps",
+    "Shoulders"
+   ],
+   "cues": [
+    "Hands on dumbbells",
+    "Easier: knees down"
+   ],
+   "reps": "8 reps"
+  },
+  {
+   "name": "*Burpee*",
+   "clip": "men__burpee.mp4",
+   "targets": [
+    "Full body",
+    "Heart"
+   ],
+   "cues": [
+    "Hands down, step back",
+    "Stand up, small jump"
+   ],
+   "reps": "6 reps"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~45-60 sec between rounds",
+ "send": "Send this to your always-busy friend"
+}
