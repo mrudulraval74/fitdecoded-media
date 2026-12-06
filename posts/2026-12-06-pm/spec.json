@@ -1,0 +1,23 @@
+{
+ "label": "NIGHT SAVE",
+ "headline": "11 PM *CRAVING*? EAT THIS INSTEAD",
+ "sub": "Hungry late at night? Swap, don't starve",
+ "photo": "FitDecoded_25.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "SKIP", "icon": "xmark", "items": [
+   ["1f368", "Ice cream tub", "straight from the freezer", "", "sugar + fat, late"],
+   ["1f35c", "Midnight Maggi", "2 packets", "", "maida + lots of salt"],
+   ["1f36a", "Biscuits", "half a packet", "", "hard to stop at 2"]
+  ]},
+  {"name": "PICK", "icon": "check", "items": [
+   ["1f963", "Curd + fruit", "1 small katori", "", "sweet, creamy, protein"],
+   ["1f95e", "Besan chilla", "1 small, less oil", "", "warm and filling"],
+   ["1f95b", "Warm milk", "1 glass, no sugar", "", "light, some protein"]
+  ]}
+ ],
+ "tip": "Hungry every night? Make dinner fuller with dal + sabzi.",
+ "hook": 3.4,
+ "step": 3.6,
+ "hold": 4.5
+}
