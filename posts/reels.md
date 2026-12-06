@@ -20,7 +20,7 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 - [x] 2026-12-03 Legs / lower body at home (girl, Hips folder, clips not used on 11-28) — LEGS
 - [x] 2026-12-04 Back (men) — BACK
 - [x] 2026-12-05 Biceps + triceps (girl) — ARMS
-- [ ] Mix full body (men) — FULLBODY
+- [x] 2026-12-06 Mix full body (men) — FULLBODY
 - [ ] Abs (girl) — CORE
 - [ ] Calves + cardio finisher (men) — CARDIO
 - [ ] Mix full body (girl) — FULLBODY
