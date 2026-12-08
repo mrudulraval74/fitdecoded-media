@@ -1,0 +1,22 @@
+{
+ "label": "SHAADI SEASON",
+ "headline": "SHAADI *BUFFET*? EAT LIKE THIS",
+ "sub": "Enjoy the wedding, skip the overload",
+ "photo": "FitDecoded_04.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "SKIP", "icon": "xmark", "items": [
+   ["1f35f", "Fried starters", "plate after plate", "", "fills you with oil"],
+   ["1f370", "Every dessert", "jamun + halwa + kulfi", "", "sugar adds up fast"],
+   ["1f964", "Sugary mocktails", "glass after glass", "", "liquid sugar"]
+  ]},
+  {"name": "DO", "icon": "check", "items": [
+   ["1f957", "Salad + sabzi first", "fill half your plate", "", "then dal, roti, rice"],
+   ["1f36e", "Pick 1 sweet", "small bowl, enjoy it", "", "no guilt needed"],
+   ["1f4a7", "Water in between", "sip between dishes", "", "slows you down"]
+  ]}
+ ],
+ "tip": "After dinner, walk or dance 15 min. Enjoy the shaadi!",
+ "hook": 2.4,
+ "step": 1.2
+}
