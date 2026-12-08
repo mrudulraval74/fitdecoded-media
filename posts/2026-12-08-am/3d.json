@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "obj": "text",
+   "text": "WALK?",
+   "t": 0.0,
+   "dur": 2.7,
+   "x": 560,
+   "y": 140,
+   "size": 440,
+   "motion": "fly"
+  },
+  {
+   "obj": "text",
+   "text": "MOVE",
+   "t": 8.9,
+   "dur": 3.6,
+   "x": 580,
+   "y": 1130,
+   "size": 380,
+   "motion": "spin"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "topic": "Incline walk or running for fat loss? (versus)",
+ "keyword": "WALK",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.7,
+   "photo": "FitDecoded_06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "FAT LOSS",
+   "headline": "INCLINE WALK OR *RUNNING*?",
+   "sub": "Treadmill pe kya karein?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.8,
+   "photo": "FitDecoded_16.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "verdict": "FACT",
+   "headline": "*Both* burn fat.",
+   "sub": "Dono kaam karte hain"
+  },
+  {
+   "type": "explain",
+   "dur": 3.4,
+   "photo": "FitDecoded_08.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "THE DIFFERENCE",
+   "headline": "Different *strengths*",
+   "stats": [
+    [
+     "person-running",
+     "RUN",
+     "fast",
+     "more burn / minute"
+    ],
+    [
+     "person-walking",
+     "WALK",
+     "easy",
+     "gentle on knees"
+    ]
+   ],
+   "sub": "Run = fast, walk = knee friendly"
+  },
+  {
+   "type": "list",
+   "dur": 3.6,
+   "photo": "FitDecoded_34.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "PICK YOURS",
+   "items": [
+    [
+     "person-walking",
+     "Just Starting?",
+     "Incline walk, 20-30 min"
+    ],
+    [
+     "person-running",
+     "Short On Time?",
+     "Easy run, 20 min"
+    ],
+    [
+     "calendar-check",
+     "Best Choice?",
+     "The one you repeat"
+    ]
+   ],
+   "sub": "Jo roz kar sako, wahi best"
+  },
+  {
+   "type": "cta",
+   "dur": 2.9,
+   "head": "COMMENT YOUR PICK",
+   "tag": "WALK or RUN?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}
