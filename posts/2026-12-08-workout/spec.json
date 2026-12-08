@@ -1,0 +1,18 @@
+{"topic": "Workout series #5: 6 moves for strong shoulders", "keyword": "-", "page_offset": 1,
+ "slides": [
+  {"type": "list", "photo": "FitDecoded_03.jpg", "focus": [0.5, 0.5], "label": "HOW TO DO IT", "headline": "The *presses + raises:*",
+   "items": [["dumbbell", "01 Seated DB Press", "Back on bench, press straight up."],
+             ["arrows-left-right", "02 Lateral Raise", "Soft elbows, stop at shoulder height."],
+             ["arrow-up", "03 Front Raise", "Lift to shoulder height, lower slowly."]]},
+  {"type": "list", "photo": "FitDecoded_09.jpg", "focus": [0.5, 0.4], "label": "HOW TO DO IT", "headline": "Front, side + *back:*",
+   "items": [["rotate", "04 Arnold Press", "Palms face you, twist out as you press."],
+             ["arrows-up-down", "05 Rear Delt Raise", "Hinge, flat back, arms out wide."],
+             ["arrow-up", "06 Dumbbell Shrug", "Lift shoulders to ears, no rolling."]]},
+  {"type": "truth", "photo": "FitDecoded_50.jpg",
+   "focus": ["Light weight, no swinging", "Train front, side AND rear", "Add 1 rep or a little weight weekly"],
+   "truth": "Shoulders are small muscles. Light dumbbells with perfect form beat heavy, jerky reps.",
+   "cta": "PRESS or RAISES? Tell me below"},
+  {"type": "follow", "photo": "FitDecoded_02.jpg", "focus": [0.5, 0.3], "headline": "Train *smarter*, not just harder.",
+   "perks": ["1 animated workout every week", "1 myth decoded every day", "Simple, safe tips"],
+   "send": "Send this to your friend who skips shoulder day"}
+ ]}
