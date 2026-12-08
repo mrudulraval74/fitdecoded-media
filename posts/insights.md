@@ -80,3 +80,4 @@ Carousels: 2 posts (3-18 reach). No bucket ≥ 1.5x the 12:52 slot with ≥ 5 po
 
 ## Plan today
 - 12:52 slot: myth Reel "INCLINE WALK OR RUNNING?" (versus, trending exercise comparison), published ≥ 13:42 (3 h after the 10:42 series carousel).
+- 18:35 slot (Slot B): tips Reel "SHAADI BUFFET? EAT LIKE THIS" (wedding season swaps), 10.2 s incl. 3 VO lines, default 3.0 s hold. Today's earlier posts so far (Windsor cache, few hours old): myth Reel "Incline walk or running?" 13 views / 10 reach / 0 shares / 0 saves; shoulders series carousel 6 views / 4 reach. 12-06 tips Reel (11 PM craving) settled at 175 views / 152 reach / 0 shares / 1 save.
