@@ -26,7 +26,7 @@ Rules:
 - [x] 2026-12-06 (as "11 PM craving? Eat this instead": SKIP ice cream/Maggi/biscuits vs PICK curd + fruit/besan chilla/warm milk, Hindi VO + 3D) Late-night craving swaps (ice cream → curd + fruit, maggi → besan chilla; avoid makhana/namkeen rows, already in the 2026-12-01 6 PM swaps Reel)
 - [x] 2026-12-05 (as "Eating out? Order this instead": SKIP butter naan/butter chicken/cold drink vs PICK tandoori roti/tikka/chaas, Hindi VO + 3D) Eating out smarter (tandoori vs butter, roti vs naan, dal vs dal makhani, chaas vs cold drink)
 - [x] 2026-12-08 (as "Shaadi buffet? Eat like this": SKIP fried starters/every dessert/sugary mocktails vs DO salad + sabzi first/1 sweet/water between, Hindi VO + 3D, 10.2 s) Wedding season eating tips (fill half plate salad/sabzi, pick 1 sweet, water between, walk after)
-- [ ] Healthy fats in Indian food (nuts, seeds, ghee in small amounts, mustard oil, peanuts) — no claims
+- [x] 2026-12-09 (as "Scared of fat? Eat these": EAT DAILY peanuts/mixed nuts/seeds vs GO EASY ghee/cooking oil/fried snacks, Hindi VO + 3D, 10.2 s) Healthy fats in Indian food (nuts, seeds, ghee in small amounts, mustard oil, peanuts) — no claims
 - [ ] Office lunch box ideas (rajma-rice, paneer roll, egg bhurji + roti, curd rice + sprouts)
 - [ ] Protein add-ons to any meal (curd, roasted chana, paneer cubes, eggs, sprouts, milk)
 - [ ] Hidden sugar foods (packaged juice, flavoured yogurt, ketchup, biscuits, energy bars)

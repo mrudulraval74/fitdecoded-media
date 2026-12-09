@@ -31,6 +31,8 @@
 
 Review: 2026-12-09 13:15 IST (data Nov 25 – Dec 9, Windsor cache, no cache age reported)
 
+- Slot B 18:27 (Windsor cache): today's earlier Reels: core exercise Reel 48 views / 43 reach / 0 shares / 0 saves; Zone 2 myth Reel (15:23) 61 views / 43 reach / 0 shares / 0 saves. Yesterday's shaadi tips Reel (10.2 s) is at 478 views / 355 reach / 1 save: the short tips format is working.
+
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
 ## ⚠️ Alerts
