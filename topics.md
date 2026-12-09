@@ -16,7 +16,7 @@
 - [x] Eating healthy but weight not dropping? (PROBLEM hook: hidden calories in oil, chai sugar, namkeen) — question CTA (2026-11-30)
 <!-- Added 2026-12-06 weekly review (winners: trending exercise comparisons + Indian-food versus; trends: Japanese walking, incline walking, zone 2, HYROX, wedding season, winter, New Year prep; no major festival Dec 7-20). Hook style in [brackets]. Keep myth Reels ≤ 16 s. -->
 - [x] (2026-12-08) Incline walk or running for fat loss? (both work; incline walk is easier on joints, running burns more per minute; pick the one you'll repeat) [versus] — question CTA
-- [ ] Zone 2 cardio = just a slow walk? (MYTH: breathing a bit harder but can still talk in full sentences; brisk walk, easy cycle) [myth question] — question CTA
+- [x] (2026-12-09) Zone 2 cardio = just a slow walk? (MYTH: breathing a bit harder but can still talk in full sentences; brisk walk, easy cycle) [myth question] — question CTA
 - [ ] Skipping rope or running: which is better at home? (both great cardio; rope fits a small room, start with 30 s rounds) [versus] — question CTA
 - [ ] 10-min walk after meals really helps? (FACT: a short walk after eating can help lower the after-meal blood sugar rise; easy habit after lunch/dinner) [myth question] — question CTA
 - [ ] Neck stiff from phone all day? 4 moves (chin tuck, wall angel, doorway stretch, band pull-apart) [problem] — question CTA

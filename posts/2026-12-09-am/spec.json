@@ -1,0 +1,91 @@
+{
+ "topic": "Zone 2 cardio = just a slow walk? (MYTH)",
+ "keyword": "ZONE2",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "photo": "FitDecoded_19.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "ZONE 2 CARDIO",
+   "headline": "ZONE 2 = *SLOW* WALK?",
+   "sub": "Zone 2 matlab dheere chalna?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.8,
+   "photo": "FitDecoded_45.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "verdict": "MYTH",
+   "headline": "Brisk, not *slow*.",
+   "sub": "Thoda tez chalna padta hai"
+  },
+  {
+   "type": "explain",
+   "dur": 3.4,
+   "photo": "FitDecoded_27.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "THE TALK TEST",
+   "headline": "Talk, but *can't* sing",
+   "stats": [
+    [
+     "heart-pulse",
+     "~60-70%",
+     "",
+     "of max heart rate"
+    ],
+    [
+     "comments",
+     "TALK",
+     "yes",
+     "full sentences"
+    ]
+   ],
+   "sub": "Baat kar sako, gaana nahi"
+  },
+  {
+   "type": "list",
+   "dur": 3.6,
+   "photo": "FitDecoded_24.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "label": "TRY THIS",
+   "items": [
+    [
+     "person-walking",
+     "Brisk Walk",
+     "Incline helps too"
+    ],
+    [
+     "bicycle",
+     "Easy Cycle",
+     "Steady, no sprints"
+    ],
+    [
+     "person-running",
+     "Easy Jog",
+     "Only if you can talk"
+    ]
+   ],
+   "sub": "Tez walk, cycle ya halki jog"
+  },
+  {
+   "type": "cta",
+   "dur": 3.1,
+   "head": "COMMENT YOUR PICK",
+   "tag": "WALK or CYCLE?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}

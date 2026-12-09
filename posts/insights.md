@@ -29,24 +29,25 @@
 - Changes: exercise Reel 5 moves (~18 s); tips Reel max 6 rows + 4.5 s hold; ≥ 2 versus myth Reels/week. Full audit in posts/weekly.md, log in posts/tuning.md.
 - Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
 
-Review: 2026-12-08 13:20 IST (data Nov 26 – Dec 8, Windsor, no cache age reported)
+Review: 2026-12-09 13:15 IST (data Nov 25 – Dec 9, Windsor cache, no cache age reported)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
 ## ⚠️ Alerts
-- **Reach crash on morning + midday Reels since 12-05 (confirmed, not stale cache):** 12-05 arms 36, 75 Hard myth 25, 12-06 full body 52, crunches myth 50 (all 2-3 days old). The evening tips Reels on the same days held 108 and 152. Account reach 12-07 = 38 (lowest since Nov 24).
-- **No agent posts on 12-07** (no exercise, myth or tips Reel; only the owner's 3 posts). The 3 scheduled runs did not publish that day: owner to check the scheduled tasks.
-- followers_count 469 on 12-08 (585 on 12-06): still falling ~60/day with 0 organic follows.
+- **Daytime crash continues, evening is fine.** Since 12-05 every agent Reel posted before 6 PM sits at 15-52 reach (12-05 arms 37, 75 Hard 26, 12-06 full body 52, crunches 50, 12-08 incline walk 15 after 23 h). The 6:25 PM tips Reels on the same days got 108, 153 and **213** (shaadi buffet, best Reel of the week). Owner's own image posts 12-07..12-09 also get 5-16 reach.
+- 12-08 incline walk myth Reel (15.4 s, versus hook, the format that got 179 on 12-04) got 15 reach, so the hook/length is not the cause; timing or a daytime distribution problem is the likeliest.
+- followers_count 435 on 12-09 (469 on 12-08, 585 on 12-06): still falling ~35-60/day, 0 organic follows.
 
-## Last Reels by score (≥ 24 h)
+## Account (yesterday 12-08)
+Views 389 · reach 258 · non-follower views 297 · accounts engaged 5 · followers 435 (12-09).
+
+## Last Reels by score (≥ 24 h, 12-01..12-08)
 | Date (IST) | Topic | Views | Reach | Shares | Saves | Comments | Score |
 |---|---|---|---|---|---|---|---|
-| 11-30 18:25 | Balanced thali (tips) | 215 | 174 | 3 | 0 | 0 | 189 |
-| 12-04 12:59 | Steps or Japanese walking? (myth, versus) | 210 | 179 | 1 | 0 | 0 | 184 |
+| 12-04 12:59 | Steps or Japanese walking? (myth, versus) | 211 | 179 | 1 | 0 | 0 | 184 |
 | 12-02 08:47 | Bajra or wheat roti? (myth, versus) | 193 | 175 | 0 | 0 | 1 | 178 |
-| 11-30 12:55 | Eating healthy, weight stuck? (myth) | 195 | 163 | 1 | 0 | 0 | 168 |
 | 12-02 11:52 | Flat glutes 5 moves | 175 | 163 | 0 | 0 | 1 | 166 |
-| 12-06 18:27 | 11 PM craving swaps (tips) | 175 | 152 | 0 | 1 | 0 | 157 |
+| 12-06 18:27 | 11 PM craving swaps (tips) | 177 | 153 | 0 | 1 | 0 | 158 |
 | 12-01 18:25 | 6 PM hunger swaps (tips) | 185 | 151 | 0 | 1 | 0 | 156 |
 | 12-02 18:28 | Winter hydration (tips) | 158 | 146 | 1 | 0 | 1 | 154 |
 | 12-03 18:27 | 6 winter foods (tips) | 131 | 117 | 6 | 0 | 0 | 147 |
@@ -56,28 +57,29 @@ Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile vi
 | 12-04 09:14 | Hunched back 5 moves | 108 | 92 | 0 | 0 | 0 | 92 |
 | 12-06 09:11 | Full body 5 moves | 66 | 52 | 0 | 0 | 0 | 52 |
 | 12-06 12:57 | 100 crunches, still belly? (myth) | 62 | 50 | 0 | 0 | 0 | 50 |
-| 12-05 09:13 | Arms 5 moves | 42 | 36 | 0 | 0 | 0 | 36 |
-| 12-05 12:57 | 75 Hard 2 workouts? (myth) | 34 | 25 | 0 | 0 | 0 | 25 |
+| 12-05 09:13 | Arms 5 moves | 43 | 37 | 0 | 0 | 0 | 37 |
+| 12-05 12:57 | 75 Hard 2 workouts? (myth) | 35 | 26 | 0 | 0 | 0 | 26 |
+| 12-08 13:44 | Incline walk or running? (myth, versus, 23 h) | 25 | 15 | 0 | 0 | 0 | 15 |
+Under 24 h: 12-08 18:25 shaadi buffet tips 275 views / 213 reach / 1 save (19 h); 12-09 11:42 desk-job core 6 moves 17 / 17 (1 h).
+Reels last 7 days (12-02..12-08, ≥ 24 h, 15 Reels): avg reach ~104, median 117 vs ~167 / 170 the 7 days before (−38%).
 
-Median Reel reach (these 17) ~131. Account: 12-06 301 views / 211 reach; 12-07 113 views / 38 reach (no agent posts).
-
-## Best time (24h+ reach, Reels only, last 14 days)
+## Best time (Reels, 24h+ reach, 12-02..12-08)
 | Bucket (IST) | Reels | Avg reach |
 |---|---|---|
-| 7–10 AM | 7 | ~107 (12-05/06 crash pulls it down) |
-| 10 AM–1 PM | 6 | ~137 |
-| 1–4 PM | 1 | 176 |
-| 4–7 PM | 8 | ~152 |
-Carousels: 2 posts (3-18 reach). No bucket ≥ 1.5x the 12:52 slot with ≥ 5 posts → no change.
+| 7–10 AM | 5 | ~96 (37-175) |
+| 10 AM–1 PM | 4 | ~96 (26-179) |
+| 1–4 PM | 1 | 15 |
+| 4–7 PM | 5 | ~148 (108-213 incl. 12-08 at 19 h) |
+Carousels: 2 posts (8-19 reach). Evening bucket now ~1.5x the 12:52 slot but the crash days skew it; it is only one slot (Slot B), so no schedule change recommended yet; today's 15:22 test checks if later = better.
 
 ## Learnings
-1. Versus myth Reels are still the best myth format (Japanese walking 179, bajra vs wheat 175) → today: "Incline walk or running?"
-2. Evening tips Reels are the most stable format (108-174, never crashed).
-3. Flop: everything posted before 1 PM on 12-05/12-06 (25-52 reach), whatever the format or hook, so no hook style is retired for it.
+1. Best themes: trending exercise versus (Japanese walking 179) and Indian food / wedding-season tips (shaadi buffet 213, 11 PM cravings 153).
+2. Evening (6:25 PM) Reels never crashed; every daytime Reel since 12-05 did, whatever the hook, topic or length (15.4 s versus also flopped).
+3. Flop: daytime posting since 12-05 (15-52 reach). No hook style is retired: the crash hits every style equally.
 
-## Tuning (2026-12-08)
-- No new change. Today is the first myth Reel under the 12-06 weekly rule (≤ 16 s incl. VO): 15.4 s, 5 short VO lines. Check its reach vs the 12-05/06 crash (25-50) and the 12-04 versus Reel (179).
+## Tuning (2026-12-09)
+- ONE change: publish today's myth Reel at **15:22 IST** (the explore candidate that was never applied because update_trigger is blocked) instead of ~12:55, to test whether a later slot escapes the daytime crash. 15:22 is 3 h 40 min after the 11:42 exercise Reel and exactly 3 h before the 18:22 tips Reel. Check: 24 h reach of today's myth Reel vs 15-50 (12:52-13:45 crash Reels).
 
 ## Plan today
-- 12:52 slot: myth Reel "INCLINE WALK OR RUNNING?" (versus, trending exercise comparison), published ≥ 13:42 (3 h after the 10:42 series carousel).
-- 18:35 slot (Slot B): tips Reel "SHAADI BUFFET? EAT LIKE THIS" (wedding season swaps), 10.2 s incl. 3 VO lines, default 3.0 s hold. Today's earlier posts so far (Windsor cache, few hours old): myth Reel "Incline walk or running?" 13 views / 10 reach / 0 shares / 0 saves; shoulders series carousel 6 views / 4 reach. 12-06 tips Reel (11 PM craving) settled at 175 views / 152 reach / 0 shares / 1 save.
+- Slot A: myth Reel "ZONE 2 = SLOW WALK?" (myth question, trending exercise topic, MYTH: brisk not slow, talk test), 15.7 s incl. 5 short VO lines, published ~15:22 IST.
+- Next versus myth (needs 1 more this week): "Skipping rope or running?" or "Makhana or peanuts?".
