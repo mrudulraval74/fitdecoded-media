@@ -1,0 +1,22 @@
+{
+ "label": "SAVE THIS",
+ "headline": "SCARED OF *FAT*? EAT THESE",
+ "sub": "Good fats daily, a little of the rest",
+ "photo": "FitDecoded_43.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "EAT DAILY", "icon": "check", "items": [
+   ["1f95c", "Peanuts", "1 small handful", "", "great in poha"],
+   ["1f330", "Mixed nuts", "almonds, walnuts", "", "a few, easy snack"],
+   ["1f33b", "Seeds", "flax, til, sunflower", "", "1 spoon on curd"]
+  ]},
+  {"name": "GO EASY", "icon": "minus", "items": [
+   ["1f9c8", "Ghee", "1 tsp on dal or roti", "", "not a ladle"],
+   ["1fad9", "Cooking oil", "mustard, groundnut", "", "measure with a spoon"],
+   ["1f35f", "Fried snacks", "samosa, pakode", "", "once in a while"]
+  ]}
+ ],
+ "tip": "Fat is needed, not the enemy. Just keep portions small.",
+ "hook": 2.4,
+ "step": 1.2
+}
