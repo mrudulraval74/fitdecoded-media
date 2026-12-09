@@ -1,0 +1,23 @@
+{
+ "hook_photo": "FitDecoded_36.jpg",
+ "focus": [0.5, 0.4],
+ "label": "6 MOVES · CORE AT HOME",
+ "hook": "DESK JOB, WEAK *CORE*?",
+ "hook_sub": "Bas ek mat, ghar pe. Save it!",
+ "outro_photo": "FitDecoded_48.jpg",
+ "save": "for your next home workout",
+ "pace": "fast",
+ "outro_t": 3.1,
+ "music": true,
+ "moves": [
+  {"name": "Knee *Twist*", "clip": "girl__bent-knee-lying-twist.mp4", "targets": ["Obliques", "Lower back"], "cues": ["Shoulders stay down", "Knees side to side, slow"], "reps": "10 each side"},
+  {"name": "Cross *Crunch*", "clip": "girl__twisting-crunch.mp4", "targets": ["Abs", "Obliques"], "cues": ["Arms crossed on chest", "Lift, then twist to a side"], "reps": "10 each side"},
+  {"name": "Leg *Raise*", "clip": "girl__lying-floor-leg-raise.mp4", "targets": ["Lower abs", "Hip flexors"], "cues": ["Lower back on floor", "Bend knees if hard"], "reps": "10 reps"},
+  {"name": "Side *Plank*", "clip": "girl__side-bridge-side-plank.mp4", "targets": ["Obliques", "Core"], "cues": ["Elbow under shoulder", "Hips up, body straight"], "reps": "20 sec each"},
+  {"name": "Side *Bend*", "clip": "girl__dumbbell-side-bend.mp4", "targets": ["Obliques"], "cues": ["Light dumbbell", "Bend sideways only"], "reps": "12 each side"},
+  {"name": "Bicycle *Crunch*", "clip": "girl__air-twisting-crunch.mp4", "targets": ["Abs", "Obliques"], "cues": ["Slow, no neck pull", "Extend the other leg"], "reps": "10 each side"}
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~45-60 sec between rounds",
+ "send": "Send this to your desk-job friend"
+}
