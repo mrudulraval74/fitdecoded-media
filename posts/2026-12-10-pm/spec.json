@@ -1,0 +1,22 @@
+{
+ "label": "SAVE THIS",
+ "headline": "BORING OFFICE *TIFFIN*? PACK THESE",
+ "sub": "Protein + carbs + veggies in one box",
+ "photo": "FitDecoded_39.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "VEG", "icon": "leaf", "items": [
+   ["1fad8", "Rajma-rice", "+ cucumber salad", "", "classic and filling"],
+   ["1f32f", "Paneer roll", "whole-wheat roti", "", "add onion, capsicum"],
+   ["1f35a", "Curd rice", "+ sprouts on side", "", "light and cooling"]
+  ]},
+  {"name": "EGG / NON-VEG", "icon": "drumstick-bite", "items": [
+   ["1f95a", "Egg bhurji", "+ 2 roti", "", "add tomato, onion"],
+   ["1f357", "Chicken curry", "+ rice or roti", "", "plus a sabzi"],
+   ["1f96a", "Egg sandwich", "brown bread", "", "+ fruit for later"]
+  ]}
+ ],
+ "tip": "Pack protein first, then carbs, then veggies. Cook extra at dinner.",
+ "hook": 2.4,
+ "step": 1.2
+}
