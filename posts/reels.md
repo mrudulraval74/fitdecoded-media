@@ -23,7 +23,7 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 - [x] 2026-12-06 Mix full body (men) — FULLBODY
 <!-- Reordered 2026-12-06 (weekly review, 28 d): abs 1.12x, glutes 1.11x/1.01x, chest most shares (18) lead; back (0.57x) and shoulders (0 shares) go last; full body/arms data still stale. Keeps girl/men alternation (12-06 was men). Never reuse a clip from the last 30 days. -->
 - [x] 2026-12-09 Abs (girl) — CORE
-- [ ] Chest (men, clips not used since 11-25) — CHEST
+- [x] 2026-12-10 Chest (men, clips not used since 11-25) — CHEST
 - [ ] Hips / glutes (girl, clips not used on 11-28) — GLUTES
 - [ ] Calves + cardio finisher (men) — CARDIO
 - [ ] Mix full body (girl) — FULLBODY
