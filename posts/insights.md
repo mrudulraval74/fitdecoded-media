@@ -39,6 +39,8 @@ Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile vi
 - followers_count 419 on 12-10 (435 on 12-09): still falling ~15-35/day, 0 organic follows recorded.
 - 0 comments on every post since 12-03 (question CTAs stopped pulling comments as reach dropped).
 
+- 18:26 IST (Slot B): today's earlier Reels (cache): 09:15 chest 128 views / 95 reach / 2 shares / 0 saves; 15:22 skip rope vs run 46 views / 31 reach / 0 shares / 0 saves (~3 h). Posted office tiffin tips Reel (17994141795095318).
+
 ## Account (yesterday 12-09)
 Views 706 · reach 438 · non-follower views 570 · accounts engaged 9 · followers 419 (12-10). Best day since 12-01 (12-08: 425 / 270).
 

@@ -27,7 +27,7 @@ Rules:
 - [x] 2026-12-05 (as "Eating out? Order this instead": SKIP butter naan/butter chicken/cold drink vs PICK tandoori roti/tikka/chaas, Hindi VO + 3D) Eating out smarter (tandoori vs butter, roti vs naan, dal vs dal makhani, chaas vs cold drink)
 - [x] 2026-12-08 (as "Shaadi buffet? Eat like this": SKIP fried starters/every dessert/sugary mocktails vs DO salad + sabzi first/1 sweet/water between, Hindi VO + 3D, 10.2 s) Wedding season eating tips (fill half plate salad/sabzi, pick 1 sweet, water between, walk after)
 - [x] 2026-12-09 (as "Scared of fat? Eat these": EAT DAILY peanuts/mixed nuts/seeds vs GO EASY ghee/cooking oil/fried snacks, Hindi VO + 3D, 10.2 s) Healthy fats in Indian food (nuts, seeds, ghee in small amounts, mustard oil, peanuts) — no claims
-- [ ] Office lunch box ideas (rajma-rice, paneer roll, egg bhurji + roti, curd rice + sprouts)
+- [x] 2026-12-10 (as "Boring office tiffin? Pack these": VEG rajma-rice/paneer roll/curd rice vs EGG/NON-VEG egg bhurji/chicken curry/egg sandwich, Hindi VO + 3D, 10.2 s) Office lunch box ideas (rajma-rice, paneer roll, egg bhurji + roti, curd rice + sprouts)
 - [ ] Protein add-ons to any meal (curd, roasted chana, paneer cubes, eggs, sprouts, milk)
 - [ ] Hidden sugar foods (packaged juice, flavoured yogurt, ketchup, biscuits, energy bars)
 - [ ] Budget protein under ₹30 (eggs, soya chunks, chana, peanuts, curd, dal)
