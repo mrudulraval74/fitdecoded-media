@@ -54,7 +54,11 @@ Ideas adapted from github.com/Jakeschincariol/instagram-agent-skill (MIT). Do ev
 3. **Hashtags: max 5**, every one starting with #, #FitDecoded first, at the end. (Instagram's limit changed to 5 in Dec 2025 — this replaces "5–8" / "8–10" below.)
 4. **Handle:** only @fitdecoded.india (never @fitdecoded / @FitDecoded).
 5. **Human tone:** no em dashes (—), no "unlock", "elevate", "journey", "game-changer", "dive into", "in today's world", no zero-width characters. Keep it like a friend talking, simple English + a little Hinglish.
-6. **Duplicate guard:** pull today's media via Windsor and make sure no post with the same first line exists (a duplicate chai carousel went out on 2026-11-25).
+6. **Duplicate guard (owner 2026-12-10: "Don't post duplicate reels"):** never publish a Reel/post that repeats an earlier one. Before rendering AND again right before execute_action:
+   a. Pull the last 30 days of media (media_id, timestamp, media_caption) via Windsor and grep `posts/log.md` (all time). Block if any post has the same first line, the same topic, the same myth/fact statement (e.g. "Only running burns fat" ran 12-08 incline walk AND 12-10 skip rope = near-duplicate), the same versus pair, or the same main food list (≥ 3 of the same foods/moves in the same angle).
+   b. Exercise Reels: never the same body part within 7 days, and never the same 6 clips/order as any earlier Reel.
+   c. If blocked, take the next topic that passes; if none passes, write a fresh topic. Note "dup check ✓ (vs <closest earlier post>)" in hooks.md.
+   d. Same media posted twice (e.g. the 2026-11-25 chai carousel after 'failed' calls): never retry a publish before pulling the latest media; if a duplicate went live, tell the owner in the notification (do not delete on your own).
 7. **Accuracy:** every number has "~" and is well established (see Accuracy).
 
 ## Weekly audit + niche research (part of the Sunday 9:41 PM weekly review, owner-approved 2026-11-29)

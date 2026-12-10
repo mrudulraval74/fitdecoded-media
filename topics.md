@@ -22,10 +22,10 @@
 - [ ] Rasgulla or gulab jamun at the shaadi? (rasgulla is not fried, usually fewer calories; squeeze the syrup, 1 piece is enough) [versus] — question CTA (added 2026-12-10, inspired by shaadi buffet 361 reach)
 - [ ] Neck stiff from phone all day? 4 moves (chin tuck, wall angel, doorway stretch, band pull-apart) [problem] — question CTA
 - [ ] Knees hurt when you squat? 3 form fixes (knees follow toes, sit back, smaller range first; pain that stays = see a physio) [problem] — question CTA
-- [ ] Makhana or peanuts: better evening snack? (makhana = big bowl, fewer calories; peanuts = more protein but calorie-dense, 1 handful) [versus] — question CTA
+- [x] 2026-12-10 RETIRED as near-duplicate (makhana in 12-01 6 PM swaps, peanuts in 12-09 healthy fats) Makhana or peanuts: better evening snack? (makhana = big bowl, fewer calories; peanuts = more protein but calorie-dense, 1 handful) [versus] — question CTA
 - [ ] Masala oats or poha: which breakfast is healthier? (packet masala oats = salt + flavour; poha with peas + peanuts + curd works well) [versus] — question CTA
 - [ ] Brown rice or white rice for weight loss? (brown has more fibre, calories almost the same; katori size + dal matter more) [versus] — question CTA
-- [ ] Ghee or butter: which is healthier? (both mostly fat, similar calories per spoon; 1-2 tsp a meal is the real rule) [versus] — question CTA
+- [x] 2026-12-10 RETIRED as near-duplicate (ghee carousel 11-18 + 12-09 healthy fats) Ghee or butter: which is healthier? (both mostly fat, similar calories per spoon; 1-2 tsp a meal is the real rule) [versus] — question CTA
 - [ ] Nimbu pani or sports drink after the gym? (for a normal 1-hour workout, water or nimbu pani is enough) [versus] — question CTA
 - [ ] Sabudana khichdi is a light fasting food? (MYTH: mostly starch + oil; add peanuts, curd, smaller plate) [myth question] — question CTA
 - [ ] Atta noodles healthier than Maggi? (read the label: similar calories, maida often still in; add veg + egg/paneer) [versus] — question CTA

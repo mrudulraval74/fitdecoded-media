@@ -11,7 +11,7 @@ Rules:
 - No medical claims, no "cures", no detox/fat-burning foods, no calorie targets, nothing for diseases or pregnancy. General healthy-eating tips only.
 - Every icon code must exist in engine/icons/<code>.webp; LOOK at the cover and a contact sheet before posting.
 - Caption: hook line = the headline as a question or promise → 4–6 short emoji lines → 🔖 save + 📤 send to a friend who … → one-word-answer question + "I reply to every comment 💬" → follow line → tagline → 5–8 hashtags (#FitDecoded first). Under ~1200 characters.
-- Never repeat a topic in posts/log.md. When fewer than 8 [ ] remain, add 15 new ones in the same style.
+- Never repeat a topic in posts/log.md, and never reuse the same main food list or angle (see CLAUDE.md Pre-publish check 6). When fewer than 8 [ ] remain, add 15 new ones in the same style.
 
 ## Topics (take the first [ ])
 - [x] 2026-11-27 (trial, posts/2026-11-27-tips-trial) High-protein Indian foods (VEG vs NON-VEG, protein per serving)
@@ -28,9 +28,21 @@ Rules:
 - [x] 2026-12-08 (as "Shaadi buffet? Eat like this": SKIP fried starters/every dessert/sugary mocktails vs DO salad + sabzi first/1 sweet/water between, Hindi VO + 3D, 10.2 s) Wedding season eating tips (fill half plate salad/sabzi, pick 1 sweet, water between, walk after)
 - [x] 2026-12-09 (as "Scared of fat? Eat these": EAT DAILY peanuts/mixed nuts/seeds vs GO EASY ghee/cooking oil/fried snacks, Hindi VO + 3D, 10.2 s) Healthy fats in Indian food (nuts, seeds, ghee in small amounts, mustard oil, peanuts) — no claims
 - [x] 2026-12-10 (as "Boring office tiffin? Pack these": VEG rajma-rice/paneer roll/curd rice vs EGG/NON-VEG egg bhurji/chicken curry/egg sandwich, Hindi VO + 3D, 10.2 s) Office lunch box ideas (rajma-rice, paneer roll, egg bhurji + roti, curd rice + sprouts)
-- [ ] Protein add-ons to any meal (curd, roasted chana, paneer cubes, eggs, sprouts, milk)
+- [x] 2026-12-10 RETIRED as near-duplicate (same foods as 11-27 high-protein foods + 11-23 dal-roti protein) Protein add-ons to any meal (curd, roasted chana, paneer cubes, eggs, sprouts, milk)
 - [ ] Hidden sugar foods (packaged juice, flavoured yogurt, ketchup, biscuits, energy bars)
 - [ ] Budget protein under ₹30 (eggs, soya chunks, chana, peanuts, curd, dal)
 - [ ] Better sleep evening habits (light dinner, less caffeine after 4 PM, warm milk if you like) — general only
 - [ ] Street food swaps (pani puri → sprouts chaat, samosa → dhokla, vada pav → idli)
-- [ ] Rice vs roti vs millet: portions that fit (1 katori rice ≈ 2 roti, add dal + sabzi)
+- [x] 2026-12-10 RETIRED as near-duplicate (11-21 rice vs roti + 11-30 thali plate rule) Rice vs roti vs millet: portions that fit (1 katori rice ≈ 2 roti, add dal + sabzi)
+- [ ] Winter soup ideas (tomato, dal shorba, mixed veg, chicken clear soup; skip cream/cornflour packets)
+- [ ] Sprouts 5 ways (chaat, poha topping, sandwich, salad, chilla)
+- [ ] Packed vs homemade: label traps ("multigrain" biscuits, "no added sugar" juice, "baked" chips) — words only, no numbers
+- [ ] Travel food: train/flight snacks (roasted chana, fruit, thepla, curd, nuts) vs (chips, samosa, cola)
+- [ ] Eggs 5 Indian ways (bhurji, egg curry, boiled chaat, egg roll, omelette with veggies)
+- [ ] Paneer vs tofu vs soya: how to cook each (no numbers unless ~ and per 100 g)
+- [ ] Dal 5 ways beyond tadka (dal chilla, dal paratha, sprouted moong salad, dal soup, dhokla)
+- [ ] Weekend biryani/pizza night: how to balance the plate (raita, salad first, 1 plate, walk after)
+- [ ] Fruits by season in winter (guava, orange, amla, pomegranate, papaya; whole fruit over juice)
+- [ ] Curd vs chaas vs lassi: when to pick which (sugar in sweet lassi)
+- [ ] Night-shift eating tips (main meal before shift, light snack, less caffeine late in the shift)
+- [ ] Millets in winter: bajra/jowar/ragi roti ideas (no claims, taste + fibre only)
