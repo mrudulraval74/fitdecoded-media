@@ -1,0 +1,91 @@
+{
+ "topic": "Skipping rope or running at home? (FACT: both work)",
+ "keyword": "ROPE",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.4,
+   "photo": "FitDecoded_17.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "HOME CARDIO",
+   "headline": "SKIP ROPE *OR* RUN?",
+   "sub": "Rassi ya running?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.6,
+   "photo": "FitDecoded_06.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "verdict": "FACT",
+   "headline": "*Both* burn fat.",
+   "sub": "Dono se fat burn hota hai"
+  },
+  {
+   "type": "explain",
+   "dur": 3.3,
+   "photo": "FitDecoded_31.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "THE DIFFERENCE",
+   "headline": "Rope fits a *small* room",
+   "stats": [
+    [
+     "house",
+     "ROPE",
+     "",
+     "small room is ok"
+    ],
+    [
+     "person-running",
+     "RUN",
+     "",
+     "needs road or park"
+    ]
+   ],
+   "sub": "Rassi chhote kamre mein bhi"
+  },
+  {
+   "type": "list",
+   "dur": 3.6,
+   "photo": "FitDecoded_21.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "label": "START LIKE THIS",
+   "items": [
+    [
+     "stopwatch",
+     "Rope 30 s",
+     "Rest 30 s, repeat"
+    ],
+    [
+     "person-running",
+     "Easy Jog",
+     "Walk breaks are fine"
+    ],
+    [
+     "shoe-prints",
+     "Good Shoes",
+     "Land soft on toes"
+    ]
+   ],
+   "sub": "30 sec rassi, 30 sec aaram"
+  },
+  {
+   "type": "cta",
+   "dur": 3.0,
+   "head": "COMMENT YOUR PICK",
+   "tag": "ROPE or RUN?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}

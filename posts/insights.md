@@ -29,59 +29,59 @@
 - Changes: exercise Reel 5 moves (~18 s); tips Reel max 6 rows + 4.5 s hold; ≥ 2 versus myth Reels/week. Full audit in posts/weekly.md, log in posts/tuning.md.
 - Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
 
-Review: 2026-12-09 13:15 IST (data Nov 25 – Dec 9, Windsor cache, no cache age reported)
-
-- Slot B 18:27 (Windsor cache): today's earlier Reels: core exercise Reel 48 views / 43 reach / 0 shares / 0 saves; Zone 2 myth Reel (15:23) 61 views / 43 reach / 0 shares / 0 saves. Yesterday's shaadi tips Reel (10.2 s) is at 478 views / 355 reach / 1 save: the short tips format is working.
+Review: 2026-12-10 13:10 IST (data Nov 26 – Dec 10, Windsor, cache_age empty = fresh)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
 ## ⚠️ Alerts
-- **Daytime crash continues, evening is fine.** Since 12-05 every agent Reel posted before 6 PM sits at 15-52 reach (12-05 arms 37, 75 Hard 26, 12-06 full body 52, crunches 50, 12-08 incline walk 15 after 23 h). The 6:25 PM tips Reels on the same days got 108, 153 and **213** (shaadi buffet, best Reel of the week). Owner's own image posts 12-07..12-09 also get 5-16 reach.
-- 12-08 incline walk myth Reel (15.4 s, versus hook, the format that got 179 on 12-04) got 15 reach, so the hook/length is not the cause; timing or a daytime distribution problem is the likeliest.
-- followers_count 435 on 12-09 (469 on 12-08, 585 on 12-06): still falling ~35-60/day, 0 organic follows.
+- **Daytime crash is easing.** 12-09 Zone 2 myth Reel published at 15:23 got **99 reach** (~21 h) vs 15-51 for the 12:52-13:45 myth Reels 12-05..12-08. Today's 09:15 chest Reel is already at 86 reach / 2 shares after ~3.5 h (12-05/06 morning Reels ended at 37-53).
+- Evening tips Reels still lead: 12-08 shaadi buffet **361 reach** (best Reel of the month), 12-09 healthy fats 105 (~18 h).
+- followers_count 419 on 12-10 (435 on 12-09): still falling ~15-35/day, 0 organic follows recorded.
+- 0 comments on every post since 12-03 (question CTAs stopped pulling comments as reach dropped).
 
-## Account (yesterday 12-08)
-Views 389 · reach 258 · non-follower views 297 · accounts engaged 5 · followers 435 (12-09).
+## Account (yesterday 12-09)
+Views 706 · reach 438 · non-follower views 570 · accounts engaged 9 · followers 419 (12-10). Best day since 12-01 (12-08: 425 / 270).
 
-## Last Reels by score (≥ 24 h, 12-01..12-08)
+## Last Reels by score (≥ ~20 h, 12-03..12-09)
 | Date (IST) | Topic | Views | Reach | Shares | Saves | Comments | Score |
 |---|---|---|---|---|---|---|---|
+| 12-08 18:25 | Shaadi buffet? Eat like this (tips) | 482 | 361 | 0 | 1 | 0 | 366 |
 | 12-04 12:59 | Steps or Japanese walking? (myth, versus) | 211 | 179 | 1 | 0 | 0 | 184 |
-| 12-02 08:47 | Bajra or wheat roti? (myth, versus) | 193 | 175 | 0 | 0 | 1 | 178 |
-| 12-02 11:52 | Flat glutes 5 moves | 175 | 163 | 0 | 0 | 1 | 166 |
-| 12-06 18:27 | 11 PM craving swaps (tips) | 177 | 153 | 0 | 1 | 0 | 158 |
-| 12-01 18:25 | 6 PM hunger swaps (tips) | 185 | 151 | 0 | 1 | 0 | 156 |
-| 12-02 18:28 | Winter hydration (tips) | 158 | 146 | 1 | 0 | 1 | 154 |
-| 12-03 18:27 | 6 winter foods (tips) | 131 | 117 | 6 | 0 | 0 | 147 |
-| 12-03 12:58 | Gur or sugar? (myth, versus) | 145 | 131 | 0 | 0 | 1 | 134 |
-| 12-03 09:13 | Stairs legs 5 moves | 135 | 123 | 0 | 0 | 0 | 123 |
-| 12-05 18:26 | Eating out swaps (tips) | 132 | 108 | 0 | 0 | 0 | 108 |
-| 12-04 09:14 | Hunched back 5 moves | 108 | 92 | 0 | 0 | 0 | 92 |
-| 12-06 09:11 | Full body 5 moves | 66 | 52 | 0 | 0 | 0 | 52 |
-| 12-06 12:57 | 100 crunches, still belly? (myth) | 62 | 50 | 0 | 0 | 0 | 50 |
-| 12-05 09:13 | Arms 5 moves | 43 | 37 | 0 | 0 | 0 | 37 |
-| 12-05 12:57 | 75 Hard 2 workouts? (myth) | 35 | 26 | 0 | 0 | 0 | 26 |
-| 12-08 13:44 | Incline walk or running? (myth, versus, 23 h) | 25 | 15 | 0 | 0 | 0 | 15 |
-Under 24 h: 12-08 18:25 shaadi buffet tips 275 views / 213 reach / 1 save (19 h); 12-09 11:42 desk-job core 6 moves 17 / 17 (1 h).
-Reels last 7 days (12-02..12-08, ≥ 24 h, 15 Reels): avg reach ~104, median 117 vs ~167 / 170 the 7 days before (−38%).
+| 12-06 18:27 | 11 PM craving? (tips) | 179 | 155 | 0 | 1 | 0 | 160 |
+| 12-03 18:27 | 6 winter foods (tips) | 132 | 118 | 6 | 0 | 0 | 148 |
+| 12-03 12:58 | Gur or sugar? (myth, versus) | 147 | 133 | 0 | 0 | 1 | 136 |
+| 12-03 09:13 | Stairs, tired legs? 5 moves | 135 | 123 | 0 | 0 | 0 | 123 |
+| 12-05 18:26 | Eating out? (tips) | 134 | 110 | 0 | 0 | 0 | 110 |
+| 12-09 18:27 | Scared of fat? (tips, ~18 h) | 132 | 105 | 0 | 0 | 0 | 105 |
+| 12-09 15:23 | Zone 2 = slow walk? (myth, ~21 h) | 118 | 99 | 0 | 0 | 0 | 99 |
+| 12-04 09:14 | Hunched at desk? 5 back moves | 110 | 93 | 0 | 0 | 0 | 93 |
+| 12-09 11:42 | Desk job, weak core? 6 moves | 76 | 65 | 0 | 0 | 0 | 65 |
+| 12-06 09:11 | No time for gym? 5 moves | 67 | 53 | 0 | 0 | 0 | 53 |
+| 12-06 12:57 | 100 crunches, still belly? (myth) | 63 | 51 | 0 | 0 | 0 | 51 |
+| 12-05 09:13 | Arms 5 moves | 43 | 38 | 0 | 0 | 0 | 38 |
+| 12-05 12:57 | 75 Hard 2 workouts? (myth) | 37 | 28 | 0 | 0 | 0 | 28 |
+| 12-08 13:44 | Incline walk or running? (myth, versus) | 26 | 16 | 0 | 0 | 0 | 16 |
+Under 24 h: 12-10 09:15 Flat chest? 6 moves 114 views / 86 reach / 2 shares (3.5 h).
+Reels 7 days (12-03..12-09, 16 agent Reels): avg reach ~108, median ~102, 7 shares total vs ~165 avg / 2.7 shares per Reel the 7 days before. Owner's own image posts: 2-22 reach.
 
-## Best time (Reels, 24h+ reach, 12-02..12-08)
+## Best time (Reels, 20h+ reach, 12-03..12-09)
 | Bucket (IST) | Reels | Avg reach |
 |---|---|---|
-| 7–10 AM | 5 | ~96 (37-175) |
-| 10 AM–1 PM | 4 | ~96 (26-179) |
-| 1–4 PM | 1 | 15 |
-| 4–7 PM | 5 | ~148 (108-213 incl. 12-08 at 19 h) |
-Carousels: 2 posts (8-19 reach). Evening bucket now ~1.5x the 12:52 slot but the crash days skew it; it is only one slot (Slot B), so no schedule change recommended yet; today's 15:22 test checks if later = better.
+| 7–10 AM | 4 | ~77 (38-123) |
+| 10 AM–1 PM | 4 | ~98 (28-179; 65 at 11:42) |
+| 1–4 PM | 3 | ~83 (16, 51 → 13:44/12:57; 99 at 15:23) |
+| 4–7 PM | 5 | **~170** (105-361) |
+Carousels: 1 post (12-08, 11 reach), too few. The 4–7 PM bucket is ~1.9x the Slot A bucket, but it is already Slot B's time; Slot A can move only within 12:07-15:22 to keep 3 h gaps. 15:22 has 1 result (99), keep testing.
 
 ## Learnings
-1. Best themes: trending exercise versus (Japanese walking 179) and Indian food / wedding-season tips (shaadi buffet 213, 11 PM cravings 153).
-2. Evening (6:25 PM) Reels never crashed; every daytime Reel since 12-05 did, whatever the hook, topic or length (15.4 s versus also flopped).
-3. Flop: daytime posting since 12-05 (15-52 reach). No hook style is retired: the crash hits every style equally.
+1. Best themes: Indian food / wedding-season tips (shaadi 361, craving 155) and trending exercise versus (Japanese walking 179). Winter foods list = most shares (6).
+2. Later = better so far: evening Reels never crashed, 15:23 myth beat every 12:52-13:45 myth since 12-05. Morning Reels are recovering today (86 reach in 3.5 h).
+3. Flop: 12:52-13:45 myth Reels 12-05..12-08 (16-51). Every hook style was hit equally, so no hook is retired.
 
-## Tuning (2026-12-09)
-- ONE change: publish today's myth Reel at **15:22 IST** (the explore candidate that was never applied because update_trigger is blocked) instead of ~12:55, to test whether a later slot escapes the daytime crash. 15:22 is 3 h 40 min after the 11:42 exercise Reel and exactly 3 h before the 18:22 tips Reel. Check: 24 h reach of today's myth Reel vs 15-50 (12:52-13:45 crash Reels).
+## Tuning (2026-12-10)
+- No new change. The 15:22 time test runs a 2nd day (the owner's 12:19 image post forces ≥ 15:19 anyway). Check: 24 h reach of today's rope/run myth Reel vs 99 (12-09, 15:23) and 16-51 (12:52-13:45 crash band).
+- Bigger-change rule: 7-day follows 0 and Reel reach down 2 weeks running (165 → 108). The bigger change already in play is the move to 15:22; if both 15:22 Reels beat 100 reach, recommend the owner set the trigger to 15:22.
 
 ## Plan today
-- Slot A: myth Reel "ZONE 2 = SLOW WALK?" (myth question, trending exercise topic, MYTH: brisk not slow, talk test), 15.7 s incl. 5 short VO lines, published ~15:22 IST.
-- Next versus myth (needs 1 more this week): "Skipping rope or running?" or "Makhana or peanuts?".
+- Slot A: myth Reel "SKIP ROPE OR RUN?" (versus, 2nd versus this week, FACT: both burn fat; rope fits a small room; 30 s on / 30 s off), 14.9 s incl. 5 short VO lines, publish ~15:22 IST (3 h after the owner's 12:19 image).
+- Next topics: 10-min walk after meals, then a wedding-season versus (rasgulla or gulab jamun?) inspired by the shaadi buffet winner.
