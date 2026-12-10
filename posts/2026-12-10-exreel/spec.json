@@ -1,0 +1,23 @@
+{
+ "hook_photo": "FitDecoded_01.jpg",
+ "focus": [0.5, 0.3],
+ "label": "6 MOVES · CHEST DAY",
+ "hook": "FLAT CHEST? *6* MOVES",
+ "hook_sub": "Ghar ya gym, dono chalega!",
+ "outro_photo": "FitDecoded_41.jpg",
+ "save": "for your next chest day",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {"name": "Arm *Swing*", "clip": "men__stretching-dynamic-chest-stretch.mp4", "targets": ["Chest", "Shoulders"], "cues": ["Warm-up, arms open wide", "Swing slow, no jerks"], "reps": "10 swings"},
+  {"name": "Band High *Fly*", "clip": "men__band-high-fly.mp4", "targets": ["Lower chest", "Front delts"], "cues": ["Band tied up high", "Hands meet near hips"], "reps": "12 reps"},
+  {"name": "Hammer *Press*", "clip": "men__dumbbell-lying-hammer-press.mp4", "targets": ["Chest", "Triceps"], "cues": ["Palms face each other", "Lower slow to chest"], "reps": "10 reps"},
+  {"name": "Incline *Fly*", "clip": "men__dumbbell-incline-fly.mp4", "targets": ["Upper chest", "Front delts"], "cues": ["Soft bend in elbows", "Open till chest stretches"], "reps": "10 reps"},
+  {"name": "Ball *Fly*", "clip": "men__dumbbell-fly-on-exercise-ball.mp4", "targets": ["Chest", "Core"], "cues": ["Upper back on the ball", "Hips up, light weights"], "reps": "10 reps"},
+  {"name": "Chest *Dips*", "clip": "men__chest-dips.mp4", "targets": ["Lower chest", "Triceps"], "cues": ["Lean forward a little", "Go half way if new"], "reps": "6-8 reps"}
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~60 sec between rounds",
+ "send": "Send this to your gym buddy"
+}
