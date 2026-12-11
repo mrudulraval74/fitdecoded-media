@@ -1,0 +1,98 @@
+{
+ "hook_photo": "FitDecoded_02.jpg",
+ "focus": [
+  0.5,
+  0.3
+ ],
+ "label": "6 MOVES · GLUTE DAY",
+ "hook": "ONLY SQUATS? *6* MOVES",
+ "hook_sub": "Squat se aage bhi kuch hai!",
+ "outro_photo": "FitDecoded_47.jpg",
+ "save": "for your next leg day",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Hip *Circles*",
+   "clip": "girl__stretching-hip-circles-stretch.mp4",
+   "targets": [
+    "Hips",
+    "Glutes"
+   ],
+   "cues": [
+    "Warm-up, hands on hips",
+    "Slow big circles"
+   ],
+   "reps": "10 each way"
+  },
+  {
+   "name": "Front *Squat*",
+   "clip": "girl__dumbbell-front-squat-2.mp4",
+   "targets": [
+    "Glutes",
+    "Quads"
+   ],
+   "cues": [
+    "Dumbbells at shoulders",
+    "Sit back, chest up"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Ball Hip *Lift*",
+   "clip": "girl__lying-hip-lift-on-stability-ball.mp4",
+   "targets": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Upper back on the ball",
+    "Squeeze glutes at top"
+   ],
+   "reps": "15 reps"
+  },
+  {
+   "name": "Band *Kickback*",
+   "clip": "girl__band-one-leg-kickback-bent-position.mp4",
+   "targets": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Hands on a bench",
+    "Kick back, no back arch"
+   ],
+   "reps": "12 each leg"
+  },
+  {
+   "name": "Hip *Extension*",
+   "clip": "girl__band-bent-over-hip-extension.mp4",
+   "targets": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Hold a support, lean in",
+    "Leg straight, push back"
+   ],
+   "reps": "12 each leg"
+  },
+  {
+   "name": "1-Leg *Squat*",
+   "clip": "girl__dumbbell-single-leg-squat.mp4",
+   "targets": [
+    "Glutes",
+    "Quads"
+   ],
+   "cues": [
+    "Hold a wall if new",
+    "Go only half way"
+   ],
+   "reps": "6 each leg"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~60 sec between rounds",
+ "send": "Send this to your leg-day buddy"
+}
