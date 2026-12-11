@@ -18,10 +18,11 @@
 - [x] (2026-12-08) Incline walk or running for fat loss? (both work; incline walk is easier on joints, running burns more per minute; pick the one you'll repeat) [versus] — question CTA
 - [x] (2026-12-09) Zone 2 cardio = just a slow walk? (MYTH: breathing a bit harder but can still talk in full sentences; brisk walk, easy cycle) [myth question] — question CTA
 - [x] (2026-12-10) Skipping rope or running: which is better at home? (both great cardio; rope fits a small room, start with 30 s rounds) [versus] — question CTA
-- [ ] 10-min walk after meals really helps? (FACT: a short walk after eating can help lower the after-meal blood sugar rise; easy habit after lunch/dinner) [myth question] — question CTA
+- [x] (2026-12-11) 10-min walk after meals really helps? (FACT: a short walk after eating can help lower the after-meal blood sugar rise; easy habit after lunch/dinner) [myth question] — question CTA (published as desi-belief hook "100 STEPS AFTER DINNER?")
+<!-- Added 2026-12-11 daily review: Indian food / shaadi-season topics lead (shaadi buffet 361 reach = best Reel of the month); exercise-trend myth Reels fell to 16-101 reach. -->
+- [ ] Skip lunch before a shaadi dinner to "save calories"? (MYTH: you arrive starving and overeat; light lunch with dal/curd + protein, then 1 plate at the buffet) [myth question] — question CTA
+- [ ] Gajar halwa every day in winter is healthy because it has carrots? (carrots yes, but ghee + sugar + khoa; 1 small katori, not daily) [mummy/desi belief] — question CTA
 - [ ] Rasgulla or gulab jamun at the shaadi? (rasgulla is not fried, usually fewer calories; squeeze the syrup, 1 piece is enough) [versus] — question CTA (added 2026-12-10, inspired by shaadi buffet 361 reach)
-- [ ] Neck stiff from phone all day? 4 moves (chin tuck, wall angel, doorway stretch, band pull-apart) [problem] — question CTA
-- [ ] Knees hurt when you squat? 3 form fixes (knees follow toes, sit back, smaller range first; pain that stays = see a physio) [problem] — question CTA
 - [x] 2026-12-10 RETIRED as near-duplicate (makhana in 12-01 6 PM swaps, peanuts in 12-09 healthy fats) Makhana or peanuts: better evening snack? (makhana = big bowl, fewer calories; peanuts = more protein but calorie-dense, 1 handful) [versus] — question CTA
 - [ ] Masala oats or poha: which breakfast is healthier? (packet masala oats = salt + flavour; poha with peas + peanuts + curd works well) [versus] — question CTA
 - [ ] Brown rice or white rice for weight loss? (brown has more fibre, calories almost the same; katori size + dal matter more) [versus] — question CTA
@@ -33,11 +34,6 @@
 - [x] (2026-12-04) 10K steps or Japanese walking? (FACT: 3 min fast / 3 min slow x 5 rounds builds more fitness than one easy pace; steps still count) [versus] — question CTA
 - [x] (2026-12-05) 75 Hard: two workouts a day = faster results? (MYTH for beginners: recovery + consistency win; 1 good session + steps) [myth question] — question CTA
 - [x] 2026-12-06 Stop doing 100 crunches for belly fat (spot reduction is a myth; plank, dead bug, food + steps) [mistake] — question CTA
-- [ ] Pilates or weights for women? (both build strength; weights for bone + muscle, pilates for control; mix) [versus] — question CTA
-- [ ] Stiff back after sitting all day? 5-min mobility routine (cat-cow, hip flexor stretch, thoracic twist) [problem] — question CTA
-- [ ] Ice bath after gym builds more muscle? (MYTH: right after lifting it may slow muscle gains; sleep + protein first) [myth question] — question CTA
-- [ ] HYROX-style home workout: 4 moves, no machines (squat, lunges, burpees, carry with water bottles) [list promise] — question CTA
-- [ ] Start running from zero? Walk-run plan (1 min jog, 2 min walk; run club tips) [problem] — question CTA
 <!-- Added 2026-11-29 weekly review (trends: winter foods, wedding season, protein + fibre craze, New Year resolutions). Hook style in [brackets]. -->
 - [x] (2026-12-03) Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
 - [ ] Mummy says winter laddoo (methi/gond) is a must? (nutritious but ghee + gur add up; 1 small laddoo, not 3) [mummy/desi belief] — question CTA
@@ -87,3 +83,11 @@
 - [ ] Lost 2 kg in 3 days on a crash diet = fat loss? (MYTH, mostly water) — keyword CRASH
 - [ ] Weekly weigh-in vs daily: which tells the truth? (FACT, weekly average) — keyword WEEKLY
 - [ ] Gym 6 months, still no abs? (FACT: abs show with lower body fat, not more crunches) — question CTA
+<!-- Exercise-trend myths moved down 2026-12-11 (incline 16, rope 44, zone 2 101 reach vs food Reels 98-361). -->
+- [ ] Neck stiff from phone all day? 4 moves (chin tuck, wall angel, doorway stretch, band pull-apart) [problem] — question CTA
+- [ ] Knees hurt when you squat? 3 form fixes (knees follow toes, sit back, smaller range first; pain that stays = see a physio) [problem] — question CTA
+- [ ] Pilates or weights for women? (both build strength; weights for bone + muscle, pilates for control; mix) [versus] — question CTA
+- [ ] Stiff back after sitting all day? 5-min mobility routine (cat-cow, hip flexor stretch, thoracic twist) [problem] — question CTA
+- [ ] Ice bath after gym builds more muscle? (MYTH: right after lifting it may slow muscle gains; sleep + protein first) [myth question] — question CTA
+- [ ] HYROX-style home workout: 4 moves, no machines (squat, lunges, burpees, carry with water bottles) [list promise] — question CTA
+- [ ] Start running from zero? Walk-run plan (1 min jog, 2 min walk; run club tips) [problem] — question CTA
