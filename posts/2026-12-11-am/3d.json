@@ -1,0 +1,6 @@
+{
+ "items": [
+  {"obj": "roti", "t": 0.0, "dur": 2.3, "x": 560, "y": 140, "size": 440, "motion": "fly"},
+  {"obj": "text", "text": "WALK", "t": 8.2, "dur": 4.2, "x": 580, "y": 1130, "size": 380, "motion": "spin"}
+ ]
+}

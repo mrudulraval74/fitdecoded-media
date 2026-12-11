@@ -1,0 +1,91 @@
+{
+ "topic": "100 steps after dinner? Walk after meals helps (FACT)",
+ "keyword": "WALK",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.3,
+   "photo": "FitDecoded_28.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "DADI'S RULE",
+   "headline": "100 STEPS *AFTER* DINNER?",
+   "sub": "Khane ke baad walk?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.2,
+   "photo": "FitDecoded_16.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "verdict": "FACT",
+   "headline": "Dadi was *right*.",
+   "sub": "Dadi sahi thi"
+  },
+  {
+   "type": "explain",
+   "dur": 3.6,
+   "photo": "FitDecoded_08.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "WHY IT WORKS",
+   "headline": "Muscles *use* the sugar",
+   "stats": [
+    [
+     "person-walking",
+     "~10 MIN",
+     "",
+     "easy pace is enough"
+    ],
+    [
+     "utensils",
+     "SOON",
+     "",
+     "after a meal"
+    ]
+   ],
+   "sub": "Walk se sugar spike kam"
+  },
+  {
+   "type": "list",
+   "dur": 4.2,
+   "photo": "FitDecoded_34.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "TRY THIS",
+   "items": [
+    [
+     "person-walking",
+     "10-Min Walk",
+     "Soon after eating"
+    ],
+    [
+     "stairs",
+     "Terrace Laps",
+     "No park needed"
+    ],
+    [
+     "phone",
+     "Call + Walk",
+     "Talk while you walk"
+    ]
+   ],
+   "sub": "Chhat pe bhi chalega"
+  },
+  {
+   "type": "cta",
+   "dur": 3.1,
+   "head": "COMMENT YOUR PICK",
+   "tag": "WALK or SOFA?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}
