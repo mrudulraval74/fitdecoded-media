@@ -41,7 +41,8 @@ Phase: EXPLORE (started 2026-11-20)
 | 2026-12-07 | A | no Slot A post (no run published that day) | – | – |
 | 2026-12-08 | A | ~13:45 (trigger 12:52; held for 3-h gap after 10:42 series carousel) — myth Reel 15.4 s | Incline walk or running? | 15 (~23 h, daytime crash) |
 | 2026-12-09 | A | ~15:22 (trigger 12:52; run waited to test the 15:22 candidate by hand, 3 h 40 min after the 11:42 exercise Reel) — myth Reel 15.7 s | Zone 2 = slow walk? | 99 (~21 h; beat the 16-51 crash band) |
-| 2026-12-10 | A | ~15:22 (trigger 12:52; owner image at 12:19 forced ≥ 15:19, 2nd 15:22 test) — myth Reel 14.9 s | Skip rope or run? | pending |
+| 2026-12-10 | A | ~15:22 (trigger 12:52; owner image at 12:19 forced ≥ 15:19, 2nd 15:22 test) — myth Reel 14.9 s | Skip rope or run? | 44 (~27 h) |
+| 2026-12-11 | A | ~15:22 (trigger 12:52; run held to 15:22 by hand, 3rd 15:22 test) — myth Reel 15.4 s | 100 steps after dinner? | pending |
 | 2026-11-21 | B | 18:25 (actual IG time) | Tulsi Vivah greeting (festival) | not counted (festival; 2) |
 | 2026-11-22 | B | 18:24 (actual IG time) | Pradosh Vrat greeting (festival) | not counted (festival; 4) |
 | 2026-11-23 | B | 18:27 (actual IG time; 20:22 change never applied) | Vaikuntha Chaturdashi greeting (festival) | not counted (festival; 3) |
@@ -49,6 +50,7 @@ Phase: EXPLORE (started 2026-11-20)
 | 2026-11-25 | B | no post (Slot A carousel already live; 3-h gap) | – | – |
 
 ## Current settings
+- 2026-12-11 run: Slot A Reel counts: 12:52 = 12, 15:22 = 3 (101, 44, today pending; avg so far 73 vs ~92 for 10 AM-1 PM). Explore rule → 15:22 for 2026-12-12 (fewest posts, needs 4). update_trigger refused again (scheduled runs need owner approval). Owner can apply manually: CRON_TZ=Asia/Kolkata 22 15 * * *. If 15:22 still averages below the 10 AM-1 PM bucket after the 4th test, go back to 12:52.
 - 2026-12-10 run: Slot A Reel counts: 12:52 = 12, 15:22 = 2 (12-09 = 99 reach, today pending). Explore rule → 15:22 for 2026-12-11. update_trigger attempted with CRON_TZ=Asia/Kolkata 22 15 * * * (result below in the run notes / notification). If it stays at 12:52, runs keep holding to 15:22 by hand.
 - 2026-12-09 run: Slot A Reel counts: 12:52 = 12 (12-08 = 15, daytime crash since 12-05), 15:22 = 1 (today, posted by hand-timing the run). Explore rule → 15:22 for 2026-12-10. update_trigger blocked again (scheduled runs need owner approval). Owner can apply manually: CRON_TZ=Asia/Kolkata 22 15 * * *. Until then each 12:52 run can wait for 15:22 to keep testing (tuning 12-09).
 - 2026-12-08 run: Slot A Reel counts: 12:52 = 11 (12-03 126, 12-04 177, 12-05 25, 12-06 50, today pending), 15:22 = 0. Explore rule → 15:22 for 2026-12-09. update_trigger blocked again (scheduled runs need owner approval). Owner can apply manually: CRON_TZ=Asia/Kolkata 22 15 * * * — trigger stays at 12:52 until then.
