@@ -1,0 +1,1 @@
+{"items": [{"obj": "text", "text": "SUGAR", "t": 0.0, "dur": 2.4, "x": 60, "y": 640, "size": 440, "motion": "fly"}, {"obj": "apple", "t": 0.3, "dur": 2.1, "x": 620, "y": 800, "size": 360, "motion": "spin"}]}

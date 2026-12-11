@@ -1,0 +1,22 @@
+{
+ "label": "READ THE LABEL",
+ "headline": "SUGAR HIDING IN YOUR *FRIDGE*?",
+ "sub": "3 easy swaps · same taste, less added sugar",
+ "photo": "FitDecoded_37.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "HIDDEN SUGAR", "icon": "xmark", "items": [
+   ["1f9c3", "Packaged juice", "even \"no added sugar\"", "", "sugar, little fibre"],
+   ["1f345", "Ketchup", "on poha, sandwich", "", "sugar in every spoon"],
+   ["1f964", "Flavoured milk", "1 bottle", "", "lots of added sugar"]
+  ]},
+  {"name": "PICK INSTEAD", "icon": "check", "items": [
+   ["1f34a", "Whole fruit", "orange, guava", "", "fibre keeps you full"],
+   ["1f33f", "Green chutney", "pudina-dhaniya", "", "homemade, fresh"],
+   ["2615", "Plain milk", "add haldi or elaichi", "", "you control the sugar"]
+  ]}
+ ],
+ "tip": "Read the label: sugar has many names (glucose, syrup, sucrose).",
+ "hook": 2.4,
+ "step": 1.2
+}
