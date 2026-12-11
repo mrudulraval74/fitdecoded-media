@@ -29,7 +29,7 @@ Rules:
 - [x] 2026-12-09 (as "Scared of fat? Eat these": EAT DAILY peanuts/mixed nuts/seeds vs GO EASY ghee/cooking oil/fried snacks, Hindi VO + 3D, 10.2 s) Healthy fats in Indian food (nuts, seeds, ghee in small amounts, mustard oil, peanuts) — no claims
 - [x] 2026-12-10 (as "Boring office tiffin? Pack these": VEG rajma-rice/paneer roll/curd rice vs EGG/NON-VEG egg bhurji/chicken curry/egg sandwich, Hindi VO + 3D, 10.2 s) Office lunch box ideas (rajma-rice, paneer roll, egg bhurji + roti, curd rice + sprouts)
 - [x] 2026-12-10 RETIRED as near-duplicate (same foods as 11-27 high-protein foods + 11-23 dal-roti protein) Protein add-ons to any meal (curd, roasted chana, paneer cubes, eggs, sprouts, milk)
-- [ ] Hidden sugar foods (packaged juice, flavoured yogurt, ketchup, biscuits, energy bars)
+- [x] 2026-12-11 (as "Sugar hiding in your fridge?": HIDDEN SUGAR packaged juice/ketchup/flavoured milk vs PICK whole fruit/green chutney/plain milk, Hindi VO + 3D, 10.2 s) Hidden sugar foods (packaged juice, flavoured yogurt, ketchup, biscuits, energy bars)
 - [ ] Budget protein under ₹30 (eggs, soya chunks, chana, peanuts, curd, dal)
 - [ ] Better sleep evening habits (light dinner, less caffeine after 4 PM, warm milk if you like) — general only
 - [ ] Street food swaps (pani puri → sprouts chaat, samosa → dhokla, vada pav → idli)

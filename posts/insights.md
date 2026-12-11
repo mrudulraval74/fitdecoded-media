@@ -89,3 +89,4 @@ Carousels: 1 (12-08, 12 reach), too few. 4–7 PM is ~1.7x-3x every other bucket
 ## Plan for today
 - Slot A myth Reel "100 steps after dinner?" (FACT, 15.4 s, Hindi VO + 3D roti/WALK), published at ~15:22 (explore rule, 3rd 15:22 test).
 - 2026-12-11 15:22: published 18100315355160607 (FB reel 1399566756582279_122113027521559948). No new comments in the last 7 days (Windsor returned 0).
+- 2026-12-11 18:25 Slot B: published "Sugar hiding in your fridge?" tips Reel 17935859433161838 (FB reel ✓, Threads not connected). Earlier Reels today (cached ~18:20 IST): glute exercise Reel 120 views / 100 reach / 3 shares / 1 save (~15 h, on track vs ~95 median); "100 steps after dinner?" myth Reel 35 views / 27 reach / 0 shares / 0 saves after ~3 h (early).
