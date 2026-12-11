@@ -88,3 +88,4 @@ Carousels: 1 (12-08, 12 reach), too few. 4–7 PM is ~1.7x-3x every other bucket
 
 ## Plan for today
 - Slot A myth Reel "100 steps after dinner?" (FACT, 15.4 s, Hindi VO + 3D roti/WALK), published at ~15:22 (explore rule, 3rd 15:22 test).
+- 2026-12-11 15:22: published 18100315355160607 (FB reel 1399566756582279_122113027521559948). No new comments in the last 7 days (Windsor returned 0).
