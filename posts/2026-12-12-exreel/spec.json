@@ -1,0 +1,95 @@
+{
+ "hook_photo": "FitDecoded_45.jpg",
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "label": "6 MOVES · CALF DAY",
+ "hook": "THIN *CALVES*? 6 MOVES",
+ "hook_sub": "Bas ek step aur dumbbell chahiye!",
+ "outro_photo": "FitDecoded_17.jpg",
+ "save": "for your next leg day",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Ankle *Circles*",
+   "clip": "men__stretching-feet-and-ankles-rotation-stretch.mp4",
+   "targets": [
+    "Ankles",
+    "Calves"
+   ],
+   "cues": [
+    "Warm-up, sit tall",
+    "Slow circles both ways"
+   ],
+   "reps": "10 each way"
+  },
+  {
+   "name": "Calf *Raise*",
+   "clip": "men__dumbbell-standing-calf-raise.mp4",
+   "targets": [
+    "Calves"
+   ],
+   "cues": [
+    "Heels off a step",
+    "Rise high, lower slow"
+   ],
+   "reps": "15 reps"
+  },
+  {
+   "name": "Seated *Raise*",
+   "clip": "men__dumbbell-seated-calf-raise.mp4",
+   "targets": [
+    "Calves",
+    "Soleus"
+   ],
+   "cues": [
+    "Dumbbell on your knees",
+    "Push up on your toes"
+   ],
+   "reps": "15 reps"
+  },
+  {
+   "name": "Donkey *Raise*",
+   "clip": "men__donkey-calf-raise.mp4",
+   "targets": [
+    "Calves"
+   ],
+   "cues": [
+    "Hands on a bench",
+    "Back flat, heels up"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Jump *Rope*",
+   "clip": "men__jump-rope.mp4",
+   "targets": [
+    "Calves",
+    "Heart"
+   ],
+   "cues": [
+    "Small hops on toes",
+    "Soft knees"
+   ],
+   "reps": "30 sec"
+  },
+  {
+   "name": "Stair *Stretch*",
+   "clip": "men__stretching-stairs-calf-stretch.mp4",
+   "targets": [
+    "Calves"
+   ],
+   "cues": [
+    "Heel drops off the step",
+    "Hold, breathe slow"
+   ],
+   "reps": "20 sec each"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~60 sec between rounds",
+ "send": "Send this to your leg-day buddy"
+}
