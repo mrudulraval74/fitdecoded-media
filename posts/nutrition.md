@@ -30,8 +30,8 @@ Rules:
 - [x] 2026-12-10 (as "Boring office tiffin? Pack these": VEG rajma-rice/paneer roll/curd rice vs EGG/NON-VEG egg bhurji/chicken curry/egg sandwich, Hindi VO + 3D, 10.2 s) Office lunch box ideas (rajma-rice, paneer roll, egg bhurji + roti, curd rice + sprouts)
 - [x] 2026-12-10 RETIRED as near-duplicate (same foods as 11-27 high-protein foods + 11-23 dal-roti protein) Protein add-ons to any meal (curd, roasted chana, paneer cubes, eggs, sprouts, milk)
 - [x] 2026-12-11 (as "Sugar hiding in your fridge?": HIDDEN SUGAR packaged juice/ketchup/flavoured milk vs PICK whole fruit/green chutney/plain milk, Hindi VO + 3D, 10.2 s) Hidden sugar foods (packaged juice, flavoured yogurt, ketchup, biscuits, energy bars)
-- [ ] Budget protein under ₹30 (eggs, soya chunks, chana, peanuts, curd, dal)
-- [ ] Better sleep evening habits (light dinner, less caffeine after 4 PM, warm milk if you like) — general only
+- [ ] (2026-12-12 skipped: same main foods as 11-27 high-protein foods; needs a new angle/foods before use) Budget protein under ₹30 (eggs, soya chunks, chana, peanuts, curd, dal)
+- [x] 2026-12-12 (as "Sleepy but can't sleep?": SKIP late chai/coffee/heavy late dinner/phone in bed vs DO light early dinner/book not phone/same bedtime, Hindi VO + 3D, 10.2 s) Better sleep evening habits (light dinner, less caffeine after 4 PM, warm milk if you like) — general only
 - [ ] Street food swaps (pani puri → sprouts chaat, samosa → dhokla, vada pav → idli)
 - [x] 2026-12-10 RETIRED as near-duplicate (11-21 rice vs roti + 11-30 thali plate rule) Rice vs roti vs millet: portions that fit (1 katori rice ≈ 2 roti, add dal + sabzi)
 - [ ] Winter soup ideas (tomato, dal shorba, mixed veg, chicken clear soup; skip cream/cornflour packets)

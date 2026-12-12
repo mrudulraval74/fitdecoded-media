@@ -90,3 +90,4 @@ Carousels: only 2 in 30 days (14, 21 reach), no bucket has ≥ 5, so no carousel
 
 ## Plan for today
 Myth Reel "SKIP LUNCH BEFORE SHAADI?" (MYTH: you overeat later; light lunch dal/roti/curd, evening roasted chana or fruit, 1 glass water before you leave), published 15:22 IST.
+- Slot B 18:31 IST: tips Reel "Sleepy but can't sleep?" (evening sleep habits) published. Today's earlier Reels at ~18:25 IST: calves exercise Reel (09:13) 112 views / 96 reach / 0 shares / 0 saves; shaadi myth Reel (15:22) 133 views / 106 reach / 0 shares / 0 saves after ~3 h, already above the 100-reach bar for the 15:22 test.
