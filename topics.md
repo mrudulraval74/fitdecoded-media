@@ -20,7 +20,7 @@
 - [x] (2026-12-10) Skipping rope or running: which is better at home? (both great cardio; rope fits a small room, start with 30 s rounds) [versus] — question CTA
 - [x] (2026-12-11) 10-min walk after meals really helps? (FACT: a short walk after eating can help lower the after-meal blood sugar rise; easy habit after lunch/dinner) [myth question] — question CTA (published as desi-belief hook "100 STEPS AFTER DINNER?")
 <!-- Added 2026-12-11 daily review: Indian food / shaadi-season topics lead (shaadi buffet 361 reach = best Reel of the month); exercise-trend myth Reels fell to 16-101 reach. -->
-- [ ] Skip lunch before a shaadi dinner to "save calories"? (MYTH: you arrive starving and overeat; light lunch with dal/curd + protein, then 1 plate at the buffet) [myth question] — question CTA
+- [x] (2026-12-12) Skip lunch before a shaadi dinner to "save calories"? (MYTH: you arrive starving and overeat; light lunch with dal/curd + protein, then 1 plate at the buffet) [myth question] — question CTA
 - [ ] Gajar halwa every day in winter is healthy because it has carrots? (carrots yes, but ghee + sugar + khoa; 1 small katori, not daily) [mummy/desi belief] — question CTA
 - [ ] Rasgulla or gulab jamun at the shaadi? (rasgulla is not fried, usually fewer calories; squeeze the syrup, 1 piece is enough) [versus] — question CTA (added 2026-12-10, inspired by shaadi buffet 361 reach)
 - [x] 2026-12-10 RETIRED as near-duplicate (makhana in 12-01 6 PM swaps, peanuts in 12-09 healthy fats) Makhana or peanuts: better evening snack? (makhana = big bowl, fewer calories; peanuts = more protein but calorie-dense, 1 handful) [versus] — question CTA

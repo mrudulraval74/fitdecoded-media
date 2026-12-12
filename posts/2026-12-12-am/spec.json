@@ -1,0 +1,91 @@
+{
+ "topic": "Skip lunch before a shaadi dinner to save calories? (MYTH)",
+ "keyword": "LUNCH",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.3,
+   "photo": "FitDecoded_25.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "SAVING CALORIES?",
+   "headline": "SKIP LUNCH *BEFORE* SHAADI?",
+   "sub": "Shaadi se pehle lunch skip?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.2,
+   "photo": "FitDecoded_29.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "verdict": "MYTH",
+   "headline": "You eat *more* later.",
+   "sub": "Bhookhe pet = double plate"
+  },
+  {
+   "type": "explain",
+   "dur": 3.6,
+   "photo": "FitDecoded_04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "WHY IT BACKFIRES",
+   "headline": "Hunger *wins* at buffets",
+   "stats": [
+    [
+     "utensils",
+     "OVEREAT",
+     "",
+     "when starving"
+    ],
+    [
+     "cookie-bite",
+     "JUNK",
+     "",
+     "fried + sweet cravings"
+    ]
+   ],
+   "sub": "Bhook mein sab double"
+  },
+  {
+   "type": "list",
+   "dur": 4.2,
+   "photo": "FitDecoded_23.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "label": "DO THIS INSTEAD",
+   "items": [
+    [
+     "bowl-food",
+     "Light Lunch",
+     "Dal, roti, curd"
+    ],
+    [
+     "seedling",
+     "Evening Snack",
+     "Roasted chana or fruit"
+    ],
+    [
+     "glass-water",
+     "Water First",
+     "1 glass before you leave"
+    ]
+   ],
+   "sub": "Halka khao, bhookhe mat jao"
+  },
+  {
+   "type": "cta",
+   "dur": 3.0,
+   "head": "COMMENT YOUR PICK",
+   "tag": "LUNCH or SKIP?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}

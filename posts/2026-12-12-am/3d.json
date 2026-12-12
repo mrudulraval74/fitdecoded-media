@@ -1,0 +1,4 @@
+{"items": [
+ {"obj": "bowl", "t": 0.0, "dur": 2.3, "x": 560, "y": 140, "size": 440, "motion": "fly"},
+ {"obj": "roti", "t": 8.1, "dur": 4.2, "x": 580, "y": 1130, "size": 380, "motion": "spin"}
+]}

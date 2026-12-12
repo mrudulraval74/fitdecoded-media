@@ -29,64 +29,64 @@
 - Changes: exercise Reel 5 moves (~18 s); tips Reel max 6 rows + 4.5 s hold; ≥ 2 versus myth Reels/week. Full audit in posts/weekly.md, log in posts/tuning.md.
 - Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
 
-Review: 2026-12-11 13:20 IST (data Nov 12 – Dec 11, Windsor cache, cache_age empty)
+Review: 2026-12-12 13:00 IST (data Nov 12 – Dec 12, Windsor, cache_age empty)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
 ## ⚠️ Alerts
-- **15:22 test day 2 lost:** 12-10 15:22 "Skip rope or run?" = **44 reach** (~27 h) vs 101 for the 12-09 15:23 Zone 2 Reel. The midday/afternoon slot is still weak in both tests; only the 6:25 PM tips Reels hold 98-361.
-- Exercise-trend myth Reels this week: incline 16, rope 44, zone 2 101. Food Reels: shaadi 361, fats 109, tiffin 98.
-- followers_count **391** on 12-11 (419 on 12-10, -28): still falling, 0 organic follows recorded.
+- **15:22 test day 3 lost too:** 12-11 15:22 "100 steps after dinner?" = **44 reach** (~21 h), even with a desi food topic. 15:22 so far: 101, 60, 44 (avg ~68). Today is test 4 (explore rule needs 4).
+- Afternoon/midday Reels are the weak slot whatever the topic: 12-05..12-11 avg reach by IST bucket: 7-10 AM 72 (4), 10 AM-1 PM 40 (4), 1-4 PM 55 (4), **4-7 PM 157 (6)**.
+- followers_count **375** on 12-12 (391 on 12-11, -16): still falling, 0 organic follows.
 - 0 comments on every post since 12-03.
 
-## Account (yesterday 12-10)
-Views 401 · reach 221 · non-follower views 260 · accounts engaged 8 · followers 391 (12-11). 7 days 12-04..12-10: 2,642 views vs 6,733 the 7 days before (that week had the 11-29/11-30 spike days; without them ~2,000).
+## Account (yesterday 12-11)
+Views 353 · reach 253 · non-follower views 302 · accounts engaged 4 · followers 375 (12-12).
 
-## Last Reels by score (≥ ~20 h, 12-03..12-10)
-| Date (IST) | Topic | Views | Reach | Shares | Saves | Comments | Score |
+## Reels 7 days vs 7 before
+| | 12-05..12-11 (18 Reels) | 11-28..12-04 (17 Reels) |
+|---|---|---|
+| Avg views | 113 | 745 (one 9.8k spike) |
+| Avg reach | 90 | 156 |
+| Avg shares / saves / follows / comments | 0.3 / 0.2 / 0 / 0 | 1.1 / 0.2 / 0 / 0.9 |
+Median Reel reach 11-28..12-11: 118.
+
+## Last 14 posts by score (≥ ~20 h)
+| Date IST | Topic | Views | Reach | Shares | Saves | Follows | Score |
 |---|---|---|---|---|---|---|---|
-| 12-08 18:25 | Shaadi buffet? Eat like this (tips) | 483 | 361 | 0 | 1 | 0 | 366 |
-| 12-04 12:59 | Steps or Japanese walking? (myth, versus) | 214 | 180 | 1 | 0 | 0 | 185 |
-| 12-06 18:27 | 11 PM craving? (tips) | 180 | 155 | 0 | 1 | 0 | 160 |
-| 12-03 18:27 | 6 winter foods (tips) | 133 | 118 | 6 | 0 | 0 | 148 |
-| 12-03 12:58 | Gur or sugar? (myth, versus) | 148 | 133 | 0 | 0 | 1 | 136 |
-| 12-03 09:13 | Stairs, tired legs? 5 moves | 138 | 125 | 0 | 0 | 0 | 125 |
+| 12-08 18:25 | Shaadi buffet? (tips) | 484 | 362 | 0 | 1 | 0 | 367 |
+| 12-06 18:27 | 11 PM craving? (tips) | 180 | 156 | 0 | 1 | 0 | 161 |
+| 12-11 09:12 | Only squats? 6 glute moves | 120 | 100 | 3 | 1 | 0 | 120 |
 | 12-05 18:26 | Eating out? (tips) | 136 | 111 | 0 | 0 | 0 | 111 |
 | 12-09 18:27 | Scared of fat? (tips) | 138 | 109 | 0 | 0 | 0 | 109 |
-| 12-10 09:15 | Flat chest? 6 moves | 129 | 95 | 2 | 0 | 0 | 105 |
+| 12-10 09:14 | Flat chest? 6 moves | 130 | 96 | 2 | 0 | 0 | 106 |
+| 12-11 18:25 | Sugar in your fridge? (tips) | 126 | 105 | 0 | 0 | 0 | 105 |
 | 12-09 15:23 | Zone 2 = slow walk? (myth) | 120 | 101 | 0 | 0 | 0 | 101 |
-| 12-10 18:26 | Office tiffin (tips, ~19 h) | 120 | 98 | 0 | 0 | 0 | 98 |
-| 12-04 09:14 | Hunched at desk? 5 back moves | 112 | 94 | 0 | 0 | 0 | 94 |
-| 12-09 11:42 | Desk job, weak core? 6 moves | 78 | 65 | 0 | 0 | 0 | 65 |
+| 12-10 18:26 | Boring office tiffin? (tips) | 121 | 98 | 0 | 0 | 0 | 98 |
+| 12-09 11:42 | Desk job, weak core? 6 moves | 79 | 66 | 0 | 0 | 0 | 66 |
+| 12-10 15:22 | Skip rope or run? (myth) | 78 | 60 | 0 | 0 | 0 | 60 |
 | 12-06 09:11 | No time for gym? 5 moves | 69 | 54 | 0 | 0 | 0 | 54 |
-| 12-06 12:57 | 100 crunches, still belly? (myth) | 65 | 52 | 0 | 0 | 0 | 52 |
-| 12-10 15:22 | Skip rope or run? (myth, versus) | 60 | 44 | 0 | 0 | 0 | 44 |
-| 12-05 09:13 | Arms 5 moves | 46 | 40 | 0 | 0 | 0 | 40 |
-| 12-05 12:57 | 75 Hard 2 workouts? (myth) | 38 | 28 | 0 | 0 | 0 | 28 |
-| 12-08 13:44 | Incline walk or running? (myth, versus) | 27 | 16 | 0 | 0 | 0 | 16 |
-Under 24 h: 12-11 09:12 Only squats? 6 glute moves 83 views / 68 reach / 3 shares / 1 save (~10 h, best shares since 12-03).
-Reels 7 days (12-04..12-10, 16 Reels): avg reach ~100, median ~95, 3 shares total, 0 follows recorded. 7 days before (11-27..12-03): avg ~160. Down 2 weeks in a row.
+| 12-11 15:22 | 100 steps after dinner? (myth) | 54 | 44 | 0 | 0 | 0 | 44 |
+| 12-08 13:44 | Incline walk or running? (myth) | 30 | 16 | 0 | 0 | 0 | 16 |
+(Owner's own image posts 14-37 reach, not counted.)
 
-## Best time (Reels, 20h+ reach, 12-03..12-10)
-| Bucket (IST) | Reels | Avg reach |
+## Best time (Reels, reach, 12-05..12-11, like with like)
+| Bucket IST | Reels | Avg reach |
 |---|---|---|
-| 7–10 AM | 5 | ~82 (40-125) |
-| 10 AM–1 PM | 5 | ~92 (28-180) |
-| 1–4 PM | 3 | ~54 (16, 101, 44) |
-| 4–7 PM | 6 | **~159** (98-361) |
-Carousels: 1 (12-08, 12 reach), too few. 4–7 PM is ~1.7x-3x every other bucket but is Slot B's time. 15:22 = 2 results (101, 44, avg 73), no better than 12:52-ish so far. Explore rule continues (15:22 has 2 posts < 4).
+| 7-10 AM | 4 | 72 |
+| 10 AM-1 PM | 4 | 40 |
+| 1-4 PM | 4 | 55 |
+| 4-7 PM | 6 | 157 (109 without the 362 shaadi Reel) |
+| 7-10 PM | 0 | – |
+Carousels: only 2 in 30 days (14, 21 reach), no bucket has ≥ 5, so no carousel time change.
 
 ## Learnings
-1. Best theme: Indian food / shaadi-season tips (361, 155, 118 with 6 shares). Exercise-trend myths faded after Japanese walking (180 → 28, 52, 16, 101, 44).
-2. Best cover style: food photo + question about a real daily habit (shaadi buffet, craving). Gym/running photos on myth Reels underperform.
-3. Flopped: versus exercise myths at midday (incline 16, rope 44). Desi-belief hook not tried since 11-21, so test it.
+- Best theme: Indian food tips at ~6:25 PM (shaadi buffet 362 = best of the month); food is the theme that travels, especially shaadi/wedding-season.
+- Best cover style: specific desi situation + question ("Shaadi buffet tonight?", "Only squats for glutes?"); problem-hook 6-move exercise Reels get the only shares (3, 2).
+- Flopped: every myth Reel posted 12:52-15:22 since 12-05 (16-101 reach), both exercise and food topics, so the time slot (not the topic) is the main suspect.
 
-## Tuning (2026-12-11)
-- One change: myth slot goes back to **Indian food / desi-habit topics** with a desi-belief hook today ("100 STEPS AFTER DINNER?", label DADI'S RULE, thali cover photo). Exercise-trend topics moved down in topics.md; 2 shaadi/winter food topics added at the top.
-- Bigger-change trigger met (0 follows, Reel reach down 2 weeks: ~165 → ~108 → ~100): the topic theme change is today's bigger change.
-- Check: 24 h reach of today's myth Reel vs 44 (rope) / 101 (zone 2) and vs ~95 median.
+## Tuning (2026-12-12)
+- No new change: 15:22 time test day 4 (last one the explore rule needs). Topic stays Indian food + shaadi season ("Skip lunch before shaadi?", myth-question hook), Reel 15.3 s.
+- Decision rule for tomorrow: if today's 15:22 Reel is also < ~100 reach, 15:22 loses (avg < 10 AM-1 PM bucket's old ~150 band); next step to test is a later slot (≥ 3 h after 9:07 and ≥ 3 h before 6:22 leaves only 12:07-15:22, so the owner may want to move the myth Reel to ~21:00, after the strong 6 PM tips Reel; flagged for the weekly review, not changed here).
 
 ## Plan for today
-- Slot A myth Reel "100 steps after dinner?" (FACT, 15.4 s, Hindi VO + 3D roti/WALK), published at ~15:22 (explore rule, 3rd 15:22 test).
-- 2026-12-11 15:22: published 18100315355160607 (FB reel 1399566756582279_122113027521559948). No new comments in the last 7 days (Windsor returned 0).
-- 2026-12-11 18:25 Slot B: published "Sugar hiding in your fridge?" tips Reel 17935859433161838 (FB reel ✓, Threads not connected). Earlier Reels today (cached ~18:20 IST): glute exercise Reel 120 views / 100 reach / 3 shares / 1 save (~15 h, on track vs ~95 median); "100 steps after dinner?" myth Reel 35 views / 27 reach / 0 shares / 0 saves after ~3 h (early).
+Myth Reel "SKIP LUNCH BEFORE SHAADI?" (MYTH: you overeat later; light lunch dal/roti/curd, evening roasted chana or fruit, 1 glass water before you leave), published 15:22 IST.
