@@ -1,0 +1,22 @@
+{
+ "label": "SLEEP BETTER",
+ "headline": "SLEEPY BUT CAN'T *SLEEP*?",
+ "sub": "3 evening swaps · fall asleep easier",
+ "photo": "FitDecoded_26.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "SKIP AT NIGHT", "icon": "xmark", "items": [
+   ["2615", "Late chai/coffee", "after ~4 PM", "", "caffeine keeps you up"],
+   ["1f357", "Heavy late dinner", "oily, big plate", "", "hard to settle down"],
+   ["1f4f1", "Phone in bed", "endless scrolling", "", "bright screen, alert brain"]
+  ]},
+  {"name": "DO INSTEAD", "icon": "check", "items": [
+   ["1f372", "Light early dinner", "dal, roti, sabzi", "", "2-3 hours before bed"],
+   ["1f4d6", "Book, not phone", "last 30 minutes", "", "dim lights, calm mind"],
+   ["23f0", "Same bedtime", "even on weekends", "", "body clock stays steady"]
+  ]}
+ ],
+ "tip": "Small steps add up: try one swap tonight.",
+ "hook": 2.4,
+ "step": 1.2
+}
