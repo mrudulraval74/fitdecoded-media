@@ -25,7 +25,7 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 - [x] 2026-12-09 Abs (girl) — CORE
 - [x] 2026-12-10 Chest (men, clips not used since 11-25) — CHEST
 - [x] 2026-12-11 Hips / glutes (girl, clips not used on 11-28) — GLUTES
-- [ ] Calves + cardio finisher (men) — CARDIO
+- [x] 2026-12-12 Calves + cardio finisher (men) — CARDIO
 - [ ] Mix full body (girl) — FULLBODY
 - [ ] Legs (men) — LEGS
 - [ ] Shoulders (girl) — SHOULDERS
