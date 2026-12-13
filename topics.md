@@ -22,7 +22,7 @@
 <!-- Added 2026-12-11 daily review: Indian food / shaadi-season topics lead (shaadi buffet 361 reach = best Reel of the month); exercise-trend myth Reels fell to 16-101 reach. -->
 - [x] (2026-12-12) Skip lunch before a shaadi dinner to "save calories"? (MYTH: you arrive starving and overeat; light lunch with dal/curd + protein, then 1 plate at the buffet) [myth question] — question CTA
 - [ ] Gajar halwa every day in winter is healthy because it has carrots? (carrots yes, but ghee + sugar + khoa; 1 small katori, not daily) [mummy/desi belief] — question CTA
-- [ ] [IT/desk] 1 hour of gym cancels 9 hours of sitting? (MYTH-ish: the gym helps, but long sitting still matters; stand up and walk 2-3 min every 30-45 min) [myth question] — question CTA
+- [x] 2026-12-13 [IT/desk] 1 hour of gym cancels 9 hours of sitting? (MYTH-ish: the gym helps, but long sitting still matters; stand up and walk 2-3 min every 30-45 min) [myth question] — question CTA
 - [ ] Rasgulla or gulab jamun at the shaadi? (rasgulla is not fried, usually fewer calories; squeeze the syrup, 1 piece is enough) [versus] — question CTA (added 2026-12-10, inspired by shaadi buffet 361 reach)
 - [ ] [Students] All-nighter before the exam = more marks? (MYTH: sleep helps memory; study in blocks, ~7-8 h sleep the night before) [myth question] — question CTA
 - [x] 2026-12-10 RETIRED as near-duplicate (makhana in 12-01 6 PM swaps, peanuts in 12-09 healthy fats) Makhana or peanuts: better evening snack? (makhana = big bowl, fewer calories; peanuts = more protein but calorie-dense, 1 handful) [versus] — question CTA

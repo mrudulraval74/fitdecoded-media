@@ -1,0 +1,91 @@
+{
+ "topic": "[IT/desk] 1 hour of gym cancels 9 hours of sitting? (MYTH)",
+ "keyword": "SIT",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.9,
+   "photo": "FitDecoded_40.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "label": "9 HRS ON A LAPTOP?",
+   "headline": "GYM *CANCELS* SITTING?",
+   "sub": "1 ghanta gym = sab theek?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.2,
+   "photo": "FitDecoded_12.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "verdict": "MYTH",
+   "headline": "Sitting still *counts*.",
+   "sub": "Gym zaroori, par kaafi nahi"
+  },
+  {
+   "type": "explain",
+   "dur": 3.6,
+   "photo": "FitDecoded_08.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "WHY",
+   "headline": "Move *through* the day",
+   "stats": [
+    [
+     "chair",
+     "SITTING",
+     "",
+     "long hours add up"
+    ],
+    [
+     "person-walking",
+     "BREAKS",
+     "",
+     "short walks help"
+    ]
+   ],
+   "sub": "Din bhar hilna zaroori"
+  },
+  {
+   "type": "list",
+   "dur": 4.2,
+   "photo": "FitDecoded_24.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "DO THIS AT WORK",
+   "items": [
+    [
+     "person-walking",
+     "Walk Break",
+     "2-3 min every ~45 min"
+    ],
+    [
+     "phone",
+     "Stand On Calls",
+     "Walk during meetings"
+    ],
+    [
+     "glass-water",
+     "Refill Water",
+     "Every refill = a walk"
+    ]
+   ],
+   "sub": "Chhote breaks, bada fark"
+  },
+  {
+   "type": "cta",
+   "dur": 3.1,
+   "head": "COMMENT YOUR PICK",
+   "tag": "SIT or WALK?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}
