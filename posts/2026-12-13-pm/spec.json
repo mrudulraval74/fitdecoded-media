@@ -1,0 +1,22 @@
+{
+ "label": "STREET FOOD SWAPS",
+ "headline": "SAMOSA OR SPROUTS *CHAAT*?",
+ "sub": "3 street food swaps · same taste, less oil",
+ "photo": "FitDecoded_23.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "SKIP DAILY", "icon": "xmark", "items": [
+   ["1f95f", "Samosa", "deep fried, maida", "", "easy to eat 3"],
+   ["1f354", "Vada pav", "fried vada + pav", "", "heavy, low protein"],
+   ["1fad3", "Chole bhature", "fried bhature", "", "very oily plate"]
+  ]},
+  {"name": "PICK INSTEAD", "icon": "check", "items": [
+   ["1f957", "Sprouts chaat", "onion, tomato, lemon", "", "protein + fibre"],
+   ["1f359", "Idli + sambar", "steamed, not fried", "", "light and filling"],
+   ["1f33d", "Roasted bhutta", "lemon + masala", "", "fibre, keeps you full"]
+  ]}
+ ],
+ "tip": "Love samosa? Keep it for once a week, not daily.",
+ "hook": 2.4,
+ "step": 1.2
+}
