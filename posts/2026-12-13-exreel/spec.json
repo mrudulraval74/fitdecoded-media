@@ -1,0 +1,98 @@
+{
+ "hook_photo": "FitDecoded_02.jpg",
+ "focus": [
+  0.5,
+  0.3
+ ],
+ "label": "6 MOVES · FULL BODY",
+ "hook": "SKINNY BUT *WEAK*?",
+ "hook_sub": "Ghar pe full body, ladies!",
+ "outro_photo": "FitDecoded_03.jpg",
+ "save": "for your next home workout",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Jog in *Place*",
+   "clip": "girl__cardio-exercises.mp4",
+   "targets": [
+    "Legs",
+    "Heart"
+   ],
+   "cues": [
+    "Warm-up, light feet",
+    "Swing your arms"
+   ],
+   "reps": "30 sec"
+  },
+  {
+   "name": "Dumbbell *RDL*",
+   "clip": "girl__single-dumbbell-stiff-leg-deadlift.mp4",
+   "targets": [
+    "Hamstrings",
+    "Glutes"
+   ],
+   "cues": [
+    "Hips back, back flat",
+    "Dumbbell close to legs"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "T *Push-up*",
+   "clip": "girl__rotate-push-up-female.mp4",
+   "targets": [
+    "Chest",
+    "Shoulders",
+    "Core"
+   ],
+   "cues": [
+    "Push up, turn to side",
+    "Knees down if needed"
+   ],
+   "reps": "6 each side"
+  },
+  {
+   "name": "Incline *Row*",
+   "clip": "girl__dumbbell-incline-row.mp4",
+   "targets": [
+    "Back",
+    "Biceps"
+   ],
+   "cues": [
+    "Chest on the bench",
+    "Elbows to your hips"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Step-*Up*",
+   "clip": "girl__jump-step-up.mp4",
+   "targets": [
+    "Quads",
+    "Glutes"
+   ],
+   "cues": [
+    "Whole foot on the step",
+    "Beginners: no jump"
+   ],
+   "reps": "10 each leg"
+  },
+  {
+   "name": "Forearm *Plank*",
+   "clip": "girl__front-plank-female.mp4",
+   "targets": [
+    "Core"
+   ],
+   "cues": [
+    "Elbows under shoulders",
+    "Squeeze glutes, breathe"
+   ],
+   "reps": "30 sec"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~60 sec between rounds",
+ "send": "Send this to your workout buddy"
+}
