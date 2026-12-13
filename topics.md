@@ -22,14 +22,21 @@
 <!-- Added 2026-12-11 daily review: Indian food / shaadi-season topics lead (shaadi buffet 361 reach = best Reel of the month); exercise-trend myth Reels fell to 16-101 reach. -->
 - [x] (2026-12-12) Skip lunch before a shaadi dinner to "save calories"? (MYTH: you arrive starving and overeat; light lunch with dal/curd + protein, then 1 plate at the buffet) [myth question] — question CTA
 - [ ] Gajar halwa every day in winter is healthy because it has carrots? (carrots yes, but ghee + sugar + khoa; 1 small katori, not daily) [mummy/desi belief] — question CTA
+- [ ] [IT/desk] 1 hour of gym cancels 9 hours of sitting? (MYTH-ish: the gym helps, but long sitting still matters; stand up and walk 2-3 min every 30-45 min) [myth question] — question CTA
 - [ ] Rasgulla or gulab jamun at the shaadi? (rasgulla is not fried, usually fewer calories; squeeze the syrup, 1 piece is enough) [versus] — question CTA (added 2026-12-10, inspired by shaadi buffet 361 reach)
+- [ ] [Students] All-nighter before the exam = more marks? (MYTH: sleep helps memory; study in blocks, ~7-8 h sleep the night before) [myth question] — question CTA
 - [x] 2026-12-10 RETIRED as near-duplicate (makhana in 12-01 6 PM swaps, peanuts in 12-09 healthy fats) Makhana or peanuts: better evening snack? (makhana = big bowl, fewer calories; peanuts = more protein but calorie-dense, 1 handful) [versus] — question CTA
 - [ ] Masala oats or poha: which breakfast is healthier? (packet masala oats = salt + flavour; poha with peas + peanuts + curd works well) [versus] — question CTA
+- [ ] [Seniors 50+] Too old for weights after 60? (MYTH: light strength work helps keep muscle and balance; chair squats, wall push-ups; check with your doctor first) [mummy/desi belief] — question CTA
 - [ ] Brown rice or white rice for weight loss? (brown has more fibre, calories almost the same; katori size + dal matter more) [versus] — question CTA
+- [ ] [Women] Women need less protein? (MYTH: everyone needs some protein each meal: dal, paneer, curd, eggs, chana) [myth question] — question CTA
 - [x] 2026-12-10 RETIRED as near-duplicate (ghee carousel 11-18 + 12-09 healthy fats) Ghee or butter: which is healthier? (both mostly fat, similar calories per spoon; 1-2 tsp a meal is the real rule) [versus] — question CTA
 - [ ] Nimbu pani or sports drink after the gym? (for a normal 1-hour workout, water or nimbu pani is enough) [versus] — question CTA
+- [ ] [Heavy work] Lifting sacks at work: bend the back or the knees? (FACT: bend hips + knees, keep the load close, don't twist; ask for help with very heavy loads) [versus] — question CTA
 - [ ] Sabudana khichdi is a light fasting food? (MYTH: mostly starch + oil; add peanuts, curd, smaller plate) [myth question] — question CTA
+- [ ] [Men] Big arms = only bicep curls? (MYTH: triceps are most of the arm; add pushdowns/dips, progressive overload, protein, sleep) [mistake] — question CTA
 - [ ] Atta noodles healthier than Maggi? (read the label: similar calories, maida often still in; add veg + egg/paneer) [versus] — question CTA
+- [ ] [IT/desk] Laptop back pain = buy a costly chair? (MYTH: screen at eye level with a stand or books, feet flat, short breaks; pain that lasts → see a doctor) [myth question] — question CTA
 <!-- Added 2026-12-04 (owner asked for more exercise + trending content; trends: Japanese/interval walking, 75 Hard, HYROX, Pilates, mobility, cold plunge, run clubs). Hook style in [brackets]. -->
 - [x] (2026-12-04) 10K steps or Japanese walking? (FACT: 3 min fast / 3 min slow x 5 rounds builds more fitness than one easy pace; steps still count) [versus] — question CTA
 - [x] (2026-12-05) 75 Hard: two workouts a day = faster results? (MYTH for beginners: recovery + consistency win; 1 good session + steps) [myth question] — question CTA
@@ -37,14 +44,22 @@
 <!-- Added 2026-11-29 weekly review (trends: winter foods, wedding season, protein + fibre craze, New Year resolutions). Hook style in [brackets]. -->
 - [x] (2026-12-03) Gur (jaggery) is healthier than sugar? (MYTH-ish: still sugar, similar calories per spoon; use less of either) [versus: "GUR or SUGAR?"] — question CTA
 - [ ] Mummy says winter laddoo (methi/gond) is a must? (nutritious but ghee + gur add up; 1 small laddoo, not 3) [mummy/desi belief] — question CTA
+- [ ] [Students] Energy drink or chai for late-night study? (both have caffeine; many energy drinks have a lot of sugar; water + 5-min walk + sleep on time) [versus] — question CTA
 - [ ] Is your "healthy" breakfast full of sugar? (flavoured oats, muesli, packaged juice: read the label; plain oats + fruit) [mistake] — question CTA
+- [ ] [Seniors 50+] Only walking is enough after 60? (walking is great; add 2 days of simple strength + balance work) [myth question] — question CTA
 - [x] (2026-12-02) Bajra roti vs wheat roti in winter: which keeps you fuller? (both fine; bajra has a bit more fibre; portion + dal matter) [versus] — question CTA
 - [ ] Shaadi season and the scale keeps going up? (3 buffet rules: half plate sabzi/salad, 1 sweet, water between) [problem] — question CTA
+- [ ] [Women] Housework counts as a workout? (it's good movement, but add 2-3 days of strength for muscle and bones) [myth question] — question CTA
 - [ ] Greek yogurt vs homemade dahi: worth the price? (~10 g vs ~3-4 g protein per 100 g; hung curd at home = budget greek) [versus] — question CTA
+- [ ] [Heavy work] Hard physical work all day = no need to exercise? (work builds stamina, but stretching + core work helps protect the back) [myth question] — question CTA
 - [ ] Peanuts and chikki make you fat? (calorie-dense, handful is fine) [mummy/desi belief] — question CTA
+- [ ] [Men] Beer belly is only from beer? (MYTH: drinks + fried snacks + low activity add up; no spot reduction) [myth question] — question CTA
 - [ ] Too cold to work out? 10-minute home routine that warms you up [problem] — question CTA
+- [ ] [IT/desk] 4 cups of office coffee = more work done? (late coffee can hurt sleep; 1-2 cups before ~2 PM, then water) [number shock] — question CTA
 - [ ] Do you burn more fat in winter? (MYTH: cold adds very little; activity drops, food goes up) [myth question] — question CTA
+- [ ] [Students] Hostel food = can't eat healthy? (MYTH: add dal + curd, eggs or chana, 1 fruit; less extra fried) [myth question] — question CTA
 - [ ] More fibre is always better? (fibremaxxing: add slowly + drink water, or bloating) [myth question] — question CTA
+- [ ] [Heavy work] Sweating all day in the heat: is plain water enough? (on long sweaty days add nimbu pani with a pinch of salt or ORS; shade breaks) [problem] — question CTA
 - [ ] Shakarkand vs aloo for fat loss? (both fine boiled/roasted; frying is the issue) [versus] — question CTA
 - [ ] Stop treating protein bars as health food (read the label: sugar, calories; roasted chana/curd instead) [mistake] — question CTA
 - [ ] Soup before dinner helps you eat less? (FACT for clear veg soups, not cream soups) [myth question] — question CTA
