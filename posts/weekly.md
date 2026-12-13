@@ -1,5 +1,59 @@
 # Weekly audit (newest on top)
 
+## Week 2026-12-07 → 12-13 (review 2026-12-13 ~21:45 IST, Windsor, cache_age empty, last 28 days)
+Medians (28 d, Reels ≥ 24 h): all Reels reach **149** (48) · exercise **114** · myth **149** · tips **157** · carousel/image **~15** · festival **6**.
+Account: views **3,148** vs 5,042 last week (**-38%**), but last week holds the 11-30 spike day (2,539, the 9.8k-view core Reel). Without it: 3,148 vs 2,503 (**+26%**). Reach (sum of days) 2,163 vs 2,068. Best day ever for normal posts: 12-12, 1,004 views / 828 reach (sleep tips Reel).
+Followers: **338** (517 on 12-06, -179). Still 0 organic follows on any post: the bought/fake-follower cleanup goes on.
+
+| Format | Posts | Avg views | Avg reach | Avg shares | Avg saves | Avg comments | Last wk views / reach | 4-wk views / reach |
+|---|---|---|---|---|---|---|---|---|
+| Exercise Reel (6 moves, 9 AM) | 5 | 106 | 88 | 1.0 | 0.2 | 0 | 119 / 102 | 772* / 115 |
+| Myth Reel (midday 12:52-15:22, 1 at 06:44) | 6 | 87 | 69 | 0 | 0 | 0 | 144 / 122 | 144 / 123 |
+| Nutrition tips Reel (10.2 s, 6:25 PM) | 6 | **275** | **223** | 0.2 | **1.0** | 0 | 170 / 144 | 224 / 183 |
+| Workout series carousel | 1 | 21 | 14 | 0 | 0 | 0 | 51 / 21 | 37 / 17 |
+| Owner images / Reel | 8 | 27 | 18 | 0.6 | 0 | 0 | 84 / 64 | – |
+| Festival | 0 | – | – | – | – | – | – | 13 / 6 |
+*4-wk exercise views include the 9.8k core Reel. 12-13 posts (< 24 h) are in the table but not judged.
+
+### Top 3 by outlier multiple (reach ÷ format median)
+| Post | Hook style | Theme | Length | Reach | Multiple | Shares/1k |
+|---|---|---|---|---|---|---|
+| 12-12 18:25 Sleepy but can't sleep? (tips) | right-now situation (problem) | sleep / evening habits | 10.2 s | 643 | **4.10x** | 2 (5 saves) |
+| 12-08 18:25 Shaadi buffet tonight? (tips) | right-now situation | Indian food, wedding season | 10.2 s | 363 | **2.31x** | 0 |
+| 12-12 09:13 Thin calves even after leg day? (exercise) | problem | gym body part | 21.9 s | 103 | 0.90x | 0 |
+
+### Bottom 3
+| Post | Hook style | Reach | Multiple | Shares/1k |
+|---|---|---|---|---|
+| 12-08 13:44 Incline walk or running? (myth) | versus | 17 | 0.11x | 0 |
+| 12-11 15:22 100 steps after dinner? (myth) | mummy/desi belief | 49 | 0.33x | 0 |
+| 12-10 15:22 Skip rope or run? (myth) | versus | 62 | 0.42x | 0 |
+Shares came only from exercise Reels with a body-part problem/mistake hook: "Only squats for glutes?" 30/1k, "Flat chest even after push-ups?" 21/1k. The audience-only exercise hook ("Desk job, weak core?") was the weakest exercise Reel (0.58x).
+
+### Time slot is the biggest signal
+Same week, same account: 6:25 PM tips Reels avg **223** reach, 9 AM exercise **88**, midday myth **60** (12-08..12-12, 13:44-15:23). The 15:22 test (101, 62, 49, 108; avg 80) did not beat 12:52, and both midday times stay far below the evening. Food topics at midday flopped too (100 steps 49, shaadi lunch 108), so it is not the topic.
+→ Recommendation to the owner: move the myth Reel trigger (trig_0143j67DfjLFzx5qt1q9BBCK) to **CRON_TZ=Asia/Kolkata 22 21 * * *** (21:22 IST, 3 h after the 6:22 tips Reel). Not changed by this review.
+
+### Hook styles (avg multiple, this week vs last week)
+- right-now situation (new label): 3.2x (2 tips) · problem: 0.78x exercise (4) · myth question: 0.70x (zone 2 0.68, shaadi lunch 0.72) · versus: 0.27x (2, both midday) vs 1.01x last week · mummy/desi belief: 0.33x (1) · list-style tips headlines: 0.67-0.69x (fat, tiffin, fridge sugar).
+- Retired hooks: **none** (no style < 0.5x for 2 weeks running; versus is on watch: 0.27x this week, back to 1/week).
+
+### Last week's changes (tuning 12-06)
+- Exercise back to 6 moves: **mixed** → reach 88 vs 102 (lower, but the whole 9 AM slot fell), shares 1.0 vs 0 (better). Keep 6.
+- Short VO Reels (tips ≤ 12 s, myth ≤ 16 s): **tips helped a lot** (223 vs 144 reach, 1.0 vs 0.3 saves). Myth fell (69 vs 122), but that is the midday slot. Keep.
+- Myth topics → trending exercise comparisons: **worse** (17, 62, 101) → already reverted 12-11 to food/habits; now food/habit topics only.
+
+### Changes for 12-14 → 12-20 (logged in tuning.md)
+1. New top hook style "right-now situation" (hook bank, nutrition.md): ≥ 3 tips + 2 myth Reels a week. Check: tips median reach ≥ 157, myth ≥ 100.
+2. Myth slot: Indian food / daily-habit topics only, versus down to 1 a week, ≤ ~15 s; cron 21:22 sent to the owner. Check: myth Reel avg reach vs 69.
+3. Exercise Reel: audience days still name the body part + gym problem/mistake; Legs (men) leads the rotation. Check: exercise shares per Reel vs 1.0, reach vs 88.
+
+### Profile reminder (not doable by API, still not done on 12-13)
+- Bio first line still not "who it's for" (e.g. "Desi food + gym myths, decoded for Indians 🇮🇳").
+- Link in bio: none.
+- Pin 3 best Reels: Sleepy but can't sleep? (643), Shaadi buffet tonight? (363), Gym daily but no muscle? (106 shares).
+- Highlights: Food swaps / Workouts / Sleep.
+
 ## Week 2026-11-30 → 12-06 (review 2026-12-06 ~21:45 IST, Windsor cache, last 28 days)
 Medians (28 d, posts ≥ 24 h): Reel reach **160** (39 Reels) · carousel/image reach **10** · festival **6**.
 Account: views **4,901** vs 4,616 last week (+6%), but both weeks hold one odd spike day (11-29: 2,218, 11-30: 2,539 with 1,236 "accounts engaged", the 9,754-view / 855-like core Reel). Without those days: **2,362 vs 2,398 (-1.5%)**. Reach 1,988 vs 2,374 (**-16%**). Daily views slid every day: 698 → 432 → 382 → 418 → 272 → 160 (12-06 partial).

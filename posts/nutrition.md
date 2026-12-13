@@ -5,6 +5,7 @@ Examples: `posts/sample-tips/` (2 columns with numbers: VEG vs NON-VEG protein) 
 Render: `cd engine && python3 make_tips.py ../posts/DATE-pm/spec.json ../posts/DATE-pm/reel.mp4 ../posts/DATE-pm/cover.jpg --reel`
 
 Rules:
+- Hook (weekly review 2026-12-13): "right-now situation" first, a moment the viewer is in this evening + the problem ("Sleepy but can't sleep?" 643 reach, 5 saves; "Shaadi buffet tonight?" 363). Use it on at least 3 tips Reels a week; when the next [ ] topic has a plain list headline, rewrite the headline in this style.
 - Indian foods and habits first (dal, roti, rice, paneer, chai, poha, idli, chana, curd, sabzi). Simple English.
 - Max 6 rows in total (2 columns × 3 rows, or 1 column × 5-6 rows). Default hold (3.0 s; no `"hold": 4.5`, the save test lost in the 2026-12-06 weekly review). Whole Reel ≤ ~12 s including the Hindi VO (3 short lines max). 2 columns works best (VEG/NON-VEG, SKIP/EAT, MORNING/NIGHT, BEFORE/AFTER GYM...). 1 column × 5 rows also works.
 - Numbers only when well-established, rounded, with "~" and a clear serving size (katori, glass, 100 g). If unsure, use words, not numbers.

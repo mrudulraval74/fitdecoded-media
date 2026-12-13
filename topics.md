@@ -1,5 +1,21 @@
 # Topic bank (pick the first [ ] each run, mark [x] + date when posted)
 
+<!-- Added 2026-12-13 weekly review: "right-now situation" hooks won the week (sleep 643 reach 4.1x, shaadi buffet 363 2.3x); food / daily-habit topics only for the myth slot; Christmas 12-25 = festival post (evening slot); winter + New Year prep. Hook style in [brackets]. Keep myth Reels <= ~15 s. Each audience gets 2 lines. -->
+- [ ] [Students] Exam morning, too nervous to eat breakfast? (a light breakfast like poha/idli + curd or a banana helps you focus; nothing new or heavy on exam day) [right-now situation] — question CTA
+- [ ] Sarson ka saag + makki roti: healthy or heavy? (saag is great greens; the big blob of white butter + 4 rotis is the issue; 1-2 roti + 1 tsp butter) [versus] — question CTA
+- [ ] [Seniors 50+] Knees stiff on cold mornings? (gentle warm-up first: ankle circles, sit-to-stand holding a chair, slow walk indoors; pain that lasts or swelling → see a doctor) [right-now situation] — question CTA
+- [ ] [IT/desk] Winter steps down to ~2,000 a day? (walk on calls, take the stairs, 10-min walk after lunch; steps drop in winter, food doesn't) [number shock] — question CTA
+- [ ] [Women] Making everyone's tiffin but skipping your own breakfast? (2-min protein: curd + fruit, besan chilla, boiled egg, leftover dal-roti) [right-now situation] — question CTA
+- [ ] [Heavy work] Riding all day in the cold, what to eat on the road? (roasted chana, banana, peanuts, a flask of warm water; skip only-chai-and-biscuits) [right-now situation] — question CTA
+- [ ] [Men] Long day, gym tonight: train or skip? (FACT: a short 30-min session beats skipping; 3 big moves, go home and sleep) [versus] — question CTA
+- [ ] Packet soup or homemade soup on a cold night? (packets are often high in salt; homemade tomato, dal or veg soup in 15 min) [versus] — question CTA
+- [ ] [IT/desk] Night shift: when should you eat? (main meal before the shift, a light snack midway, skip heavy fried food at 3 AM, water nearby) [right-now situation] — question CTA
+- [ ] [Students] Studying on the bed, back hurting? (sit at a table, book or laptop at eye level, stand and stretch every ~45 min; pain that lasts → see a doctor) [problem] — question CTA
+- [ ] [Seniors 50+] Morning walk at 6 AM in the cold? (walk a bit later in the sun or indoors, layer up, warm up first; check with your doctor if you have a heart or BP condition) [mummy/desi belief] — question CTA
+- [ ] [Heavy work] Standing 10 hours at the shop, legs ache by evening? (calf raises, sit for 2 min every hour if you can, good shoes; swelling or pain that stays → see a doctor) [right-now situation] — question CTA
+- [ ] [Women] Tired by 5 PM every day? (general habits: protein at lunch, water, a 10-min walk, same bedtime; if it lasts for weeks, see a doctor) [problem] — question CTA
+- [ ] Christmas plum cake: 1 slice or the whole box? (enjoy 1 slice after a meal, not on an empty stomach; walk after) [right-now situation] — use 12-23/24 tips slot, not on 12-25 — question CTA
+- [ ] [Men] Weekend binge undoing your whole week? (Mon-Fri on track, then 2 big days; plan 1 treat meal, keep protein + steps on weekends) [problem] — question CTA
 - [x] 2026-11-18 Eating after 8 PM makes you fat? (MYTH) — keyword DINNER
 - [x] 2026-11-18 Do you need 1 scoop of whey every day to build muscle? (MYTH) — keyword PROTEIN
 - [x] 2026-11-18 Ghee makes you fat? (MYTH, portion matters) — keyword GHEE

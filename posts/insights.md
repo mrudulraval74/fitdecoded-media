@@ -1,5 +1,21 @@
 # FitDecoded insights
 
+## Weekly strategy review 2026-12-13
+| | This week (12-07..12-13) | Last week (11-30..12-06) |
+|---|---|---|
+| Account views (raw) | 3,148 | 5,042 (-38%) |
+| Account views without the 11-30 spike day | 3,148 | 2,503 (+26%) |
+| Account reach (sum of days) | 2,163 | 2,068 (+5%) |
+| Reels posted | 17 | 18 |
+| Avg reach: tips / exercise / myth | 223 / 88 / 69 | 144 / 102 / 122 |
+| Avg Reel shares / saves / comments | 0.4 / 0.4 / 0 | 0.7 / 0.1 / 0.4 |
+| Followers | 338 (-179, 0 organic follows) | 517 |
+- Worked: 6:25 PM tips Reels at 10.2 s with a right-now situation hook: "Sleepy but can't sleep?" 643 reach (4.1x, 5 saves, best day ever 12-12: 1,004 views), "Shaadi buffet tonight?" 363 (2.3x). Body-part problem/mistake exercise hooks got the only shares (glutes 3, chest 2).
+- Flopped: every midday myth Reel (17-108 reach; versus 0.11x/0.42x, desi-belief 0.33x); exercise-trend myth topics; audience-only exercise hook "Desk job, weak core?" 0.58x; list-headline tips (~100 reach).
+- Changes: (1) "right-now situation" = top hook style (≥ 3 tips + 2 myth a week); (2) myth slot food/habit only, versus 1/week, ≤ ~15 s, cron 21:22 IST sent to owner; (3) exercise hooks name body part + problem on audience days, Legs (men) first. Full audit in posts/weekly.md, log in posts/tuning.md. 15 new topics at the top of topics.md (2 per audience).
+- Next week focus: evening situations people face in winter / wedding season / exams; Christmas 12-25 = festival greeting in the evening slot (major day); plum cake tips Reel on 12-23/24; New Year prep topics from 12-20. Retired hooks: none (versus on watch).
+- Owner: posting-time change suggested (myth Reel to 21:22 IST, CRON_TZ=Asia/Kolkata 22 21 * * *); bio, link in bio, pinned Reels and highlights still not done.
+
 ## Weekly strategy review 2026-12-06
 | | This week (11-30..12-06) | Last week (11-23..29) |
 |---|---|---|
