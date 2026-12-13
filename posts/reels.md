@@ -26,7 +26,7 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 - [x] 2026-12-10 Chest (men, clips not used since 11-25) — CHEST
 - [x] 2026-12-11 Hips / glutes (girl, clips not used on 11-28) — GLUTES
 - [x] 2026-12-12 Calves + cardio finisher (men) — CARDIO
-- [ ] Mix full body (girl) — FULLBODY
+- [x] 2026-12-13 Mix full body (girl, aud: Women) — FULLBODY
 <!-- Audience rotation added 2026-12-13 (owner: target IT people, students, aged people, women, men, heavy work). Keeps girl/men alternation. Clip names are suggestions from library/videos.json; swap any used in the last 30 days. -->
 - [ ] [IT/desk] Desk reset: neck + upper back (men: Stretching - Neck Side Stretch, Chin-to-chest Stretch, Elbows Back Stretch, Middle Back Stretch, Seated Twist (straight arm), Rear Deltoid Stretch) — DESK
 - [ ] [Seniors 50+] Gentle mobility + balance, hold a chair, slow cues (girl: Hip Circles Stretch, Knee Raise, Feet and Ankles Rotation Stretch, Standing Side Bend (bent arm), Seated Twist (straight arm), Calf Stretch with Strap); caption: "check with your doctor first" — SENIOR
