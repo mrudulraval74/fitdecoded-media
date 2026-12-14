@@ -1,0 +1,22 @@
+{
+ "label": "DESK JOB FUEL",
+ "headline": "SLEEPY AT YOUR DESK BY *3 PM*?",
+ "sub": "3 swaps for the office afternoon crash",
+ "photo": "FitDecoded_40.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "SKIP", "icon": "xmark", "items": [
+   ["1f35b", "Heavy oily lunch", "biryani + cold drink", "", "makes you drowsy"],
+   ["2615", "3rd coffee", "more caffeine late", "", "worse sleep tonight"],
+   ["1f964", "Energy drink", "sugar + caffeine", "", "spike, then a crash"]
+  ]},
+  {"name": "DO INSTEAD", "icon": "check", "items": [
+   ["1f372", "Light lunch", "dal, roti, sabzi", "", "steady energy"],
+   ["1f4a7", "Water first", "1 glass at 3 PM", "", "thirst feels like tired"],
+   ["1f95c", "Fruit + peanuts", "small handful", "", "no sugar rush"]
+  ]}
+ ],
+ "tip": "Laptop day? Keep a water bottle and a fruit on your desk.",
+ "hook": 2.4,
+ "step": 1.2
+}
