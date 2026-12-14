@@ -1,7 +1,7 @@
 # Topic bank (pick the first [ ] each run, mark [x] + date when posted)
 
 <!-- Added 2026-12-13 weekly review: "right-now situation" hooks won the week (sleep 643 reach 4.1x, shaadi buffet 363 2.3x); food / daily-habit topics only for the myth slot; Christmas 12-25 = festival post (evening slot); winter + New Year prep. Hook style in [brackets]. Keep myth Reels <= ~15 s. Each audience gets 2 lines. -->
-- [ ] [Students] Exam morning, too nervous to eat breakfast? (a light breakfast like poha/idli + curd or a banana helps you focus; nothing new or heavy on exam day) [right-now situation] — question CTA
+- [x] (2026-12-14) [Students] Exam morning, too nervous to eat breakfast? (a light breakfast like poha/idli + curd or a banana helps you focus; nothing new or heavy on exam day) [right-now situation] — question CTA
 - [ ] Sarson ka saag + makki roti: healthy or heavy? (saag is great greens; the big blob of white butter + 4 rotis is the issue; 1-2 roti + 1 tsp butter) [versus] — question CTA
 - [ ] [Seniors 50+] Knees stiff on cold mornings? (gentle warm-up first: ankle circles, sit-to-stand holding a chair, slow walk indoors; pain that lasts or swelling → see a doctor) [right-now situation] — question CTA
 - [ ] [IT/desk] Winter steps down to ~2,000 a day? (walk on calls, take the stairs, 10-min walk after lunch; steps drop in winter, food doesn't) [number shock] — question CTA
