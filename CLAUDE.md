@@ -31,6 +31,13 @@ Data (Nov 12–25): Reels 100–205 views each, ~90% non-followers; carousels 1�
 - Never post clips downloaded from other creators (e.g. Drive folder 1dQhb6Ss5-VM9P82DTZtNX6M2l_2qHHjz): ideas only. Music: only our own generated beat.
 - Owner's manual part (remind in the Monday daily update): reply to comments fast, comment on 10–15 bigger Indian fitness accounts daily, add a trending sound in the app when possible, look for collab partners (create_* actions accept `collaborators`).
 
+## Trial Reels test (owner 2026-12-14: "Views are stuck in 200 300") — overrides Publishing step 3 for the 2 daytime slots
+Data 11-30..12-14 (39 Reels): median ~126 views, 0 comments on every Reel for 2 weeks, ~0 shares, 0 follows, likes ~2.6% of views; followers fell 863 → 338 (fake-follower cleanup). Each Reel first goes to followers who don't watch, so Instagram stops pushing it at ~100-150 views. Only the evening right-now-situation tips Reels broke out (363, 647).
+1. **9:07 exercise Reel and 12:52 myth Reel: publish as Trial Reels** (shown to non-followers only): add `"trial_params": {"graduation_strategy": "SS_PERFORMANCE"}` to create_video_post (Instagram shares it with followers by itself if it does well). The 6:22 PM tips Reel stays a normal Reel (control).
+2. If the call errors because of trial_params, FIRST pull the latest media (never retry blind, see Pre-publish 6d); only if nothing went live, publish once without trial_params and write "trial ✗ <reason>" in the notification and log.
+3. Log `trial: yes` in posts/log.md. Facebook / Threads cross-posting is unchanged.
+4. Judge in the 12-20 weekly review: median views of trial vs normal daytime Reels (baseline 12-07..12-13: exercise ~105, myth ~85). Keep trials if their median ≥ 1.3x the baseline; otherwise revert and log it in posts/tuning.md.
+
 ## Audience categories (owner request 2026-12-13: "target IT people, students, aged people, she, he, heavy work, each category")
 Gym-goers stay the base audience. On top of that, rotate these 6 audiences so each one gets **at least 2 of the ~21 posts a week** across the 3 slots:
 **IT/desk workers** (long sitting, WFH, night shift) · **Students** (exams, hostel/PG food, late study) · **Seniors 50+** (parents, dadi-nana) · **Women** · **Men** · **Heavy work** (labour, delivery riders, drivers, farmers, shop/standing jobs).
