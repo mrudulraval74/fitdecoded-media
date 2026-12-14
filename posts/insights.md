@@ -98,4 +98,5 @@ Reels 7 d (12-07..12-13): 17 Reels, avg reach 129, median 99 · prior 7 d: 18 Re
 
 ## Plan for today
 - 12:52 myth Reel: [Students] exam morning breakfast (MYTH: skip it; light poha / idli + curd / banana) ✅ posted 12:56 IST.
-- 6:22 tips Reel: next posts/nutrition.md line (prefer a right-now situation hook).
+- 6:22 tips Reel: [IT/desk] "Sleepy at your desk by 3 PM?" (right-now situation hook) ✅ posted ~18:27 IST, media 17963214762289101.
+- 18:27 check on today's earlier Reels: 9:13 legs Reel (Men) 8 views / 7 reach / 0 shares / 0 saves after ~9 h (very weak); 12:56 exam breakfast myth (Students) 36 views / 29 reach / 0 shares / 0 saves after ~5.5 h. Yesterday's samosa tips Reel 125 views / 112 reach at ~24 h.

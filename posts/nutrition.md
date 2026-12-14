@@ -32,7 +32,7 @@ Rules:
 - [x] 2026-12-10 RETIRED as near-duplicate (same foods as 11-27 high-protein foods + 11-23 dal-roti protein) Protein add-ons to any meal (curd, roasted chana, paneer cubes, eggs, sprouts, milk)
 - [x] 2026-12-11 (as "Sugar hiding in your fridge?": HIDDEN SUGAR packaged juice/ketchup/flavoured milk vs PICK whole fruit/green chutney/plain milk, Hindi VO + 3D, 10.2 s) Hidden sugar foods (packaged juice, flavoured yogurt, ketchup, biscuits, energy bars)
 - [ ] (2026-12-12 skipped: same main foods as 11-27 high-protein foods; needs a new angle/foods before use) Budget protein under ₹30 (eggs, soya chunks, chana, peanuts, curd, dal)
-- [ ] [IT/desk] 3 PM office slump? (SKIP 3rd coffee/sugary biscuits/energy drink vs DO water/fruit + peanuts/2-min walk)
+- [x] 2026-12-14 (as "Sleepy at your desk by 3 PM?": SKIP heavy oily lunch/3rd coffee/energy drink vs DO light lunch/water first/fruit + peanuts, walk row dropped (12-13 sitting myth), Hindi VO + 3D, 10.2 s) [IT/desk] 3 PM office slump?
 - [x] 2026-12-12 (as "Sleepy but can't sleep?": SKIP late chai/coffee/heavy late dinner/phone in bed vs DO light early dinner/book not phone/same bedtime, Hindi VO + 3D, 10.2 s) Better sleep evening habits (light dinner, less caffeine after 4 PM, warm milk if you like) — general only
 - [x] 2026-12-13 (as "Samosa or sprouts chaat?": SKIP DAILY samosa/vada pav/chole bhature vs PICK sprouts chaat/idli + sambar/roasted bhutta, Hindi VO + 3D, 10.2 s) Street food swaps (pani puri → sprouts chaat, samosa → dhokla, vada pav → idli)
 - [ ] [IT/desk + night shift] Night-shift eating tips (main meal before shift, light snack, less caffeine late in the shift)
