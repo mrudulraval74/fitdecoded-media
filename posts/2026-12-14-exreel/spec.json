@@ -1,0 +1,94 @@
+{
+ "hook_photo": "FitDecoded_34.jpg",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "label": "6 MOVES · LEG DAY",
+ "hook": "BIG CHEST, *THIN* LEGS?",
+ "hook_sub": "Leg day skip mat karo!",
+ "outro_photo": "FitDecoded_49.jpg",
+ "save": "for your next leg day",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Front *Squat*",
+   "clip": "men__dumbbell-front-squat.mp4",
+   "targets": [
+    "Quads",
+    "Glutes"
+   ],
+   "cues": [
+    "Dumbbells at shoulders",
+    "Chest up, sit back"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Band *Curl*",
+   "clip": "men__band-leg-curl.mp4",
+   "targets": [
+    "Hamstrings"
+   ],
+   "cues": [
+    "Band on ankle, hold a wall",
+    "Heel up, lower slow"
+   ],
+   "reps": "12 each leg"
+  },
+  {
+   "name": "Forward *Lunge*",
+   "clip": "men__barbell-lunge.mp4",
+   "targets": [
+    "Quads",
+    "Glutes"
+   ],
+   "cues": [
+    "Big step forward",
+    "Back knee near floor"
+   ],
+   "reps": "10 each leg"
+  },
+  {
+   "name": "Leg *Extension*",
+   "clip": "men__lever-leg-extension.mp4",
+   "targets": [
+    "Quads"
+   ],
+   "cues": [
+    "Back flat on the pad",
+    "Lift, squeeze, lower slow"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Lying *Curl*",
+   "clip": "men__dumbbell-lying-femoral.mp4",
+   "targets": [
+    "Hamstrings"
+   ],
+   "cues": [
+    "Light dumbbell between feet",
+    "Curl up, lower slow"
+   ],
+   "reps": "10 reps"
+  },
+  {
+   "name": "Hamstring *Stretch*",
+   "clip": "men__stretching-hamstring-stretch.mp4",
+   "targets": [
+    "Hamstrings"
+   ],
+   "cues": [
+    "Lie down, leg up straight",
+    "Hold, no bouncing"
+   ],
+   "reps": "20 sec each"
+  }
+ ],
+ "outro": "Do *3 rounds*",
+ "outro_sub": "Rest ~60 sec between rounds",
+ "send": "Send this to your gym buddy who skips leg day"
+}
