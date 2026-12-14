@@ -1,0 +1,91 @@
+{
+ "topic": "[Students] Exam morning, too nervous to eat breakfast? (MYTH: skipping is better; eat something light)",
+ "keyword": "POHA",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 2.5,
+   "photo": "FitDecoded_25.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "label": "EXAM TODAY?",
+   "headline": "TOO NERVOUS TO *EAT*?",
+   "sub": "Exam ke din nashta skip?"
+  },
+  {
+   "type": "reveal",
+   "dur": 2.6,
+   "photo": "FitDecoded_11.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "verdict": "MYTH",
+   "headline": "Eat something *light*.",
+   "sub": "Khaali pet = dhyaan kam"
+  },
+  {
+   "type": "explain",
+   "dur": 2.9,
+   "photo": "FitDecoded_07.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "WHY",
+   "headline": "Fuel = *focus*",
+   "stats": [
+    [
+     "brain",
+     "FUEL",
+     "",
+     "helps you focus"
+    ],
+    [
+     "feather",
+     "LIGHT",
+     "",
+     "nothing heavy"
+    ]
+   ],
+   "sub": "Halka khao, focus rakho"
+  },
+  {
+   "type": "list",
+   "dur": 3.5,
+   "photo": "FitDecoded_46.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "EXAM DAY PICKS",
+   "items": [
+    [
+     "bowl-rice",
+     "Poha",
+     "Light, easy on the stomach"
+    ],
+    [
+     "bowl-food",
+     "Idli + Curd",
+     "Soft and filling"
+    ],
+    [
+     "apple-whole",
+     "1 Banana",
+     "When you can't eat more"
+    ]
+   ],
+   "sub": "Kuch naya mat try karo"
+  },
+  {
+   "type": "cta",
+   "dur": 3.5,
+   "head": "COMMENT YOUR PICK",
+   "tag": "POHA or IDLI?",
+   "body": "I reply to *every* comment"
+  }
+ ]
+}
