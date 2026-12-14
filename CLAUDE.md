@@ -38,6 +38,17 @@ Data 11-30..12-14 (39 Reels): median ~126 views, 0 comments on every Reel for 2 
 3. Log `trial: yes` in posts/log.md. Facebook / Threads cross-posting is unchanged.
 4. Judge in the 12-20 weekly review: median views of trial vs normal daytime Reels (baseline 12-07..12-13: exercise ~105, myth ~85). Keep trials if their median ≥ 1.3x the baseline; otherwise revert and log it in posts/tuning.md.
 
+## New formats (owner-approved 2026-12-14: POV/meme, character skits, real photos, episode series) — overrides the slot formats above
+Why: every Reel used the same template + AI voice + stock photos; median ~126 views, 0 comments for 2 weeks. Topics stay (food, sleep, audiences); the FORMAT changes.
+- **9:07 exercise slot → episode series** (`posts/series_daily.md`): same exercise renderer, hook label = "DAY X/7 · <SERIES>", outro "Day X+1 tomorrow, follow so you don't miss it", caption starts "Day X/7:". One series per audience, 7 episodes. Trial Reel. Tue stays the weekly workout carousel.
+- **12:52 slot → POV/meme Reel on Mon/Wed/Fri/Sun** (`engine/make_pov.py`, ideas `posts/pov.md`, ~9-10 s) **and character skit on Tue/Thu/Sat** (`engine/make_skit.py`, cast + episodes `posts/skits.md`, ~14-16 s). These replace the myth Reel; the myth/fact lives in THE FIX / THE LESSON card. Trial Reel. If the bank's next idea fails the duplicate guard, take the next one or write a fresh one in the same style for the next audience in rotation.
+  - Both makers write `<out>.vo.json` (Hindi VO from each scene's "vo"; skits use 2 voices and no burned subtitles because the bubbles are the subtitles). Copy it to the post folder as vo.json, `voiceover.py measure` it, fit each scene's dur to line + 0.4 s, re-render, then `voiceover.py mix`.
+  - No 3D objects on POV/skit Reels (the 3D emoji reactions/characters replace them); 3D stays on exercise + tips Reels.
+  - Caption: line 1 = the POV line / skit title as a question ("Uncle vs Coder: does the gym cancel 9 hours of sitting? 😂"), then the fix in 3 lines, the send line for that audience, the one-word question, max 5 hashtags. Skits: "EP <n>" in line 1 and "Follow for the next episode".
+- **6:22 PM tips Reel: unchanged** (still the best performer, the control).
+- **Real photos** (`library/own/`, owner's phone shots): use them FIRST whenever the tags match (food, office, students, parents, site work), in every renderer (`"photo": "own/Own_dal_01.jpg"`). Ask the owner for more in the Monday update until there are 20+.
+- Log the format in posts/log.md (`fmt: series DAY 2/7` / `fmt: pov` / `fmt: skit EP 3`). The 12-20 weekly review compares median views per format vs last week's myth (~85) and exercise (~105) medians.
+
 ## Audience categories (owner request 2026-12-13: "target IT people, students, aged people, she, he, heavy work, each category")
 Gym-goers stay the base audience. On top of that, rotate these 6 audiences so each one gets **at least 2 of the ~21 posts a week** across the 3 slots:
 **IT/desk workers** (long sitting, WFH, night shift) · **Students** (exams, hostel/PG food, late study) · **Seniors 50+** (parents, dadi-nana) · **Women** · **Men** · **Heavy work** (labour, delivery riders, drivers, farmers, shop/standing jobs).

@@ -1,0 +1,56 @@
+{
+ "title": "UNCLE vs CODER",
+ "ep": "EP 1",
+ "photo": "FitDecoded_22.jpg",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "cast": {
+  "A": {
+   "name": "SHARMA UNCLE",
+   "emoji": "1f474",
+   "voice": "pratham"
+  },
+  "B": {
+   "name": "CODER KUNAL",
+   "emoji": "1f9d1-200d-1f4bb",
+   "voice": "rohan"
+  }
+ },
+ "lines": [
+  {
+   "who": "B",
+   "dur": 3.3,
+   "text": "Uncle, gym daily jaata hoon. *Fit* hoon na?",
+   "vo": "अंकल, रोज़ जिम जाता हूँ। फिट हूँ ना?",
+   "face": "1f60e"
+  },
+  {
+   "who": "A",
+   "dur": 2.6,
+   "text": "Aur baaki 9 ghante? *Kursi* pe?",
+   "vo": "और बाकी नौ घंटे? कुर्सी पे?",
+   "face": "1f644"
+  },
+  {
+   "who": "B",
+   "dur": 2.7,
+   "text": "Coding toh *baith ke* hoti hai na...",
+   "vo": "कोडिंग तो बैठ के होती है ना।",
+   "face": "1f62e"
+  },
+  {
+   "who": "A",
+   "dur": 3.4,
+   "text": "Beta, har ghante *2 minute* chalo. Bas!",
+   "vo": "बेटा, हर घंटे दो मिनट चलो। बस!"
+  }
+ ],
+ "lesson": {
+  "dur": 3.2,
+  "text": "Gym is great. But *move every hour* too.",
+  "tag": "SIT or WALK?",
+  "vo": "बैठो या चलो? कमेंट करो।"
+ }
+}

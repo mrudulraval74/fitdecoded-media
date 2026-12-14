@@ -1,0 +1,13 @@
+# POV / meme Reels (owner-approved 2026-12-14) — engine/make_pov.py
+
+3 scenes, ~9-10 s: POV meme bar (relatable moment, one *highlight* word) → reaction line (style "lime") → THE FIX (3 checks + "Send this to your <buddy>" pill). Reaction emojis: 1f62d sob, 1f480 skull, 1f602 joy, 1f926 facepalm, 1f644 eye-roll, 1f62e shock. Funny, never mean about bodies. Sample: posts/sample-pov/ (NOT to post: same topic as 2026-12-13).
+
+## Idea bank (take the first [ ]; run the duplicate guard first)
+- [ ] (Students) POV: exam tomorrow and you've had *Maggi* for all 3 meals → fix: dal-rice/egg, fruit, sleep 7-8 h — send to your roommate
+- [ ] (Men) POV: 6 months of gym and your arms are the *same* size → fix: triceps work, add weight slowly, protein — send to your gym buddy
+- [ ] (Heavy work) POV: lifting sacks all day and your back *cries* every night → fix: bend knees, load close, stretch; pain that lasts → doctor — send to a friend who works on site
+- [ ] (Women) POV: 1 hour cardio daily and the scale *won't* move → fix: 2-3 strength days, protein each meal, steps — send to your gym partner
+- [ ] (Seniors 50+) POV: your grandkid wins the *stairs* race every time → fix: chair squats, wall push-ups, daily walk; check with your doctor first — send to mummy-papa
+- [ ] (IT/desk) POV: your standup meeting lasts 45 min and nobody *stands* → fix: walking calls, stand every ~45 min — send to your scrum team
+- [ ] (General) POV: you ordered a salad and added *4 spoons* of mayo → fix: curd dip, lemon, chutney — send to your foodie friend
+- [ ] (General) POV: shaadi season and it's your *4th* gulab jamun this week → fix: 1 sweet per function, walk after dinner — send to your shaadi gang

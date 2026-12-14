@@ -12,6 +12,7 @@ VO.json:
                                 # a line can override it with its own "sub_y" (e.g. CTA scene)
    "music_vol": 0.22,           # background beat level under the voice
    "lines": [{"t": 0.15, "text": "क्या गुड़ चीनी से हेल्दी है?"}, ...]}
+A line may set its own "voice" (e.g. two characters in a skit).
 
 Text must be Devanagari (English words written in Devanagari: प्रोटीन, कैलोरी).
 Each line starts at "t" (seconds, normally a scene start). If a line would run into the
@@ -62,12 +63,17 @@ def dur(path):
 def build(spec, tmp):
     ensure_deps()
     from piper import PiperVoice
-    voice = PiperVoice.load(model(spec.get("voice", "rohan")))
+    voices = {}
+    def V(name):   # a line may set its own "voice" (skits: two characters)
+        if name not in voices:
+            voices[name] = PiperVoice.load(model(name))
+        return voices[name]
     base = float(spec.get("speed", 1.0))
     lines, prev_end = [], 0.0
     L = spec["lines"]
     for i, ln in enumerate(L):
         p = os.path.join(tmp, f"l{i}.wav")
+        voice = V(ln.get("voice", spec.get("voice", "rohan")))
         d = synth(voice, ln["text"], p, base)
         start = max(float(ln.get("t", prev_end)), prev_end + 0.08)
         nxt = float(L[i + 1]["t"]) if i + 1 < len(L) and "t" in L[i + 1] else None

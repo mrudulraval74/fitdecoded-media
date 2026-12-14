@@ -49,6 +49,9 @@ def clean_photo(name):
     """Library images have a stray strip/white line at the top and thin side borders: crop them off."""
     import numpy as np
     im = Image.open(os.path.join(LIB, name)).convert("RGB")
+    if name.startswith("own/"):          # owner's phone photos: no strip/logo to remove
+        from PIL import ImageOps
+        return ImageOps.exif_transpose(Image.open(os.path.join(LIB, name))).convert("RGB")
     a = np.asarray(im.convert("L")).astype(float)
     rows = a[:420, 100:980].mean(1)
     wl = [y for y in range(420) if rows[y] > 200]

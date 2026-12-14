@@ -1,0 +1,15 @@
+{
+ "aud": "IT/desk",
+ "scenes": [
+  {"type": "pov", "dur": 3.0, "photo": "FitDecoded_07.jpg", "focus": [0.5, 0.4],
+   "text": "POV: 9 hours on a laptop and you stand up like you're *70*", "emoji": "1f62d",
+   "vo": "नौ घंटे लैपटॉप के बाद उठना..."},
+  {"type": "pov", "dur": 2.6, "photo": "FitDecoded_36.jpg", "focus": [0.5, 0.4], "style": "lime",
+   "text": "My back after *one* sprint review", "emoji": "1f480",
+   "vo": "और कमर बोले, बस करो!"},
+  {"type": "fix", "dur": 3.8, "photo": "FitDecoded_24.jpg", "focus": [0.5, 0.4], "title": "THE FIX",
+   "items": ["Stand up every ~45 min", "Walk on every call", "Stretch chest + hips"],
+   "send": "Send this to your office buddy",
+   "vo": "हर पैंतालीस मिनट उठो, कॉल पे चलो।"}
+ ]
+}

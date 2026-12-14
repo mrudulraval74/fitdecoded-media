@@ -34,7 +34,8 @@ def bg(s, t, dur, dark=0.0):
     key = (s["photo"], tuple(s.get("focus", [0.5, 0.3])))
     if key not in _photo_cache:
         ph = F.clean_photo(s["photo"])
-        ph = ph.crop((0, int(ph.height * 0.16), ph.width, ph.height))  # drop the baked-in logo
+        if not s["photo"].startswith("own/"):
+            ph = ph.crop((0, int(ph.height * 0.16), ph.width, ph.height))  # drop the baked-in logo
         base = F.cover(ph, int(W * 1.12), int(H * 1.12), key[1])
         _photo_cache[key] = base
     base = _photo_cache[key]
