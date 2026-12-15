@@ -52,6 +52,7 @@ Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile vi
 ## ⚠️ Alerts (daily review 2026-12-15, 12:52 run)
 - 12-14 was weak across all 3 slots: 9:13 legs Reel (Men) **13 reach at ~27 h** (worst exercise Reel ever), 12:56 exam myth 62, 6:27 tips Reel 18 at ~18 h. Account 12-14: 193 views, 142 reach (12-13: 172 / 145).
 - followers_count **312** (332 on 12-14, 338 on 12-13): still falling, 0 organic follows; 0 comments on every post since 12-03.
+- Slot B 18:35 IST check: today's earlier posts: EP 1 skit (trial Reel, 12:55) 138 views / 105 reach / 0 shares / 1 save after ~5.5 h (already above the ~85 myth median); core workout carousel (09:41) 7 views / 2 reach. Yesterday's 3 PM tips Reel only 27 views / 20 reach at ~30 h. Posted night-shift tips Reel (18362611537168458).
 
 ## Account (yesterday 12-14)
 Views 193 · reach 142 · accounts engaged 5 · likes 11 · 0 comments / shares / saves · followers 312 (12-15).
