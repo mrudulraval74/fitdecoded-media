@@ -10,7 +10,7 @@ Example: posts/2026-11-24-workout/ (grid.json + spec.json). Owner OK'd video ins
 - [x] 2026-11-26 Chest (Reel with bundle clips, posts/2026-11-26-reel): incline push-up, push-up, wide push-up, DB press, incline DB press, DB fly — CHEST
 - [x] 2026-12-01 #4 Back (carousel, grid with 6 bundle clips, posts/2026-12-01-workout): one-arm DB row, band row, reverse-grip row, rear delt row, band seated row, DB Romanian deadlift — BACK
 - [x] 2026-12-08 #5 Shoulders (carousel, grid with 6 girl bundle clips, posts/2026-12-08-workout): seated DB press, lateral raise, front raise, Arnold press, rear delt raise, DB shrug — SHOULDERS
-- [ ] Core: plank, dead bug, side plank, mountain climber, glute bridge march, leg raise — CORE
+- [x] 2026-12-15 #6 Core (carousel, grid with 6 girl bundle clips, posts/2026-12-15-workout): floor crunch, reverse crunch, seated twist, front plank, side plank, glute bridge (no clips for dead bug / mountain climber) — CORE
 - [ ] Home full body, no equipment: squat, push-up, lunge, plank, glute bridge, jumping jacks — HOME
 - (then repeat the cycle with 6 different moves per body part)
 
