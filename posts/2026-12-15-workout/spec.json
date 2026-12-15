@@ -1,0 +1,87 @@
+{
+ "topic": "Workout series #6: 6 moves for a strong core",
+ "keyword": "-",
+ "page_offset": 1,
+ "slides": [
+  {
+   "type": "list",
+   "photo": "FitDecoded_36.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "HOW TO DO IT",
+   "headline": "The *crunch + twist* moves:",
+   "items": [
+    [
+     "arrow-up",
+     "01 Floor Crunch",
+     "Hands by ears, lift shoulders only."
+    ],
+    [
+     "rotate-left",
+     "02 Reverse Crunch",
+     "Curl knees to chest, lower slowly."
+    ],
+    [
+     "arrows-left-right",
+     "03 Seated Twist",
+     "Sit tall, twist, reach to opposite foot."
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "photo": "FitDecoded_21.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "HOW TO DO IT",
+   "headline": "Hold it, then *bridge:*",
+   "items": [
+    [
+     "minus",
+     "04 Front Plank",
+     "Elbows under shoulders, body straight."
+    ],
+    [
+     "arrows-up-down",
+     "05 Side Plank",
+     "Stack feet, push hips to the ceiling."
+    ],
+    [
+     "arrow-up",
+     "06 Glute Bridge",
+     "Lie down, knees bent, lift hips, squeeze."
+    ]
+   ]
+  },
+  {
+   "type": "truth",
+   "photo": "FitDecoded_48.jpg",
+   "focus": [
+    "Slow reps beat fast reps",
+    "Front, sides AND back of core",
+    "Add 5 sec or 2 reps each week"
+   ],
+   "truth": "A strong core protects your back. Abs that show come from food + steps, not 100 crunches.",
+   "cta": "PLANK or CRUNCH? Tell me below"
+  },
+  {
+   "type": "follow",
+   "photo": "FitDecoded_18.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "Train *smarter*, not just harder.",
+   "perks": [
+    "1 animated workout every week",
+    "1 myth decoded every day",
+    "Simple, safe tips"
+   ],
+   "send": "Send this to your friend who only does crunches"
+  }
+ ]
+}

@@ -10,7 +10,7 @@ Spec:
  "dose": "3 SETS x 10-12 REPS EACH", "note": "Start light. Slow, controlled reps."
 }
 anim: curl | hammer | reverse | overhead | kickback | wrist     map: front | back
-muscles: biceps, triceps, forearms (arm map) + full-body map regions: chest, shoulders, abs, quads, traps,
+muscles: biceps, triceps, forearms (arm map) + full-body map regions: chest, shoulders, abs, obliques, quads, traps,
          upper back, lats, rear delts, lower back, glutes, hamstrings, calves
 Instead of "anim", a move may give "clip": a licensed bundle clip (library/videos.json file name, looked up in
 engine/clips/ or downloaded from its release url). Clip cards show the clip in a white panel + the full-body map.
@@ -169,6 +169,8 @@ def body_map(img, cx, top, s, view, muscles):
         for sd in (-1, 1):
             d.polygon([P(sd * 2, 19), P(sd * 15, 19), P(sd * 14, 33), P(sd * 2, 35)], fill=col("chest"))
         d.rounded_rectangle([*P(-8, 37), *P(8, 59)], radius=int(3 * s), fill=col("abs"))
+        for sd in (-1, 1):  # obliques: side strips next to the abs
+            d.polygon([P(sd * 10, 38), P(sd * 16, 37), P(sd * 15, 58), P(sd * 10, 59)], fill=col("obliques"))
         d.polygon([P(-15, 60), P(15, 60), P(13, 66), P(-13, 66)], fill=base)
     else:
         d.polygon([P(-9, 16), P(9, 16), P(14, 21), P(-14, 21)], fill=col("traps"))

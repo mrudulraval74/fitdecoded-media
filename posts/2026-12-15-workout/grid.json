@@ -1,0 +1,68 @@
+{
+ "title": "6 MOVES FOR A *STRONG CORE*",
+ "sub": "No equipment \u00b7 just a mat",
+ "loop": 6.5,
+ "moves": [
+  {
+   "name": "Floor Crunch",
+   "grip": "Lift shoulders only",
+   "clip": "girl__crunch-floor-female.mp4",
+   "map": "front",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "name": "Reverse Crunch",
+   "grip": "Knees to chest, slow",
+   "clip": "girl__reverse-crunch-female.mp4",
+   "map": "front",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "name": "Seated Twist",
+   "grip": "Twist, reach across",
+   "clip": "girl__seated-twist-straight-arm.mp4",
+   "map": "front",
+   "muscles": [
+    "obliques",
+    "abs"
+   ]
+  },
+  {
+   "name": "Front Plank",
+   "grip": "Body in one line",
+   "clip": "girl__front-plank-female.mp4",
+   "map": "front",
+   "muscles": [
+    "abs",
+    "shoulders"
+   ]
+  },
+  {
+   "name": "Side Plank",
+   "grip": "Hips up, don't sag",
+   "clip": "girl__side-bridge-side-plank.mp4",
+   "map": "front",
+   "muscles": [
+    "obliques",
+    "shoulders"
+   ]
+  },
+  {
+   "name": "Glute Bridge",
+   "grip": "Squeeze at the top",
+   "clip": "girl__rear-decline-bridge.mp4",
+   "map": "back",
+   "muscles": [
+    "glutes",
+    "lower back",
+    "hamstrings"
+   ]
+  }
+ ],
+ "dose": "3 SETS x 10-15 REPS EACH",
+ "note": "Planks: hold ~20-30 sec. Slow, controlled reps."
+}
