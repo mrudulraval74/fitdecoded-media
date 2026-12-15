@@ -49,54 +49,52 @@ Review: 2026-12-14 13:00 IST (data Nov 14 – Dec 14, Windsor, cache_age empty)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
-## ⚠️ Alerts
-- Account yesterday 12-13 was the weakest day in a week: 164 views, 141 reach (12-12 peak 1,004 / 828).
-- 12-13 6:25 PM versus tips Reel "Samosa or sprouts chaat?" only 48 reach at ~19 h (tips median ~105): versus keeps losing (myth 0.11x/0.42x last week, now tips too).
-- followers_count **332** (338 on 12-13, 375 on 12-12): still falling, 0 organic follows. 0 comments on every post since 12-03.
+## ⚠️ Alerts (daily review 2026-12-15, 12:52 run)
+- 12-14 was weak across all 3 slots: 9:13 legs Reel (Men) **13 reach at ~27 h** (worst exercise Reel ever), 12:56 exam myth 62, 6:27 tips Reel 18 at ~18 h. Account 12-14: 193 views, 142 reach (12-13: 172 / 145).
+- followers_count **312** (332 on 12-14, 338 on 12-13): still falling, 0 organic follows; 0 comments on every post since 12-03.
 
-## Account (yesterday 12-13)
-Views 164 · reach 141 · non-follower views 154 · accounts engaged 3 · followers 332 (12-14).
+## Account (yesterday 12-14)
+Views 193 · reach 142 · accounts engaged 5 · likes 11 · 0 comments / shares / saves · followers 312 (12-15).
 
-## Last 14 Reels ≥ 24 h old (by score)
-| Date IST | Topic (caption line 1) | Views | Reach | Shares | Saves | Follows | Score |
-|---|---|---|---|---|---|---|---|
-| 12-12 18:25 | 😴 Sleepy but can't sleep? Your evening habits may  | 760 | 645 | 1 | 5 | 0 | 675 |
-| 12-11 09:12 | 🍑 Only squats for glutes? Add these 6 moves with a | 122 | 101 | 3 | 1 | 0 | 121 |
-| 12-09 18:27 | 🥜 Scared of fat? Your body needs some every day. H | 138 | 109 | 0 | 0 | 0 | 109 |
-| 12-12 15:22 | 💍 Skipping lunch to "save calories" for tonight's  | 136 | 108 | 0 | 0 | 0 | 108 |
-| 12-10 09:14 | 💪 Flat chest even after push-ups? Try these 6 ches | 131 | 97 | 2 | 0 | 0 | 107 |
-| 12-11 18:25 | 🧃 Sugar hiding in your fridge? These 3 "healthy" p | 126 | 105 | 0 | 0 | 0 | 105 |
-| 12-12 09:13 | 🦵 Thin calves even after leg day? Do these 6 moves | 121 | 104 | 0 | 0 | 0 | 104 |
-| 12-09 15:23 | 🚶 Zone 2 cardio = just a slow walk? That's why man | 120 | 101 | 0 | 0 | 0 | 101 |
-| 12-10 18:26 | 🍱 Boring office tiffin again? Pack one of these 6  | 122 | 99 | 0 | 0 | 0 | 99 |
-| 12-13 06:44 | 💻 9 hours on a laptop, then 1 hour at the gym. Doe | 99 | 84 | 0 | 0 | 0 | 84 |
-| 12-13 09:48 | 💪 Skinny but weak? Buckets and stairs feel hard? D | 85 | 75 | 0 | 0 | 0 | 75 |
-| 12-09 11:42 | 💺 Desk job, weak core? 6 core moves at home, just  | 79 | 66 | 0 | 0 | 0 | 66 |
-| 12-10 15:22 | 🪢 Skipping rope or running: which one is better at | 78 | 62 | 0 | 0 | 0 | 62 |
-| 12-11 15:22 | 🚶 100 steps after dinner: dadi's old rule or real  | 60 | 49 | 0 | 0 | 0 | 49 |
+## Last 14 posts ≥ 24 h old (by score = reach + 5·shares + 5·saves + 10·follows + 3·comments + 3·profile visits)
+| Date (IST) | Type | Topic | Views | Reach | Shares | Saves | Follows | Score |
+|---|---|---|---|---|---|---|---|---|
+| 12-12 18:25 | REELS | 😴 Sleepy but can't sleep? Your evening habits may  | 762 | 647 | 1 | 5 | 0 | 677 |
+| 12-11 09:12 | REELS | 🍑 Only squats for glutes? Add these 6 moves with a | 124 | 102 | 3 | 1 | 0 | 122 |
+| 12-13 18:25 | REELS | 🥟 Samosa or sprouts chaat? Same street food mood,  | 127 | 113 | 0 | 0 | 0 | 113 |
+| 12-12 15:22 | REELS | 💍 Skipping lunch to "save calories" for tonight's  | 138 | 109 | 0 | 0 | 0 | 109 |
+| 12-11 18:25 | REELS | 🧃 Sugar hiding in your fridge? These 3 "healthy" p | 126 | 105 | 0 | 0 | 0 | 105 |
+| 12-12 09:13 | REELS | 🦵 Thin calves even after leg day? Do these 6 moves | 121 | 104 | 0 | 0 | 0 | 104 |
+| 12-10 18:26 | REELS | 🍱 Boring office tiffin again? Pack one of these 6  | 122 | 99 | 0 | 0 | 0 | 99 |
+| 12-13 06:44 | REELS | 💻 9 hours on a laptop, then 1 hour at the gym. Doe | 100 | 85 | 0 | 0 | 0 | 85 |
+| 12-13 09:48 | REELS | 💪 Skinny but weak? Buckets and stairs feel hard? D | 86 | 76 | 0 | 0 | 0 | 76 |
+| 12-10 15:22 | REELS | 🪢 Skipping rope or running: which one is better at | 78 | 62 | 0 | 0 | 0 | 62 |
+| 12-14 12:56 | REELS | 📚 Exam today and too nervous to eat? Skipping brea | 75 | 62 | 0 | 0 | 0 | 62 |
+| 12-11 15:22 | REELS | 🚶 100 steps after dinner: dadi's old rule or real  | 60 | 49 | 0 | 0 | 0 | 49 |
+| 12-10 12:19 | IMAGE | (owner image, no caption) | 25 | 15 | 0 | 0 | 0 | 15 |
+| 12-14 09:13 | REELS | 🦵 Big chest, thin legs? Skipping leg day? Do these | 14 | 13 | 0 | 0 | 0 | 13 |
 
-Reels 7 d (12-07..12-13): 17 Reels, avg reach 129, median 99 · prior 7 d: 18 Reels, avg 123, median 134 (avg up only because of the 645 sleep Reel; median down 26%).
+Reels ≥ 24 h, last 7 d: 19 Reels, avg views 154, avg reach 125, **median reach 99**, 6 shares, 7 saves · prior 7 d: 17 Reels, avg views 132, avg reach 113, median 125, 11 shares, 2 saves. Median down 21% for the 2nd week; follows 0 → the "bigger change" rule is already being applied by the owner's 12-14 format + trial switch.
 
 ## Best time (Reels, last 14 d, reach at ≥ 24 h)
-| Time bucket(IST) | Reels (last 14 d) | Avg reach |
+| Time bucket (IST) | Reels | Avg reach |
 |---|---|---|
-| other | 1 | 84 |
-| 7-10 AM | 10 | 100 |
-| 10 AM-1 PM | 8 | 100 |
-| 1-4 PM | 5 | 67 |
-| 4-7 PM | 11 | 198 |
-4-7 PM is ~2x every other bucket (11 Reels). The midday myth slot (1-4 PM 67, 10 AM-1 PM 100) stays the weakest; the 21:22 move was sent to the owner on 12-13 (needs owner to apply).
+| before 7 AM | 1 | 85 |
+| 7-10 AM | 10 | 88 |
+| 10 AM-1 PM | 8 | 87 |
+| 1-4 PM | 5 | 68 |
+| 4-7 PM | 11 | 193 |
+4-7 PM is still ~2.2x every other bucket. The 21:22 move for this slot (sent to the owner 12-13) is still recommended; needs the owner to apply it.
 
 ## Learnings
-1. Best theme: a right-now evening situation (sleep 645, shaadi buffet 363); body-part + mistake exercise hooks get the only shares (glutes 3, chest 2).
-2. Best cover style: one bold question about a moment the viewer is in; versus covers ("Samosa or chaat?", "Rope or run?") lag.
-3. Flopped: versus hooks (tips 48, myth 62), afternoon 15:22 tests (49-108).
+1. Best theme: right-now evening situations (sleep 647, shaadi buffet 363); only body-part + mistake exercise hooks get shares (glutes 3).
+2. Best cover style: one bold question about a moment the viewer is in. The same template with AI voice and stock photo is plateauing (median 99), so today starts the new formats.
+3. Flopped: 12-14 legs Reel 13 reach (whole Monday was weak), afternoon 15:22 tests (49-62), versus hooks.
 
-## Tuning (2026-12-14)
-- No new change today (one at a time): first myth Reel using the 12-13 weekly rule = right-now situation hook ("EXAM TODAY? TOO NERVOUS TO EAT?") + Students audience, 15.0 s. Check its 24 h reach vs the myth avg ~69.
-- Watch: versus is now below 0.5x in myth AND tips; if the 12-20 weekly review confirms (< 0.5x 2 weeks), retire versus.
+## Tuning (2026-12-15)
+- No new change (one at a time): the owner's 12-14 changes start today: first character skit (EP 1 PRIYA vs DADI, Students, right-now hook "EXAM TOMORROW?", 15.5 s) published as a **Trial Reel**. Check its views at 24-48 h vs the myth median ~85 and comments vs 0.
+- Engine: voiceover.py now accepts a per-line `speed`, so 2 characters on the one female voice sound different (Priya 1.15, Dadi 1.0).
 
 ## Plan for today
-- 12:52 myth Reel: [Students] exam morning breakfast (MYTH: skip it; light poha / idli + curd / banana) ✅ posted 12:56 IST.
-- 6:22 tips Reel: [IT/desk] "Sleepy at your desk by 3 PM?" (right-now situation hook) ✅ posted ~18:27 IST, media 17963214762289101.
-- 18:27 check on today's earlier Reels: 9:13 legs Reel (Men) 8 views / 7 reach / 0 shares / 0 saves after ~9 h (very weak); 12:56 exam breakfast myth (Students) 36 views / 29 reach / 0 shares / 0 saves after ~5.5 h. Yesterday's samosa tips Reel 125 views / 112 reach at ~24 h.
+- 12:52 slot: skit EP 1 PRIYA vs DADI "Exam tomorrow, studying all night?" ✅ published ~12:58 IST as Trial Reel, media 17870690763678158, FB ✓, Threads not connected. (Bank idea "No muscle without protein shake?" skipped: duplicate of the 2026-11-18 whey Reel.)
+- 6:22 tips Reel: next [ ] line in posts/nutrition.md, right-now situation hook (control, normal Reel).

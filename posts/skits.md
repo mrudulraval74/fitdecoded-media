@@ -12,8 +12,8 @@ Same cast every episode, so viewers recognise them. Each episode = 4 short lines
 Two characters per episode; pick the pair that fits the audience of the topic.
 
 ## Episode bank (take the first [ ]; run the duplicate guard first)
-- [ ] ROCKY vs UNCLE: "No muscle without protein shake?" → dal, paneer, eggs, curd also count (Men) — CTA SHAKE or DAL?
-- [ ] PRIYA vs DADI: "All-nighter before the exam" → sleep helps memory (Students) — CTA SLEEP or STUDY?
+- [~] SKIPPED 2026-12-15 (dup of 2026-11-18 whey Reel) ROCKY vs UNCLE: "No muscle without protein shake?" → dal, paneer, eggs, curd also count (Men) — CTA SHAKE or DAL?
+- [x] 2026-12-15 (EP 1) PRIYA vs DADI: "All-nighter before the exam" → sleep helps memory (Students) — CTA SLEEP or STUDY?
 - [ ] RAJU vs ROCKY: "Lifting sacks: back or knees?" → bend knees + hips, load close, no twisting (Heavy work) — CTA KNEES or BACK?
 - [ ] DADI vs PRIYA: "Too old for exercise at 65?" → chair squats, wall push-ups, check with your doctor first (Seniors) — CTA CHAIR or WALL?
 - [ ] KUNAL vs UNCLE: "Skip breakfast, then samosa at 3 PM" → proper breakfast (Indian food/IT) — CTA POHA or SAMOSA?
