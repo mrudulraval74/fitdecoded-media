@@ -74,13 +74,14 @@ def build(spec, tmp):
     for i, ln in enumerate(L):
         p = os.path.join(tmp, f"l{i}.wav")
         voice = V(ln.get("voice", spec.get("voice", "rohan")))
-        d = synth(voice, ln["text"], p, base)
+        sp = float(ln.get("speed", base))   # per-line speed: 2 characters on the same voice sound different
+        d = synth(voice, ln["text"], p, sp)
         start = max(float(ln.get("t", prev_end)), prev_end + 0.08)
         nxt = float(L[i + 1]["t"]) if i + 1 < len(L) and "t" in L[i + 1] else None
         if nxt is not None and start + d > nxt - 0.05:
             f = min(1.25, d / max(0.3, nxt - 0.05 - start))
             if f > 1.0:
-                d = synth(voice, ln["text"], p, base * f)
+                d = synth(voice, ln["text"], p, sp * f)
         lines.append((p, start, d, ln["text"], ln.get("sub_y")))
         prev_end = start + d
     return lines

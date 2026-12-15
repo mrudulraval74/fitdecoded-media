@@ -1,0 +1,38 @@
+{
+ "voice": "rohan",
+ "speed": 1.05,
+ "subs": false,
+ "music_vol": 0.16,
+ "lines": [
+  {
+   "t": 0.15,
+   "text": "दादी, कल एग्ज़ाम है। पूरी रात पढ़ूँगी!",
+   "voice": "priyamvada",
+   "speed": 1.15
+  },
+  {
+   "t": 3.35,
+   "text": "बेटा, नींद में ही याद पक्की होती है।",
+   "voice": "priyamvada",
+   "speed": 1.0
+  },
+  {
+   "t": 6.45,
+   "text": "पर सिलेबस बाकी है, दादी।",
+   "voice": "priyamvada",
+   "speed": 1.15
+  },
+  {
+   "t": 9.05,
+   "text": "रिवाइज़ करो, सात आठ घंटे सो जाओ।",
+   "voice": "priyamvada",
+   "speed": 1.0
+  },
+  {
+   "t": 12.35,
+   "text": "सोना या पढ़ना? कमेंट करो।",
+   "voice": "rohan",
+   "speed": 1.15
+  }
+ ]
+}

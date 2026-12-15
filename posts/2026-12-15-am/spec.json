@@ -1,0 +1,56 @@
+{
+ "title": "EXAM TOMORROW?",
+ "ep": "EP 1",
+ "photo": "FitDecoded_26.jpg",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "cast": {
+  "A": {
+   "name": "DADI",
+   "emoji": "1f475",
+   "voice": "priyamvada"
+  },
+  "B": {
+   "name": "TOPPER PRIYA",
+   "emoji": "1f469-200d-1f393",
+   "voice": "priyamvada"
+  }
+ },
+ "lines": [
+  {
+   "who": "B",
+   "dur": 3.2,
+   "text": "Dadi, exam kal hai. *Poori raat* padhungi!",
+   "vo": "दादी, कल एग्ज़ाम है। पूरी रात पढ़ूँगी!",
+   "face": "1f913"
+  },
+  {
+   "who": "A",
+   "dur": 3.1,
+   "text": "Beta, *neend* mein hi yaad pakki hoti hai.",
+   "vo": "बेटा, नींद में ही याद पक्की होती है।",
+   "face": "1f644"
+  },
+  {
+   "who": "B",
+   "dur": 2.6,
+   "text": "Par syllabus *baaki* hai, Dadi...",
+   "vo": "पर सिलेबस बाकी है, दादी।",
+   "face": "1f62d"
+  },
+  {
+   "who": "A",
+   "dur": 3.3,
+   "text": "Revise karo, phir *~7-8 ghante* so jao.",
+   "vo": "रिवाइज़ करो, सात आठ घंटे सो जाओ।"
+  }
+ ],
+ "lesson": {
+  "dur": 3.3,
+  "text": "Sleep helps you *remember* what you studied.",
+  "tag": "SLEEP or STUDY?",
+  "vo": "सोना या पढ़ना? कमेंट करो।"
+ }
+}
