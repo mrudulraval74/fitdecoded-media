@@ -1,0 +1,22 @@
+{
+ "label": "NIGHT SHIFT FUEL",
+ "headline": "NIGHT SHIFT *TONIGHT*?",
+ "sub": "What to eat before and during the shift",
+ "photo": "FitDecoded_25.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "BEFORE SHIFT", "icon": "utensils", "items": [
+   ["1f372", "Main meal", "dal, roti, sabzi", "", "eat before you start"],
+   ["1f95a", "Add protein", "curd, paneer or eggs", "", "keeps you full longer"],
+   ["1f371", "Pack a tiffin", "fruit + roasted chana", "", "skip vending chips"]
+  ]},
+  {"name": "ON SHIFT", "icon": "moon", "items": [
+   ["1f34c", "Small snack", "fruit or chana", "", "not a full 3 AM meal"],
+   ["2615", "Chai early only", "skip it near shift end", "", "easier sleep after"],
+   ["1f4a7", "Water sips", "a few every hour", "", "less sleepy, less snacky"]
+  ]}
+ ],
+ "tip": "After the shift: a light breakfast, then sleep in a dark room.",
+ "hook": 2.4,
+ "step": 1.2
+}
