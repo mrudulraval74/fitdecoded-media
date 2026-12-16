@@ -1,0 +1,98 @@
+{
+ "hook_photo": "FitDecoded_07.jpg",
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "label": "DAY 1/7 · DESK FIX",
+ "hook": "NECK *STIFF* AFTER 9 HOURS?",
+ "hook_sub": "Laptop se uthne ka time!",
+ "outro_photo": "FitDecoded_24.jpg",
+ "save": "for your next long workday",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Neck *Tilt*",
+   "clip": "men__stretching-neck-side-stretch.mp4",
+   "targets": [
+    "Neck",
+    "Upper traps"
+   ],
+   "cues": [
+    "Ear to shoulder, slow",
+    "Light hand, no pulling"
+   ],
+   "reps": "20 sec each side"
+  },
+  {
+   "name": "Cross-arm *Stretch*",
+   "clip": "men__stretching-rear-deltoid-stretch.mp4",
+   "targets": [
+    "Rear shoulders",
+    "Upper back"
+   ],
+   "cues": [
+    "Arm across your chest",
+    "Shoulders down, hold"
+   ],
+   "reps": "20 sec each arm"
+  },
+  {
+   "name": "Elbows *Back*",
+   "clip": "men__stretching-elbows-back-stretch.mp4",
+   "targets": [
+    "Chest",
+    "Front shoulders"
+   ],
+   "cues": [
+    "Hands on hips",
+    "Squeeze shoulder blades"
+   ],
+   "reps": "10 reps"
+  },
+  {
+   "name": "Overhead *Reach*",
+   "clip": "men__stretching-dynamic-back-stretch.mp4",
+   "targets": [
+    "Lats",
+    "Upper back"
+   ],
+   "cues": [
+    "Reach up tall, breathe in",
+    "Lower slow, breathe out"
+   ],
+   "reps": "10 reps"
+  },
+  {
+   "name": "Seated *Twist*",
+   "clip": "men__stretching-chin-to-chest-stretch.mp4",
+   "targets": [
+    "Mid back",
+    "Obliques"
+   ],
+   "cues": [
+    "Sit tall, hands behind head",
+    "Turn slow, no jerking"
+   ],
+   "reps": "8 each side"
+  },
+  {
+   "name": "Chest *Opener*",
+   "clip": "men__stretching-seated-shoulder-flexor-depresor-retractor.mp4",
+   "targets": [
+    "Chest",
+    "Front shoulders"
+   ],
+   "cues": [
+    "Hands behind, fingers back",
+    "Lift chest, breathe slow"
+   ],
+   "reps": "20 sec hold"
+  }
+ ],
+ "outro": "Day *2* tomorrow",
+ "outro_sub": "Follow so you don't miss it",
+ "send": "Send this to your office buddy"
+}
