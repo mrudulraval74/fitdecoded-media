@@ -54,6 +54,7 @@ Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile vi
 - 12-14 evening tips Reel stays a flop: 22 reach at ~43 h ("Sleepy at your desk by 3 PM?"). 12-14 legs Reel 14 reach.
 - Followers **298** (312 on 12-15, 338 on 12-13): still falling ~14/day, 0 organic follows, 0 comments on every post since 12-03.
 - Today's DAY 1/7 series Reel (trial, 09:11): 19 views / 15 reach at ~4 h (trial Reels start slowly; judge at 24-48 h).
+- Slot B 18:37 check: DAY 1/7 series 27 views / 23 reach (~9 h), POV arms 72 views / 57 reach (~5 h), 0 shares, 0 saves on both. Yesterday's night-shift tips 138 views / 114 reach. Tonight: winter soups tips Reel (control).
 
 ## Account (yesterday 12-15)
 Views 260 · reach 178 · non-follower views 212 · accounts engaged 5 · followers 298 (12-16).
