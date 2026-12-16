@@ -14,7 +14,10 @@ VO.json:
                                 # a line can override it with its own "sub_y" (e.g. CTA scene)
    "music_vol": 0.22,           # background beat level under the voice
    "lines": [{"t": 0.15, "text": "क्या गुड़ चीनी से हेल्दी है?"}, ...]}
-A line may set its own "voice" (e.g. two characters in a skit).
+A line may set its own "voice" (e.g. two characters in a skit) and "mood": excited | question |
+calm | friendly | normal (default: first line excited, last line friendly, "?" lines question).
+Voice order: Microsoft Edge Hindi (Madhur male / Swara female, free, most natural; needs
+speech.platform.bing.com allowed) -> Kokoro if Edge is unreachable. Force Kokoro with "kokoro:omega".
 
 Text must be Devanagari (English words written in Devanagari: प्रोटीन, कैलोरी).
 Each line starts at "t" (seconds, normally a scene start). If a line would run into the
@@ -72,8 +75,60 @@ class KVoice:
             KVoice._k = Kokoro(*files)
 
 
+# Microsoft Edge neural Hindi voices (free, most natural). They need speech.platform.bing.com allowed
+# in the claude.ai network settings; if unreachable, the Kokoro voice of the same name is used.
+EDGE = {"omega": ("hi-IN-MadhurNeural", 0), "psi": ("hi-IN-MadhurNeural", -12),
+        "alpha": ("hi-IN-SwaraNeural", 0), "beta": ("hi-IN-SwaraNeural", -10)}   # (voice, pitch Hz)
+MOODS = {"excited": (8, 12), "question": (4, 8), "calm": (-6, -4), "friendly": (2, 4), "normal": (0, 0)}  # (rate %, pitch Hz)
+_EDGE_OK = None
+
+
+class EVoice:
+    def __init__(self, name):
+        self.name, self.pitch = EDGE[name]
+
+
+def edge_ok():
+    global _EDGE_OK
+    if _EDGE_OK is None:
+        try:
+            import edge_tts  # noqa
+        except ImportError:
+            try:
+                pip("edge-tts")
+            except Exception:
+                _EDGE_OK = False
+                return False
+        try:
+            edge_say("hi-IN-MadhurNeural", "नमस्ते", os.path.join(tempfile.mkdtemp(), "t.wav"), 1.0, 0, "normal")
+            _EDGE_OK = True
+        except Exception as e:
+            print(f"edge voice unavailable ({type(e).__name__}), using Kokoro", file=sys.stderr)
+            _EDGE_OK = False
+    return _EDGE_OK
+
+
+def edge_say(voice, text, path, speed, pitch, mood):
+    import asyncio, edge_tts
+    r, ph = MOODS.get(mood, (0, 0))
+    rate = int(round((speed - 1) * 100)) + r
+    mp3 = path + ".mp3"
+    c = edge_tts.Communicate(text, voice, rate=f"{rate:+d}%", pitch=f"{pitch + ph:+d}Hz")
+    asyncio.run(asyncio.wait_for(c.save(mp3), 40))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af",
+                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.08",
+                    "-ar", "44100", path], check=True)
+    os.remove(mp3)
+    return dur(path)
+
+
 def load_voice(name):
     name = ALIAS.get(name, name)
+    if name.startswith("kokoro:"):
+        return KVoice(name[7:])
+    if name in EDGE and edge_ok():
+        return EVoice(name)
     if name.startswith("piper:"):
         name = name[6:]
     elif name in KOKORO:
@@ -95,7 +150,9 @@ def model(v):
     return onnx
 
 
-def synth(voice, text, path, speed):
+def synth(voice, text, path, speed, mood="normal"):
+    if isinstance(voice, EVoice):
+        return edge_say(voice.name, text, path, speed, voice.pitch, mood)
     if isinstance(voice, KVoice):
         import soundfile as sf, numpy as np
         a, sr = KVoice._k.create(text, voice=voice.name, speed=min(1.4, speed), lang="hi")
@@ -118,8 +175,9 @@ def dur(path):
 
 def build(spec, tmp):
     names = {ln.get("voice", spec.get("voice", DEFAULT_VOICE)) for ln in spec["lines"]}
-    names = {ALIAS.get(n, n) for n in names}
-    ensure_deps(kokoro=any(n in KOKORO for n in names), piper=any(n not in KOKORO for n in names))
+    names = {ALIAS.get(n, n).replace("kokoro:", "") for n in names}
+    ensure_deps(kokoro=any(n in KOKORO for n in names),
+                piper=any(n not in KOKORO and n not in EDGE for n in names))
     voices = {}
     def V(name):   # a line may set its own "voice" (skits: two characters)
         if name not in voices:
@@ -132,13 +190,16 @@ def build(spec, tmp):
         p = os.path.join(tmp, f"l{i}.wav")
         voice = V(ln.get("voice", spec.get("voice", DEFAULT_VOICE)))
         sp = float(ln.get("speed", base))   # per-line speed: 2 characters on the same voice sound different
-        d = synth(voice, ln["text"], p, sp)
+        # mood shapes the tone (Edge voices): hook excited, question lines curious, CTA friendly
+        mood = ln.get("mood") or ("excited" if i == 0 else "friendly" if i == len(L) - 1
+                                  else "question" if ln["text"].rstrip().endswith("?") else "normal")
+        d = synth(voice, ln["text"], p, sp, mood)
         start = max(float(ln.get("t", prev_end)), prev_end + 0.08)
         nxt = float(L[i + 1]["t"]) if i + 1 < len(L) and "t" in L[i + 1] else None
         if nxt is not None and start + d > nxt - 0.05:
             f = min(1.25, d / max(0.3, nxt - 0.05 - start))
             if f > 1.0:
-                d = synth(voice, ln["text"], p, sp * f)
+                d = synth(voice, ln["text"], p, sp * f, mood)
         lines.append((p, start, d, ln["text"], ln.get("sub_y")))
         prev_end = start + d
     return lines
