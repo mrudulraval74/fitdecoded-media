@@ -5,7 +5,9 @@ Usage:
   python3 voiceover.py mix IN.mp4 VO.json OUT.mp4  # add voice (+ subs) to a rendered Reel
 
 VO.json:
-  {"voice": "rohan",            # rohan | pratham (male) | priyamvada (female)
+  {"voice": "omega",            # natural (Kokoro): omega | psi (male), alpha | beta (female)
+                                # old names now map to natural voices: rohan->omega, pratham->psi,
+                                # priyamvada->alpha; the old robotic Piper voices: "piper:rohan" etc.
    "speed": 1.0,                # 1.0 normal, up to 1.2 faster
    "subs": true,                # burn Hindi subtitles in the lower third
    "sub_y": 1500,               # subtitle centre line in px (1920 tall), keep above IG's bottom UI;
@@ -17,7 +19,8 @@ A line may set its own "voice" (e.g. two characters in a skit).
 Text must be Devanagari (English words written in Devanagari: प्रोटीन, कैलोरी).
 Each line starts at "t" (seconds, normally a scene start). If a line would run into the
 next one it is sped up (max 1.25x), then shifted later; if the voice ends after the video,
-the last frame is held so nothing is cut. Voices: Piper hi_IN (open models), fetched once.
+the last frame is held so nothing is cut. Voices: Kokoro-82M Hindi (natural, default) or
+Piper hi_IN (older, robotic); open models fetched once from GitHub releases into engine/voices/.
 """
 import json, os, subprocess, sys, tarfile, tempfile, urllib.request, wave
 
@@ -27,11 +30,56 @@ URL = "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-p
 FONT_DIR = "/usr/share/fonts/truetype/google-fonts"   # Poppins has Devanagari glyphs
 
 
-def ensure_deps():
-    try:
-        import piper  # noqa
-    except ImportError:
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "piper-tts"], check=True)
+KOKORO = {"omega": "hm_omega", "psi": "hm_psi", "alpha": "hf_alpha", "beta": "hf_beta"}
+KURL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+DEFAULT_VOICE = "omega"
+ALIAS = {"rohan": "omega", "pratham": "psi", "priyamvada": "alpha"}   # owner 2026-12-17: Piper too robotic
+
+
+def pip(pkg):
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", pkg], check=True)
+
+
+def ensure_deps(kokoro=True, piper=False):
+    if kokoro:
+        try:
+            import kokoro_onnx, soundfile  # noqa
+        except ImportError:
+            pip("kokoro-onnx"); pip("soundfile")
+    if piper:
+        try:
+            import piper  # noqa
+        except ImportError:
+            pip("piper-tts")
+
+
+class KVoice:
+    """Kokoro voice with the same use as a Piper voice in build()."""
+    _k = None
+
+    def __init__(self, name):
+        self.name = KOKORO[name]
+        if KVoice._k is None:
+            from kokoro_onnx import Kokoro
+            os.makedirs(VDIR, exist_ok=True)
+            files = []
+            for f in ("kokoro-v1.0.int8.onnx", "voices-v1.0.bin"):
+                fp = os.path.join(VDIR, f)
+                if not os.path.exists(fp):
+                    subprocess.run(["curl", "-fsSL", "-o", fp + ".part", KURL + f], check=True)
+                    os.rename(fp + ".part", fp)
+                files.append(fp)
+            KVoice._k = Kokoro(*files)
+
+
+def load_voice(name):
+    name = ALIAS.get(name, name)
+    if name.startswith("piper:"):
+        name = name[6:]
+    elif name in KOKORO:
+        return KVoice(name)
+    from piper import PiperVoice
+    return PiperVoice.load(model(name))
 
 
 def model(v):
@@ -48,7 +96,15 @@ def model(v):
 
 
 def synth(voice, text, path, speed):
-    from piper import PiperVoice, SynthesisConfig
+    if isinstance(voice, KVoice):
+        import soundfile as sf, numpy as np
+        a, sr = KVoice._k.create(text, voice=voice.name, speed=min(1.4, speed), lang="hi")
+        nz = np.nonzero(np.abs(a) > 0.01)[0]          # trim silence at both ends
+        if len(nz):
+            a = a[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.08 * sr)]
+        sf.write(path, a, sr)
+        return len(a) / sr
+    from piper import SynthesisConfig
     with wave.open(path, "wb") as w:
         voice.synthesize_wav(text, w, syn_config=SynthesisConfig(length_scale=1.0 / speed))
     with wave.open(path) as w:
@@ -61,19 +117,20 @@ def dur(path):
 
 
 def build(spec, tmp):
-    ensure_deps()
-    from piper import PiperVoice
+    names = {ln.get("voice", spec.get("voice", DEFAULT_VOICE)) for ln in spec["lines"]}
+    names = {ALIAS.get(n, n) for n in names}
+    ensure_deps(kokoro=any(n in KOKORO for n in names), piper=any(n not in KOKORO for n in names))
     voices = {}
     def V(name):   # a line may set its own "voice" (skits: two characters)
         if name not in voices:
-            voices[name] = PiperVoice.load(model(name))
+            voices[name] = load_voice(name)
         return voices[name]
     base = float(spec.get("speed", 1.0))
     lines, prev_end = [], 0.0
     L = spec["lines"]
     for i, ln in enumerate(L):
         p = os.path.join(tmp, f"l{i}.wav")
-        voice = V(ln.get("voice", spec.get("voice", "rohan")))
+        voice = V(ln.get("voice", spec.get("voice", DEFAULT_VOICE)))
         sp = float(ln.get("speed", base))   # per-line speed: 2 characters on the same voice sound different
         d = synth(voice, ln["text"], p, sp)
         start = max(float(ln.get("t", prev_end)), prev_end + 0.08)

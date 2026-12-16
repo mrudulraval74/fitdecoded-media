@@ -134,7 +134,7 @@ def main():
         acc += s["dur"]
     if vo:
         vo[-1]["sub_y"] = 1420
-        json.dump({"voice": spec.get("voice", "rohan"), "speed": 1.05, "subs": True, "sub_y": 1500, "music_vol": 0.2,
+        json.dump({"voice": spec.get("voice", "omega"), "speed": 1.05, "subs": True, "sub_y": 1500, "music_vol": 0.2,
                    "lines": vo}, open(out + ".vo.json", "w"), ensure_ascii=False, indent=1)
     wav = out + ".wav"
     make_audio(wav, total, cuts)

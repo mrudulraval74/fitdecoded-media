@@ -7,8 +7,8 @@ Writes out.vo.json (per-line voices, no burned subtitles: the bubbles are the su
 Spec:
 {
  "title": "OFFICE vs GYM", "ep": "EP 1", "photo": "FitDecoded_22.jpg",
- "cast": {"A": {"name": "SHARMA UNCLE", "emoji": "1f474", "voice": "pratham"},
-          "B": {"name": "CODER KUNAL", "emoji": "1f9d1-200d-1f4bb", "voice": "rohan"}},
+ "cast": {"A": {"name": "SHARMA UNCLE", "emoji": "1f474", "voice": "psi"},
+          "B": {"name": "CODER KUNAL", "emoji": "1f9d1-200d-1f4bb", "voice": "omega"}},
  "lines": [{"who": "B", "dur": 2.8, "text": "Uncle, I go to the gym. *Fit* hoon na?", "vo": "...", "face": "1f60e"}, ...],
  "lesson": {"dur": 3.4, "text": "Gym is great. But *move every hour* too.", "tag": "SIT or WALK?", "vo": "..."}
 }
@@ -171,12 +171,12 @@ def main():
     cuts, acc, vo = [], 0.0, []
     for l in lines:
         cuts.append(acc)
-        vo.append({"t": round(acc + 0.15, 2), "text": l["vo"], "voice": spec["cast"][l["who"]].get("voice", "rohan")})
+        vo.append({"t": round(acc + 0.15, 2), "text": l["vo"], "voice": spec["cast"][l["who"]].get("voice", "omega")})
         acc += l["dur"]
     cuts.append(acc)
     if ls.get("vo"):
-        vo.append({"t": round(acc + 0.1, 2), "text": ls["vo"], "voice": spec.get("narrator", "rohan")})
-    json.dump({"voice": "rohan", "speed": 1.05, "subs": False, "music_vol": 0.16, "lines": vo},
+        vo.append({"t": round(acc + 0.1, 2), "text": ls["vo"], "voice": spec.get("narrator", "omega")})
+    json.dump({"voice": "omega", "speed": 1.05, "subs": False, "music_vol": 0.16, "lines": vo},
               open(out + ".vo.json", "w"), ensure_ascii=False, indent=1)
     wav = out + ".wav"
     make_audio(wav, total, cuts)

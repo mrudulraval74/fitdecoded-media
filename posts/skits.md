@@ -3,12 +3,12 @@
 Same cast every episode, so viewers recognise them. Each episode = 4 short lines (2 per character, ≤ ~12 words, Hinglish on screen, Devanagari in "vo") + a LESSON card with a one-word CTA question. ~14-16 s. Number episodes (EP 1, EP 2 ... continue from the last one in posts/log.md). Sample (NOT to post, same topic as the 2026-12-13 Reel): posts/sample-skit/.
 
 ## Cast (emoji code · voice)
-- **SHARMA UNCLE** (1f474 · pratham): old-school desi wisdom, usually right in the end.
-- **CODER KUNAL** (1f9d1-200d-1f4bb · rohan): IT guy, sits 9 hours, lives on chai + samosa.
-- **TOPPER PRIYA** (1f469-200d-1f393 · priyamvada): student, exams, hostel food.
-- **ROCKY BHAI** (1f9d4 · rohan): gym bro / ego lifter, supplements for everything.
-- **DADI** (1f475 · priyamvada): 60+, sharp and funny; respectful "आप" when others talk to her.
-- **RAJU** (1f477 · pratham): heavy physical work, delivery / site / godown.
+- **SHARMA UNCLE** (1f474 · psi): old-school desi wisdom, usually right in the end.
+- **CODER KUNAL** (1f9d1-200d-1f4bb · omega): IT guy, sits 9 hours, lives on chai + samosa.
+- **TOPPER PRIYA** (1f469-200d-1f393 · alpha): student, exams, hostel food.
+- **ROCKY BHAI** (1f9d4 · omega): gym bro / ego lifter, supplements for everything.
+- **DADI** (1f475 · beta): 60+, sharp and funny; respectful "आप" when others talk to her.
+- **RAJU** (1f477 · psi): heavy physical work, delivery / site / godown.
 Two characters per episode; pick the pair that fits the audience of the topic.
 
 ## Episode bank (take the first [ ]; run the duplicate guard first)
