@@ -45,57 +45,57 @@
 - Changes: exercise Reel 5 moves (~18 s); tips Reel max 6 rows + 4.5 s hold; ≥ 2 versus myth Reels/week. Full audit in posts/weekly.md, log in posts/tuning.md.
 - Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
 
-Review: 2026-12-14 13:00 IST (data Nov 14 – Dec 14, Windsor, cache_age empty)
+Review: 2026-12-16 13:15 IST (data Nov 16 – Dec 16, Windsor, force_refresh, cache_age empty)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
 
-## ⚠️ Alerts (daily review 2026-12-15, 12:52 run)
-- 12-14 was weak across all 3 slots: 9:13 legs Reel (Men) **13 reach at ~27 h** (worst exercise Reel ever), 12:56 exam myth 62, 6:27 tips Reel 18 at ~18 h. Account 12-14: 193 views, 142 reach (12-13: 172 / 145).
-- followers_count **312** (332 on 12-14, 338 on 12-13): still falling, 0 organic follows; 0 comments on every post since 12-03.
-- Slot B 18:35 IST check: today's earlier posts: EP 1 skit (trial Reel, 12:55) 138 views / 105 reach / 0 shares / 1 save after ~5.5 h (already above the ~85 myth median); core workout carousel (09:41) 7 views / 2 reach. Yesterday's 3 PM tips Reel only 27 views / 20 reach at ~30 h. Posted night-shift tips Reel (18362611537168458).
+## ⚠️ Alerts (daily review 2026-12-16, 12:52 run)
+- First new-format result is positive: **EP 1 skit (trial Reel) 143 views / 110 reach / 1 save at 24 h = 1.3x the myth median (~85)**, best daytime Reel since 12-12.
+- 12-14 evening tips Reel stays a flop: 22 reach at ~43 h ("Sleepy at your desk by 3 PM?"). 12-14 legs Reel 14 reach.
+- Followers **298** (312 on 12-15, 338 on 12-13): still falling ~14/day, 0 organic follows, 0 comments on every post since 12-03.
+- Today's DAY 1/7 series Reel (trial, 09:11): 19 views / 15 reach at ~4 h (trial Reels start slowly; judge at 24-48 h).
 
-## Account (yesterday 12-14)
-Views 193 · reach 142 · accounts engaged 5 · likes 11 · 0 comments / shares / saves · followers 312 (12-15).
+## Account (yesterday 12-15)
+Views 260 · reach 178 · non-follower views 212 · accounts engaged 5 · followers 298 (12-16).
 
-## Last 14 posts ≥ 24 h old (by score = reach + 5·shares + 5·saves + 10·follows + 3·comments + 3·profile visits)
-| Date (IST) | Type | Topic | Views | Reach | Shares | Saves | Follows | Score |
+## Last 14 posts ≥ 24 h old (by score)
+| Date (IST) | Topic | Type | Views | Reach | Shares | Saves | Follows | Score |
 |---|---|---|---|---|---|---|---|---|
-| 12-12 18:25 | REELS | 😴 Sleepy but can't sleep? Your evening habits may  | 762 | 647 | 1 | 5 | 0 | 677 |
-| 12-11 09:12 | REELS | 🍑 Only squats for glutes? Add these 6 moves with a | 124 | 102 | 3 | 1 | 0 | 122 |
-| 12-13 18:25 | REELS | 🥟 Samosa or sprouts chaat? Same street food mood,  | 127 | 113 | 0 | 0 | 0 | 113 |
-| 12-12 15:22 | REELS | 💍 Skipping lunch to "save calories" for tonight's  | 138 | 109 | 0 | 0 | 0 | 109 |
-| 12-11 18:25 | REELS | 🧃 Sugar hiding in your fridge? These 3 "healthy" p | 126 | 105 | 0 | 0 | 0 | 105 |
-| 12-12 09:13 | REELS | 🦵 Thin calves even after leg day? Do these 6 moves | 121 | 104 | 0 | 0 | 0 | 104 |
-| 12-10 18:26 | REELS | 🍱 Boring office tiffin again? Pack one of these 6  | 122 | 99 | 0 | 0 | 0 | 99 |
-| 12-13 06:44 | REELS | 💻 9 hours on a laptop, then 1 hour at the gym. Doe | 100 | 85 | 0 | 0 | 0 | 85 |
-| 12-13 09:48 | REELS | 💪 Skinny but weak? Buckets and stairs feel hard? D | 86 | 76 | 0 | 0 | 0 | 76 |
-| 12-10 15:22 | REELS | 🪢 Skipping rope or running: which one is better at | 78 | 62 | 0 | 0 | 0 | 62 |
-| 12-14 12:56 | REELS | 📚 Exam today and too nervous to eat? Skipping brea | 75 | 62 | 0 | 0 | 0 | 62 |
-| 12-11 15:22 | REELS | 🚶 100 steps after dinner: dadi's old rule or real  | 60 | 49 | 0 | 0 | 0 | 49 |
-| 12-10 12:19 | IMAGE | (owner image, no caption) | 25 | 15 | 0 | 0 | 0 | 15 |
-| 12-14 09:13 | REELS | 🦵 Big chest, thin legs? Skipping leg day? Do these | 14 | 13 | 0 | 0 | 0 | 13 |
+| 12-12 18:25 | Sleepy but can't sleep? (tips) | reel | 762 | 647 | 1 | 5 | 0 | 677 |
+| 12-11 09:12 | Only squats for glutes? (exercise) | reel | 125 | 103 | 3 | 1 | 0 | 123 |
+| 12-15 12:55 | EP 1 skit: Exam tomorrow, studying all night? (trial) | reel | 143 | 110 | 0 | 1 | 0 | 115 |
+| 12-13 18:25 | Samosa or sprouts chaat? (tips) | reel | 128 | 114 | 0 | 0 | 0 | 114 |
+| 12-12 15:22 | Skip lunch before shaadi? (myth) | reel | 138 | 109 | 0 | 0 | 0 | 109 |
+| 12-11 18:25 | Sugar hiding in your fridge? (tips) | reel | 127 | 106 | 0 | 0 | 0 | 106 |
+| 12-12 09:13 | Thin calves? (exercise) | reel | 127 | 106 | 0 | 0 | 0 | 106 |
+| 12-13 06:44 | Gym cancels sitting? (myth) | reel | 100 | 85 | 0 | 0 | 0 | 85 |
+| 12-13 09:48 | Skinny but weak? (exercise) | reel | 87 | 77 | 0 | 0 | 0 | 77 |
+| 12-14 12:56 | Exam today, too nervous to eat? (myth) | reel | 77 | 62 | 0 | 0 | 0 | 62 |
+| 12-11 15:22 | 100 steps after dinner? (myth) | reel | 62 | 50 | 0 | 0 | 0 | 50 |
+| 12-14 18:27 | Sleepy at your desk by 3 PM? (tips) | reel | 31 | 22 | 0 | 0 | 0 | 22 |
+| 12-14 09:13 | Big chest, thin legs? (exercise) | reel | 15 | 14 | 0 | 0 | 0 | 14 |
+| 12-15 09:41 | Core workout series carousel | carousel | 19 | 7 | 0 | 0 | 0 | 7 |
 
-Reels ≥ 24 h, last 7 d: 19 Reels, avg views 154, avg reach 125, **median reach 99**, 6 shares, 7 saves · prior 7 d: 17 Reels, avg views 132, avg reach 113, median 125, 11 shares, 2 saves. Median down 21% for the 2nd week; follows 0 → the "bigger change" rule is already being applied by the owner's 12-14 format + trial switch.
+Reels ≥ 24 h, last 7 d (12-09..12-15): 19 Reels, avg views 137, avg reach 113, **median reach 101**, 6 shares, 7 saves, 0 comments, 0 follows · prior 7 d (12-02..12-08): 17 Reels, avg views 139, avg reach 116, median 118, 8 shares, 2 saves, 4 comments. Median down for the 2nd week and 0 follows → "bigger change" rule already in effect (owner's 12-14 formats + trial Reels).
 
-## Best time (Reels, last 14 d, reach at ≥ 24 h)
+## Best time (Reels, since 12-02, reach at ≥ 24 h)
 | Time bucket (IST) | Reels | Avg reach |
 |---|---|---|
 | before 7 AM | 1 | 85 |
-| 7-10 AM | 10 | 88 |
-| 10 AM-1 PM | 8 | 87 |
+| 7-10 AM | 10 | 89 |
+| 10 AM-1 PM | 9 | 90 |
 | 1-4 PM | 5 | 68 |
-| 4-7 PM | 11 | 193 |
-4-7 PM is still ~2.2x every other bucket. The 21:22 move for this slot (sent to the owner 12-13) is still recommended; needs the owner to apply it.
+| 4-7 PM | 11 | 182 |
+4-7 PM is still ~2x every other bucket. The 21:22 move for this slot (sent to the owner 12-13) is still recommended; needs the owner to apply it.
 
 ## Learnings
-1. Best theme: right-now evening situations (sleep 647, shaadi buffet 363); only body-part + mistake exercise hooks get shares (glutes 3).
-2. Best cover style: one bold question about a moment the viewer is in. The same template with AI voice and stock photo is plateauing (median 99), so today starts the new formats.
-3. Flopped: 12-14 legs Reel 13 reach (whole Monday was weak), afternoon 15:22 tests (49-62), versus hooks.
+1. Best theme: right-now evening situations (sleep 647); the first skit (exam night, Students) beat every midday myth Reel of the last 10 days.
+2. Best cover style: a character/POV moment instead of the stat-card template: skit got 1 save and 110 reach on a trial Reel; comments still 0.
+3. Flopped: 12-14 (whole day weak: 14 / 62 / 22 reach), carousels (7 reach), afternoon 15:22 tests.
 
-## Tuning (2026-12-15)
-- No new change (one at a time): the owner's 12-14 changes start today: first character skit (EP 1 PRIYA vs DADI, Students, right-now hook "EXAM TOMORROW?", 15.5 s) published as a **Trial Reel**. Check its views at 24-48 h vs the myth median ~85 and comments vs 0.
-- Engine: voiceover.py now accepts a per-line `speed`, so 2 characters on the one female voice sound different (Priya 1.15, Dadi 1.0).
+## Tuning (2026-12-16)
+- No new change (one at a time): first POV/meme Reel under the owner 12-14 rules (Men, "6 months of gym, arms the same size", 9.4 s, Trial Reel). Format test runs until the 12-20 weekly review; the skit's 1.3x is one data point.
 
 ## Plan for today
-- 12:52 slot: skit EP 1 PRIYA vs DADI "Exam tomorrow, studying all night?" ✅ published ~12:58 IST as Trial Reel, media 17870690763678158, FB ✓, Threads not connected. (Bank idea "No muscle without protein shake?" skipped: duplicate of the 2026-11-18 whey Reel.)
+- 12:52 slot: POV "6 months of gym and your arms are the *same* size" (Men) ✅ published ~13:15 IST as Trial Reel, media 18386404441242932, FB ✓, Threads not connected. (Bank idea 1, Students Maggi before exam, skipped: same exam angle as 12-14 + 12-15.)
 - 6:22 tips Reel: next [ ] line in posts/nutrition.md, right-now situation hook (control, normal Reel).
