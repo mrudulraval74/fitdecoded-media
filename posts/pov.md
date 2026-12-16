@@ -4,7 +4,7 @@
 
 ## Idea bank (take the first [ ]; run the duplicate guard first)
 - [ ] (Students) POV: exam tomorrow and you've had *Maggi* for all 3 meals → fix: dal-rice/egg, fruit, sleep 7-8 h — send to your roommate
-- [ ] (Men) POV: 6 months of gym and your arms are the *same* size → fix: triceps work, add weight slowly, protein — send to your gym buddy
+- [x] 2026-12-16 (Men) POV: 6 months of gym and your arms are the *same* size → fix: triceps work, add weight slowly, protein — send to your gym buddy
 - [ ] (Heavy work) POV: lifting sacks all day and your back *cries* every night → fix: bend knees, load close, stretch; pain that lasts → doctor — send to a friend who works on site
 - [ ] (Women) POV: 1 hour cardio daily and the scale *won't* move → fix: 2-3 strength days, protein each meal, steps — send to your gym partner
 - [ ] (Seniors 50+) POV: your grandkid wins the *stairs* race every time → fix: chair squats, wall push-ups, daily walk; check with your doctor first — send to mummy-papa
