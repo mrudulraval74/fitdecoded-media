@@ -1,0 +1,47 @@
+{
+ "aud": "Men",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 3.3,
+   "photo": "FitDecoded_01.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "text": "POV: 6 months of gym and your arms are the *same* size",
+   "emoji": "1f62d",
+   "vo": "छह महीने जिम, बाज़ू वही के वही!"
+  },
+  {
+   "type": "pov",
+   "dur": 2.3,
+   "photo": "FitDecoded_40.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "style": "lime",
+   "text": "Only *biceps* curls, daily",
+   "emoji": "1f926",
+   "vo": "और रोज़ बस कर्ल!"
+  },
+  {
+   "type": "fix",
+   "dur": 3.8,
+   "photo": "FitDecoded_05.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "title": "THE FIX",
+   "items": [
+    "Train triceps too",
+    "Add weight slowly",
+    "Protein every meal"
+   ],
+   "send": "Send this to your gym buddy",
+   "vo": "ट्राइसेप्स, धीरे वज़न, और प्रोटीन!"
+  }
+ ]
+}
