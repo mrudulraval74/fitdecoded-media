@@ -1,0 +1,22 @@
+{
+ "label": "WINTER SOUPS",
+ "headline": "COLD NIGHT, CRAVING *SOUP*?",
+ "sub": "Skip the packet, make one of these",
+ "photo": "FitDecoded_14.jpg",
+ "value_label": "",
+ "columns": [
+  {"name": "SKIP", "icon": "xmark", "items": [
+   ["1f4e6", "Packet soup", "instant powder mix", "", "often very salty"],
+   ["1f9c8", "Cream soups", "cream + butter", "", "heavy, not light"],
+   ["1f33d", "Cornflour-thick", "restaurant style", "", "thick, little veg"]
+  ]},
+  {"name": "MAKE", "icon": "check", "items": [
+   ["1f345", "Tomato soup", "homemade, no cream", "", "warm + tangy"],
+   ["1f372", "Dal shorba", "thin dal + jeera", "", "light and filling"],
+   ["1f966", "Clear soup", "mixed veg or chicken", "", "lots of veggies"]
+  ]}
+ ],
+ "tip": "Soup + 1 roti or a moong chilla = an easy winter dinner.",
+ "hook": 2.4,
+ "step": 1.2
+}
