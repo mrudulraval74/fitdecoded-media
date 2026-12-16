@@ -3,7 +3,7 @@
 One series = 7 episodes on 7 exercise days (Tuesday stays the weekly workout carousel). Same renderer (engine/make_exercise_reel.py), but the hook `label` is the episode badge, e.g. "DAY 1/7 · DESK FIX", and the hook names that day's problem ("Neck stiff after 9 hours?"). Outro line: "Day 2 tomorrow, follow so you don't miss it". Caption line 1 starts "Day 1/7:". Alternate men / girl clips. Body-part 7-day rule does not block a series (each day is a different area). Next series = next audience, so every audience gets a week.
 
 ## Series 1: DESK FIX (IT/desk), start 2026-12-16 (Tue 12-15 is the weekly workout carousel)
-- [ ] DAY 1/7 Neck + upper back (men: Neck Side Stretch, Chin-to-chest, Elbows Back, Middle Back, Seated Twist, Rear Deltoid)
+- [x] 2026-12-16 DAY 1/7 Neck + upper back (posted: Neck Side Stretch, Rear Deltoid Stretch, Elbows Back, Dynamic Back Stretch as Overhead Reach, Chin-to-chest clip = seated twist, Seated Shoulder Flexor as Chest Opener) (men: Neck Side Stretch, Chin-to-chest, Elbows Back, Middle Back, Seated Twist, Rear Deltoid)
 - [ ] DAY 2/7 Tight hips from sitting (girl: Crossover Kneeling Hip Flexor, Hip Flexor Rear foot elevated, Butterfly, Bridge Pose, Runners, Hip Extension)
 - [ ] DAY 3/7 Wrists + forearms for laptop users (men: Wrist Circles, Side Wrist Pull, Seated Neutral Wrist Curl, Behind Back Wrist Curl, Reverse Wrist Curl, Above Head Chest Stretch)
 - [ ] DAY 4/7 Lower back reset (girl: Seated Lower Back, Spine Stretch, Kneeling Lat, Bridge, Side Plank, Front Plank)

@@ -31,7 +31,7 @@ alternate men and girl clips by day; correct muscles + safe cues; 3 h gap from a
 <!-- Reordered 2026-12-13 (weekly review): body-part problem/mistake hooks got all shares this week (glutes 30/1k, chest 21/1k, calves 0.90x) vs desk-core 0.58x, so a plain body-part Reel (Legs, men) leads; audience moves follow, each hook still names the body part + problem. Keeps men/girl alternation (12-13 was girl). -->
 - [x] 2026-12-14 Legs (men) — LEGS
 - [ ] [Seniors 50+] Gentle mobility + balance, hold a chair, slow cues (girl: Hip Circles Stretch, Knee Raise, Feet and Ankles Rotation Stretch, Standing Side Bend (bent arm), Seated Twist (straight arm), Calf Stretch with Strap); caption: "check with your doctor first" — SENIOR
-- [ ] [IT/desk] Desk reset: neck + upper back (men: Stretching - Neck Side Stretch, Chin-to-chest Stretch, Elbows Back Stretch, Middle Back Stretch, Seated Twist (straight arm), Rear Deltoid Stretch) — DESK
+- [x] 2026-12-16 (as DESK FIX DAY 1/7) [IT/desk] Desk reset: neck + upper back (men: Stretching - Neck Side Stretch, Chin-to-chest Stretch, Elbows Back Stretch, Middle Back Stretch, Seated Twist (straight arm), Rear Deltoid Stretch) — DESK
 - [ ] [Students] 10-min hostel room workout, no equipment (girl: bodyweight squat/lunge/push-up/plank/glute bridge/stretch clips) — STUDENT
 - [ ] [Heavy work] Back care after a heavy-work day (men: Seated Lower Back Stretch, Spine Stretch, Hip Flexor and Quad Stretch, Hamstring Stretch, Bridge Pose, Side Bridge - Side Plank) — HEAVYWORK
 - [ ] [IT/desk] Tight hips from sitting (girl: Crossover Kneeling Hip Flexor Stretch, Hip Flexor Stretch Rear foot elevated, Butterfly Yoga Pose, Bridge Pose, Runners Stretch, Hip Extension Stretch) — DESK
