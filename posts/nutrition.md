@@ -38,7 +38,7 @@ Rules:
 - [x] 2026-12-15 (as "Night shift tonight?": BEFORE SHIFT main meal/add protein/pack a tiffin vs ON SHIFT small snack/chai early only/water sips, Hindi VO + 3D, 10.2 s) [IT/desk + night shift] Night-shift eating tips (main meal before shift, light snack, less caffeine late in the shift)
 - [x] 2026-12-10 RETIRED as near-duplicate (11-21 rice vs roti + 11-30 thali plate rule) Rice vs roti vs millet: portions that fit (1 katori rice ≈ 2 roti, add dal + sabzi)
 - [x] 2026-12-16 (as "Cold night, craving soup?": SKIP packet/cream/cornflour-thick vs MAKE tomato/dal shorba/clear soup, Hindi VO + 3D, 10.2 s) Winter soup ideas (tomato, dal shorba, mixed veg, chicken clear soup; skip cream/cornflour packets)
-- [ ] [Students] Hostel room snack stock (SKIP instant noodles/chips/cola vs STOCK roasted chana/peanuts/banana)
+- [x] 2026-12-17 (extra Reel on owner request, as "Hostel room, no kitchen?": ROOM SHELF oats/peanuts/sattu vs CANTEEN banana/curd/boiled eggs; the SKIP noodles/chips/cola angle was a near-duplicate of 12-01, Ava script VO + 3D, 15.2 s) [Students] Hostel room snack stock
 - [ ] Sprouts 5 ways (chaat, poha topping, sandwich, salad, chilla)
 - [ ] [Seniors 50+] Easy protein foods at 60+ (dal, curd, paneer, eggs, moong chilla, milk; soft and easy to chew; no medical claims)
 - [ ] Packed vs homemade: label traps ("multigrain" biscuits, "no added sugar" juice, "baked" chips) — words only, no numbers
