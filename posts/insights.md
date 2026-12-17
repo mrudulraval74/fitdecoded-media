@@ -97,5 +97,5 @@ Reels ≥ 24 h, last 7 d (12-10..12-16): 18 Reels, avg views 133, avg reach 110,
 - No new change (one at a time; format + trial test is judged on 12-20). Watch item for the weekly review: the series format is 0.29x the exercise baseline after 1 episode.
 
 ## Plan for today
-- 12:52 slot: skit EP 2 RAJU vs ROCKY BHAI "Sacks all day?" (Heavy work, first Heavy-work post of the week), 15.5 s, Trial Reel, published ≥ 13:19 IST (3-h gap after the 10:19 series Reel).
+- 12:52 slot: skit EP 2 RAJU vs ROCKY BHAI "Sacks all day?" (Heavy work, first Heavy-work post of the week), 15.5 s, Trial Reel, ✅ published ~13:21 IST (3-h gap after the 10:19 series Reel), media 18116399372627187, FB ✓, Threads not connected.
 - 6:22 tips Reel: next [ ] line in posts/nutrition.md, right-now situation hook (control, normal Reel).
