@@ -1,0 +1,67 @@
+{
+ "label": "HOSTEL STOCK",
+ "headline": "HOSTEL ROOM, NO *KITCHEN*?",
+ "sub": "Stock these, skip the 2 AM noodles",
+ "photo": "FitDecoded_26.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "ROOM SHELF",
+   "icon": "check",
+   "items": [
+    [
+     "1f963",
+     "Instant oats",
+     "with milk or curd",
+     "",
+     "ready in 2 min"
+    ],
+    [
+     "1f95c",
+     "Peanuts",
+     "roasted, 1 small katori",
+     "",
+     "protein + crunch"
+    ],
+    [
+     "1fad8",
+     "Sattu",
+     "roasted chana flour",
+     "",
+     "mix in water + lemon"
+    ]
+   ]
+  },
+  {
+   "name": "CANTEEN",
+   "icon": "check",
+   "items": [
+    [
+     "1f34c",
+     "Banana",
+     "1-2 a day",
+     "",
+     "quick energy"
+    ],
+    [
+     "1f95b",
+     "Curd cup",
+     "plain, not sweet",
+     "",
+     "easy protein"
+    ],
+    [
+     "1f95a",
+     "Boiled eggs",
+     "2 from the mess",
+     "",
+     "cheap protein"
+    ]
+   ]
+  }
+ ],
+ "tip": "No kettle? Sattu with cold water + lemon works too.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.9
+}
