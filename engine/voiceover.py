@@ -78,7 +78,10 @@ class KVoice:
 # Microsoft Edge neural Hindi voices (free, most natural). They need speech.platform.bing.com allowed
 # in the claude.ai network settings; if unreachable, the Kokoro voice of the same name is used.
 EDGE = {"omega": ("hi-IN-MadhurNeural", 0), "psi": ("hi-IN-MadhurNeural", -12),
-        "alpha": ("hi-IN-SwaraNeural", 0), "beta": ("hi-IN-SwaraNeural", -10)}   # (voice, pitch Hz)
+        "alpha": ("hi-IN-SwaraNeural", 0), "beta": ("hi-IN-SwaraNeural", -10),   # (voice, pitch Hz)
+        # conversational multilingual voices (speak Hindi with more feeling)
+        "brian": ("en-US-BrianMultilingualNeural", 0), "andrew": ("en-US-AndrewMultilingualNeural", 0),
+        "ava": ("en-US-AvaMultilingualNeural", 0), "emma": ("en-US-EmmaMultilingualNeural", 0)}
 MOODS = {"excited": (8, 12), "question": (4, 8), "calm": (-6, -4), "friendly": (2, 4), "normal": (0, 0)}  # (rate %, pitch Hz)
 _EDGE_OK = None
 
@@ -177,7 +180,60 @@ def dur(path):
                                           "-of", "csv=p=0", path]).decode().strip())
 
 
+def edge_script(voice, text, path, speed, pitch):
+    """One continuous take of the whole script; returns (duration, [(start, dur, sentence)])."""
+    import asyncio, ssl, edge_tts, edge_tts.communicate as ec
+    for ca in (os.environ.get("SSL_CERT_FILE"), "/root/.ccr/ca-bundle.crt"):
+        if ca and os.path.exists(ca):
+            ec.SSL_CTX = ssl.create_default_context(cafile=ca)
+            break
+    rate = int(round((speed - 1) * 100))
+    mp3, sents = path + ".mp3", []
+
+    async def run():
+        c = edge_tts.Communicate(text, voice, rate=f"{rate:+d}%", pitch=f"{pitch:+d}Hz", boundary="SentenceBoundary")
+        with open(mp3, "wb") as f:
+            async for ch in c.stream():
+                if ch["type"] == "audio":
+                    f.write(ch["data"])
+                elif ch["type"] in ("SentenceBoundary", "WordBoundary"):
+                    sents.append((ch["offset"] / 1e7, ch["duration"] / 1e7, ch["text"]))
+    asyncio.run(asyncio.wait_for(run(), 60))
+    lead = sents[0][0] if sents else 0.0          # trim leading silence, keep subtitle times in step
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0, lead - 0.03):.3f}", "-i", mp3, "-af",
+                    "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.1",
+                    "-ar", "44100", path], check=True)
+    os.remove(mp3)
+    off = max(0, lead - 0.03)
+    return dur(path), [(a - off, d, t) for a, d, t in sents]
+
+
+def build_script(spec, tmp):
+    """"script" mode: the whole Reel is ONE natural continuous voiceover (owner 2026-12-17:
+    line-by-line VO sounded like reading point to point). Subtitles follow each sentence."""
+    name = ALIAS.get(spec.get("voice", DEFAULT_VOICE), spec.get("voice", DEFAULT_VOICE))
+    if name not in EDGE or not edge_ok():
+        # no Microsoft voice: fall back to line mode, one line per sentence
+        import re
+        parts = [x.strip() for x in re.split(r"(?<=[।!?])\s+", spec["script"]) if x.strip()]
+        t0, lines = float(spec.get("t", 0.1)), []
+        sp = dict(spec, lines=[{"text": x} for x in parts])
+        sp["lines"][0]["t"] = t0
+        return build(sp, tmp)
+    v, pitch = EDGE[name]
+    p = os.path.join(tmp, "script.wav")
+    d, sents = edge_script(v, spec["script"], p, float(spec.get("speed", 1.0)), pitch)
+    t0 = float(spec.get("t", 0.1))
+    out = [(p, t0, d, None, None)]
+    for i, (a, sd, text) in enumerate(sents):
+        nxt = sents[i + 1][0] if i + 1 < len(sents) else d
+        out.append((None, t0 + a, max(sd, nxt - a - 0.05), text, spec.get("cta_sub_y") if i == len(sents) - 1 else None))
+    return out
+
+
 def build(spec, tmp):
+    if spec.get("script"):
+        return build_script(spec, tmp)
     names = {ln.get("voice", spec.get("voice", DEFAULT_VOICE)) for ln in spec["lines"]}
     names = {ALIAS.get(n, n).replace("kokoro:", "") for n in names}
     ensure_deps(kokoro=any(n in KOKORO for n in names),
@@ -238,7 +294,9 @@ def mix(inp, spec, out):
     tmp = tempfile.mkdtemp()
     lines = build(spec, tmp)
     vdur = dur(inp)
-    end = max(vdur, lines[-1][1] + lines[-1][2] + 0.4)
+    end = max(vdur, max(st + d for _, st, d, *_ in lines) + 0.4)
+    subl = [x for x in lines if x[3]]
+    lines = [x for x in lines if x[0]]
     hold = max(0.0, end - vdur)
     args = ["ffmpeg", "-y", "-loglevel", "error", "-i", inp]
     for p, *_ in lines:
@@ -246,7 +304,7 @@ def mix(inp, spec, out):
     vf = f"tpad=stop_mode=clone:stop_duration={hold:.2f}" if hold > 0 else "null"
     if spec.get("subs", True):
         ass = os.path.join(tmp, "s.ass")
-        write_ass(lines, ass, int(spec.get("sub_y", 1500)))
+        write_ass(subl, ass, int(spec.get("sub_y", 1500)))
         vf += f",ass={ass}:fontsdir={FONT_DIR}:shaping=complex"   # complex = correct Devanagari matras
     has_a = b"audio" in subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type",
                                                  "-of", "csv=p=0", inp])
@@ -267,7 +325,7 @@ def mix(inp, spec, out):
              "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart", out]
     subprocess.run(args, check=True)
     print(f"voiceover: {len(lines)} lines, video {vdur:.1f}s -> {end:.1f}s")
-    for _, st, d, text, _y in lines:
+    for _, st, d, text, _y in subl:
         print(f"  {st:5.2f}-{st + d:5.2f}  {text}")
 
 
@@ -275,7 +333,7 @@ if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "measure":
         spec = json.load(open(sys.argv[2], encoding="utf-8"))
         for p, st, d, text, _ in build(spec, tempfile.mkdtemp()):
-            print(f"{st:5.2f}  {d:4.2f}s  {text}")
+            print(f"{st:5.2f}  {d:4.2f}s  {text or '(whole script take)'}")
     elif len(sys.argv) == 5 and sys.argv[1] == "mix":
         mix(sys.argv[2], json.load(open(sys.argv[3], encoding="utf-8")), sys.argv[4])
     else:
