@@ -4,7 +4,7 @@ One series = 7 episodes on 7 exercise days (Tuesday stays the weekly workout car
 
 ## Series 1: DESK FIX (IT/desk), start 2026-12-16 (Tue 12-15 is the weekly workout carousel)
 - [x] 2026-12-16 DAY 1/7 Neck + upper back (posted: Neck Side Stretch, Rear Deltoid Stretch, Elbows Back, Dynamic Back Stretch as Overhead Reach, Chin-to-chest clip = seated twist, Seated Shoulder Flexor as Chest Opener) (men: Neck Side Stretch, Chin-to-chest, Elbows Back, Middle Back, Seated Twist, Rear Deltoid)
-- [ ] DAY 2/7 Tight hips from sitting (girl: Crossover Kneeling Hip Flexor, Hip Flexor Rear foot elevated, Butterfly, Bridge Pose, Runners, Hip Extension)
+- [x] 2026-12-17 DAY 2/7 Tight hips from sitting (posted: Butterfly, Crossover Kneeling Hip Flexor, Hip Flexor Rear foot elevated as Sofa Stretch, Runners as Runner's Fold, Bridge Pose as Glute Bridge, Hip Extension as Plank Leg Lift) (girl: Crossover Kneeling Hip Flexor, Hip Flexor Rear foot elevated, Butterfly, Bridge Pose, Runners, Hip Extension)
 - [ ] DAY 3/7 Wrists + forearms for laptop users (men: Wrist Circles, Side Wrist Pull, Seated Neutral Wrist Curl, Behind Back Wrist Curl, Reverse Wrist Curl, Above Head Chest Stretch)
 - [ ] DAY 4/7 Lower back reset (girl: Seated Lower Back, Spine Stretch, Kneeling Lat, Bridge, Side Plank, Front Plank)
 - [ ] DAY 5/7 Chest opener for a hunched back (men: chest/pec stretches + band pull-apart style clips)
