@@ -82,7 +82,57 @@ EDGE = {"omega": ("hi-IN-MadhurNeural", 0), "psi": ("hi-IN-MadhurNeural", -12),
         # conversational multilingual voices (speak Hindi with more feeling)
         "brian": ("en-US-BrianMultilingualNeural", 0), "andrew": ("en-US-AndrewMultilingualNeural", 0),
         "ava": ("en-US-AvaMultilingualNeural", 0), "emma": ("en-US-EmmaMultilingualNeural", 0)}
-MOODS = {"excited": (8, 12), "question": (4, 8), "calm": (-6, -4), "friendly": (2, 4), "normal": (0, 0)}  # (rate %, pitch Hz)
+MOODS = {"excited": (10, 16), "question": (4, 10), "curious": (2, 12), "dramatic": (-14, -10),
+         "calm": (-6, -4), "serious": (-8, -12), "happy": (8, 14), "friendly": (3, 8), "normal": (0, 0)}  # (rate %, pitch Hz)
+GAP = {"dramatic": 0.45, "question": 0.28, "curious": 0.28, "excited": 0.18}   # pause after the sentence
+
+
+def auto_mood(i, n, text):
+    """Pick a feeling for a sentence from how it is written (a sentence may start with {mood})."""
+    t = text.strip()
+    if i == n - 1:
+        return "friendly"
+    if "..." in t or "…" in t or t.startswith(("रुको", "सुनो", "देखो", "सच बताऊँ", "लेकिन रुको")):
+        return "dramatic"
+    if t.startswith(("क्योंकि", "असल में", "दरअसल")):
+        return "serious"
+    if t.endswith("?"):
+        return "curious" if i == 0 else "question"
+    if t.endswith("!"):
+        return "excited" if i == 0 else "happy"
+    return "normal"
+
+
+def build_emotive(spec, tmp, voice, pitch):
+    """Script spoken sentence by sentence, each with its own feeling (speed/pitch), joined with
+    natural pauses into one take (owner 2026-12-17: "feeling is missing, make it realistic")."""
+    import re
+    raw = spec["script"].replace("…", "...")
+    parts = [x.strip() for x in re.split(r"(?<=[।!?])\s+|(?<=\.\.\.)\s+", raw) if x.strip()]
+    sp = float(spec.get("speed", 1.0))
+    t0, t, segs, subs = float(spec.get("t", 0.1)), 0.0, [], []
+    for i, x in enumerate(parts):
+        m = re.match(r"\{(\w+)\}\s*", x)
+        mood = m.group(1) if m else auto_mood(i, len(parts), x)
+        x = x[m.end():] if m else x
+        f = os.path.join(tmp, f"e{i}.wav")
+        d = edge_say(voice, x, f, sp, pitch, mood)
+        segs.append((f, t))
+        subs.append((None, t0 + t, d, x.replace("...", "…"), spec.get("cta_sub_y") if i == len(parts) - 1 else None))
+        t += d + GAP.get(mood, 0.15)
+    out = os.path.join(tmp, "script.wav")
+    ins, fc = [], []
+    for k, (f, st) in enumerate(segs):
+        ins += ["-i", f]
+        fc.append(f"[{k}:a]aformat=sample_rates=44100:channel_layouts=mono,adelay={int(st*1000)}[s{k}]")
+    fc.append("".join(f"[s{k}]" for k in range(len(segs))) + f"amix=inputs={len(segs)}:normalize=0:duration=longest,"
+              # a touch of warmth + small room so it sounds recorded, not synthetic
+              "highpass=f=70,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.2:g=1.5,"
+              "aecho=0.8:0.6:28|47:0.10|0.06,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,loudnorm=I=-15:TP=-1.5:LRA=9[o]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(fc), "-map", "[o]",
+                    "-ar", "44100", out], check=True)
+    return [(out, t0, dur(out), None, None)] + subs
+
 _EDGE_OK = None
 
 
@@ -221,6 +271,8 @@ def build_script(spec, tmp):
         sp["lines"][0]["t"] = t0
         return build(sp, tmp)
     v, pitch = EDGE[name]
+    if spec.get("flow", "emotive") == "emotive":
+        return build_emotive(spec, tmp, v, pitch)
     p = os.path.join(tmp, "script.wav")
     d, sents = edge_script(v, spec["script"], p, float(spec.get("speed", 1.0)), pitch)
     t0 = float(spec.get("t", 0.1))
