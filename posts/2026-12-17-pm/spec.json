@@ -1,0 +1,31 @@
+{
+ "label": "SPROUTS 6 WAYS",
+ "headline": "BORED OF PLAIN *SPROUTS*?",
+ "sub": "Same katori, 6 tasty new ways",
+ "photo": "FitDecoded_23.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "NO COOK",
+   "icon": "check",
+   "items": [
+    ["1f957", "Sprouts salad", "onion, tomato, lemon", "", "crunchy + fresh"],
+    ["1f96a", "Sandwich filling", "with green chutney", "", "tiffin ready"],
+    ["1f95b", "Sprouts raita", "mixed in plain curd", "", "cool side dish"]
+   ]
+  },
+  {
+   "name": "5-MIN COOK",
+   "icon": "check",
+   "items": [
+    ["1f963", "Poha topping", "a handful on top", "", "adds protein"],
+    ["1f95e", "Sprouts chilla", "moong batter + sprouts", "", "filling breakfast"],
+    ["1f958", "Quick usal", "light tadka sabzi", "", "with roti or pav"]
+   ]
+  }
+ ],
+ "tip": "Raw sprouts upset your tummy? Steam them for 3-4 min first.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.1
+}
