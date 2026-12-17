@@ -1,0 +1,57 @@
+{
+ "title": "SACKS ALL DAY?",
+ "ep": "EP 2",
+ "photo": "FitDecoded_12.jpg",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "cast": {
+  "A": {
+   "name": "RAJU",
+   "emoji": "1f477",
+   "voice": "psi"
+  },
+  "B": {
+   "name": "ROCKY BHAI",
+   "emoji": "1f9d4",
+   "voice": "omega"
+  }
+ },
+ "lines": [
+  {
+   "who": "A",
+   "dur": 3.4,
+   "text": "Rocky, roz *bori* uthata hoon. Kamar dukhti hai!",
+   "vo": "रॉकी, रोज़ बोरी उठाता हूँ। कमर दुखती है!",
+   "face": "1f62b"
+  },
+  {
+   "who": "B",
+   "dur": 3.4,
+   "text": "Kamar jhuka ke uthate ho na? *Galti* wahi hai.",
+   "vo": "कमर झुका के उठाते हो ना? गलती वही है।",
+   "face": "1f926"
+  },
+  {
+   "who": "A",
+   "dur": 2.0,
+   "text": "Toh *kaise* uthaun, bhai?",
+   "vo": "तो कैसे उठाऊँ, भाई?",
+   "face": "1f914"
+  },
+  {
+   "who": "B",
+   "dur": 3.4,
+   "text": "*Ghutne* modo, bori *paas* rakho, ghoomo mat.",
+   "vo": "घुटने मोड़ो, बोरी पास रखो, और घूमो मत।",
+   "face": "1f4aa"
+  }
+ ],
+ "lesson": {
+  "dur": 3.3,
+  "text": "Bend *knees + hips*, load close, turn with your feet.",
+  "tag": "KNEES or BACK?",
+  "vo": "घुटने या कमर? कमेंट करो!"
+ }
+}
