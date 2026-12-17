@@ -54,6 +54,7 @@ Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile vi
 - 9:07 series trial: DAY 1/7 neck 30 reach at ~28 h (0.29x the ~105 exercise baseline); DAY 2/7 hips 19 reach at ~3 h. Weakest format so far.
 - Followers **285** (298 on 12-16, 338 on 12-13): still falling ~13/day, 0 organic follows, 0 comments on every post since 12-03.
 - 12-16 evening soups tips Reel 78 reach at ~19 h (control). Today's 07:17 extra hostel tips Reel 114 reach at ~6 h (good start).
+- 18:40 Slot B check: today's Reels so far: hostel tips 144 views / 119 reach (~11 h), DAY 2/7 hips series 27 / 24 (~8 h, 1 save), EP 2 sacks skit 26 / 24 (~5 h); 0 shares, 1 save, 0 comments in total. Daytime trial Reels still stall below ~30 reach while tips Reels reach 100+.
 
 ## Account (yesterday 12-16)
 Views 329 · reach 250 · non-follower views 284 · accounts engaged 6 · followers 285 (12-17).
