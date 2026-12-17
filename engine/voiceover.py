@@ -84,7 +84,7 @@ EDGE = {"omega": ("hi-IN-MadhurNeural", 0), "psi": ("hi-IN-MadhurNeural", -12),
         "ava": ("en-US-AvaMultilingualNeural", 0), "emma": ("en-US-EmmaMultilingualNeural", 0)}
 MOODS = {"excited": (10, 16), "question": (4, 10), "curious": (2, 12), "dramatic": (-14, -10),
          "calm": (-6, -4), "serious": (-8, -12), "happy": (8, 14), "friendly": (3, 8), "normal": (0, 0)}  # (rate %, pitch Hz)
-GAP = {"dramatic": 0.45, "question": 0.28, "curious": 0.28, "excited": 0.18}   # pause after the sentence
+GAP = {"dramatic": 0.35, "question": 0.22, "curious": 0.22, "excited": 0.14}   # pause after the sentence
 
 
 def auto_mood(i, n, text):
@@ -283,7 +283,54 @@ def build_script(spec, tmp):
     return out
 
 
+def build_recording(spec, tmp):
+    """Owner's own voice note (owner 2026-12-17: "Record my own voice"). Cleans the phone
+    recording (rumble, hiss, level, silence at both ends) and times the subtitles from the
+    pauses in it, matched to the sentences of spec["script"]."""
+    import re
+    src, out = spec["recording"], os.path.join(tmp, "own.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "44100", "-af",
+                    "highpass=f=80,afftdn=nf=-25,"
+                    "silenceremove=start_periods=1:start_threshold=-40dB,areverse,"
+                    "silenceremove=start_periods=1:start_threshold=-40dB,areverse,"
+                    "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=150,"
+                    "loudnorm=I=-15:TP=-1.5:LRA=9,apad=pad_dur=0.1", out], check=True)
+    total = dur(out)
+    # speech segments between pauses of >= 0.25 s
+    log = subprocess.run(["ffmpeg", "-i", out, "-af", "silencedetect=noise=-35dB:d=0.25", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    segs, cur = [], 0.0
+    for a, b in zip(st, en):
+        if a - cur > 0.15:
+            segs.append((cur, a))
+        cur = b
+    if total - cur > 0.15:
+        segs.append((cur, total))
+    sents = [x.strip() for x in re.split(r"(?<=[।!?])\s+|(?<=\.\.\.)\s+", spec.get("script", "")) if x.strip()]
+    sents = [re.sub(r"^\{\w+\}\s*", "", x).replace("...", "…") for x in sents]
+    t0, subs = float(spec.get("t", 0.1)), []
+    if sents and len(segs) >= len(sents):
+        # merge the shortest gaps until there is one speech segment per sentence
+        while len(segs) > len(sents):
+            k = min(range(len(segs) - 1), key=lambda i: segs[i + 1][0] - segs[i][1])
+            segs[k:k + 2] = [(segs[k][0], segs[k + 1][1])]
+        timed = [(a, b - a) for a, b in segs]
+    elif sents:   # fewer pauses than sentences: share the speech time by sentence length
+        a0, a1 = (segs[0][0], segs[-1][1]) if segs else (0.0, total)
+        L, acc, timed = sum(len(x) for x in sents), a0, []
+        for x in sents:
+            d = (a1 - a0) * len(x) / L
+            timed.append((acc, d)); acc += d
+    for i, (x, (a, d)) in enumerate(zip(sents, timed if sents else [])):
+        subs.append((None, t0 + a, d, x, spec.get("cta_sub_y") if i == len(sents) - 1 else None))
+    return [(out, t0, total, None, None)] + subs
+
+
 def build(spec, tmp):
+    if spec.get("recording") and os.path.exists(spec["recording"]):
+        return build_recording(spec, tmp)
     if spec.get("script"):
         return build_script(spec, tmp)
     names = {ln.get("voice", spec.get("voice", DEFAULT_VOICE)) for ln in spec["lines"]}
