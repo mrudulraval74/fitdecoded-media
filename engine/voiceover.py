@@ -109,7 +109,11 @@ def edge_ok():
 
 
 def edge_say(voice, text, path, speed, pitch, mood):
-    import asyncio, edge_tts
+    import asyncio, ssl, edge_tts, edge_tts.communicate as ec
+    for ca in (os.environ.get("SSL_CERT_FILE"), "/root/.ccr/ca-bundle.crt"):   # cloud sessions: proxy CA
+        if ca and os.path.exists(ca):
+            ec.SSL_CTX = ssl.create_default_context(cafile=ca)
+            break
     r, ph = MOODS.get(mood, (0, 0))
     rate = int(round((speed - 1) * 100)) + r
     mp3 = path + ".mp3"
