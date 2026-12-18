@@ -1,0 +1,98 @@
+{
+ "hook_photo": "FitDecoded_40.jpg",
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "label": "DAY 3/7 · DESK FIX",
+ "hook": "LAPTOP *WRISTS* ACHING?",
+ "hook_sub": "Typing se kalai dukh rahi hai?",
+ "outro_photo": "FitDecoded_49.jpg",
+ "save": "for your next laptop break",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Wrist *Circles*",
+   "clip": "men__stretching-wrist-circles.mp4",
+   "targets": [
+    "Wrists",
+    "Forearms"
+   ],
+   "cues": [
+    "Arms out, make slow circles",
+    "Both directions, no rush"
+   ],
+   "reps": "10 each way"
+  },
+  {
+   "name": "Wrist *Pull*",
+   "clip": "men__stretching-side-wrist-pull-stretch.mp4",
+   "targets": [
+    "Forearms",
+    "Wrists"
+   ],
+   "cues": [
+    "Arm straight, palm out",
+    "Pull fingers back gently"
+   ],
+   "reps": "20 sec each hand"
+  },
+  {
+   "name": "Hammer Wrist *Curl*",
+   "clip": "men__dumbbell-seated-neutral-wrist-curl.mp4",
+   "targets": [
+    "Forearms",
+    "Wrists"
+   ],
+   "cues": [
+    "Light dumbbell or water bottle",
+    "Forearm on thigh, tilt up slow"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Reverse Wrist *Curl*",
+   "clip": "men__barbell-reverse-wrist-curl-over-grip.mp4",
+   "targets": [
+    "Forearm extensors",
+    "Wrists"
+   ],
+   "cues": [
+    "Palms down, very light weight",
+    "Lift knuckles up, lower slow"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Behind Back *Curl*",
+   "clip": "men__dumbbell-behind-back-wrist-curl.mp4",
+   "targets": [
+    "Forearm flexors",
+    "Grip"
+   ],
+   "cues": [
+    "Stand tall, light weights",
+    "Curl wrists up, no elbow bend"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Chest *Opener*",
+   "clip": "men__stretching-above-head-chest-stretch.mp4",
+   "targets": [
+    "Chest",
+    "Shoulders"
+   ],
+   "cues": [
+    "Hands behind head",
+    "Elbows back, breathe deep"
+   ],
+   "reps": "20 sec hold"
+  }
+ ],
+ "outro": "Day *4* tomorrow",
+ "outro_sub": "Follow so you don't miss it",
+ "send": "Send this to a friend who types all day"
+}
