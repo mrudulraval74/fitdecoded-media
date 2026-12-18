@@ -48,7 +48,8 @@ Phase: EXPLOIT for Slot A from 2026-12-13 (12:52 and 15:22 both have ≥ 4 Reels
 | 2026-12-14 | A | ~12:56 (trigger 12:52) — myth Reel 15.0 s, right-now situation hook | Exam today, too nervous to eat? | 62 (~24 h) |
 | 2026-12-15 | A | ~12:58 (trigger 12:52) — character skit EP 1, Trial Reel, 15.5 s | Exam tomorrow, studying all night? (PRIYA vs DADI) | 110 (~24 h) |
 | 2026-12-16 | A | ~13:15 (trigger 12:52) — POV/meme Reel, Trial Reel, 9.4 s | POV: 6 months of gym, arms the same size | 69 (~24 h) |
-| 2026-12-17 | A | ~13:20 (trigger 12:52; held for 3-h gap after the 10:19 series Reel) — character skit EP 2, Trial Reel, 15.5 s | Sacks all day? (RAJU vs ROCKY BHAI) | pending |
+| 2026-12-17 | A | ~13:20 (trigger 12:52; held for 3-h gap after the 10:19 series Reel) — character skit EP 2, Trial Reel, 15.5 s | Sacks all day? (RAJU vs ROCKY BHAI) | n/a (Windsor reads paused 12-18) |
+| 2026-12-18 | A | ~13:00 (trigger 12:52; 3 h 20 min after the 09:40 series Reel) — POV/meme Reel, Trial Reel, 14.0 s | POV: 1 h cardio daily, scale won't move | pending |
 | 2026-11-21 | B | 18:25 (actual IG time) | Tulsi Vivah greeting (festival) | not counted (festival; 2) |
 | 2026-11-22 | B | 18:24 (actual IG time) | Pradosh Vrat greeting (festival) | not counted (festival; 4) |
 | 2026-11-23 | B | 18:27 (actual IG time; 20:22 change never applied) | Vaikuntha Chaturdashi greeting (festival) | not counted (festival; 3) |
@@ -56,6 +57,7 @@ Phase: EXPLOIT for Slot A from 2026-12-13 (12:52 and 15:22 both have ≥ 4 Reels
 | 2026-11-25 | B | no post (Slot A carousel already live; 3-h gap) | – | – |
 
 ## Current settings
+- 2026-12-18 run: Windsor reads paused (Free plan, 2 accounts), no new reach data. Keep EXPLOIT 12:52 → tomorrow 2026-12-19 at 12:52; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, no update_trigger call. Owner-applied move to 21:22 still recommended.
 - 2026-12-17 run: EXPLOIT. 12:52 counted avg ~111 (15 Reels incl. 12-16 POV = 69) vs 15:22 avg ~78 (4 Reels). Best = 12:52 → tomorrow 2026-12-18 at 12:52; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, so no update_trigger call. 4-7 PM Reels avg ~176 vs 68-88 elsewhere; owner-applied move to 21:22 (CRON_TZ=Asia/Kolkata 22 21 * * *) still recommended.
 - 2026-12-16 run: EXPLOIT. 12:52 counted avg ~114 (14 Reels incl. 12-15 skit = 110) vs 15:22 avg ~78 (4 Reels). Best = 12:52 → tomorrow 2026-12-17 at 12:52; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, so no update_trigger call. 4-7 PM Reels still avg ~182 vs 68-90 elsewhere; owner-applied move to 21:22 (CRON_TZ=Asia/Kolkata 22 21 * * *) still recommended. Trial Reels change reach, judge times on 12-20 with care.
 - 2026-12-15 run: EXPLOIT. 12:52 counted avg ~114 (13 Reels incl. 12-14 = 62) vs 15:22 avg ~78 (4 Reels). Best = 12:52 → tomorrow 2026-12-16 at 12:52; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, so no update_trigger call. Last 14 d: 4-7 PM Reels avg 193 vs 68-88 for every other bucket; the owner-applied move to 21:22 (CRON_TZ=Asia/Kolkata 22 21 * * *) is still recommended. Trial Reels from today change reach, so judge times on 12-20 with care.

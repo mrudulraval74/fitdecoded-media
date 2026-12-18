@@ -45,6 +45,10 @@
 - Changes: exercise Reel 5 moves (~18 s); tips Reel max 6 rows + 4.5 s hold; ≥ 2 versus myth Reels/week. Full audit in posts/weekly.md, log in posts/tuning.md.
 - Next week focus: break the ~170-reach ceiling with stronger first-second hooks and shareable lists; winter + wedding-season food topics (gur vs sugar, bajra vs wheat, shaadi buffet); no major festival before 12-13. Posting times unchanged (no bucket ≥ 1.5x).
 
+## ⚠️ 2026-12-18 12:52 run: NO DATA
+- Windsor reads paused: Free plan covers 1 account, 2 are connected (instagram + facebook_organic). No per-post / account data, no comment pull, no scoring today. Owner must upgrade Windsor or disconnect one account.
+- Today's plan: POV Reel for Women (cardio daily, scale won't move), Trial Reel, script-mode VO (ava), 14.0 s. Tuning: none (no data).
+
 Review: 2026-12-17 12:58 IST (data Nov 17 – Dec 17, Windsor, cache_age empty)
 
 Score = reach + 5×shares + 5×saves + 10×follows + 3×comments + 3×profile visits
