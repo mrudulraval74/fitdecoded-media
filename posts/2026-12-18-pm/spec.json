@@ -1,0 +1,31 @@
+{
+ "label": "FOR MUMMY-PAPA",
+ "headline": "60+ AND HARD TO *CHEW*?",
+ "sub": "Soft protein foods for every meal",
+ "photo": "FitDecoded_16.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "BREAKFAST",
+   "icon": "check",
+   "items": [
+    ["1f963", "Milk dalia", "soft wheat porridge", "", "warm + filling"],
+    ["1f373", "Soft egg bhurji", "cooked soft, not dry", "", "easy to chew"],
+    ["1f95e", "Besan chilla", "thin and soft", "", "add grated veggies"]
+   ]
+  },
+  {
+   "name": "MAIN MEALS",
+   "icon": "check",
+   "items": [
+    ["1f372", "Dal khichdi", "moong dal, soft", "", "with ghee, a little"],
+    ["1f9c0", "Paneer bhurji", "crumbled, very soft", "", "with soft roti"],
+    ["1f95b", "Plain curd", "1 katori with a meal", "", "cool + easy"]
+   ]
+  }
+ ],
+ "tip": "Spread protein over all meals, not one big serving.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.4
+}
