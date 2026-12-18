@@ -1,0 +1,47 @@
+{
+ "aud": "Women",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 3.9,
+   "photo": "FitDecoded_27.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "text": "POV: 1 hour of cardio daily and the scale *won't* move",
+   "emoji": "1f62d",
+   "vo": "रोज़ एक घंटा कार्डियो, फिर भी काँटा हिल ही नहीं रहा ना?"
+  },
+  {
+   "type": "pov",
+   "dur": 1.8,
+   "photo": "FitDecoded_30.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "style": "lime",
+   "text": "Me: adds *30 more* minutes",
+   "emoji": "1f926",
+   "vo": "और ऊपर से आधा घंटा और!"
+  },
+  {
+   "type": "fix",
+   "dur": 8.3,
+   "photo": "FitDecoded_02.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "title": "THE FIX",
+   "items": [
+    "2-3 strength days a week",
+    "Protein in every meal",
+    "Keep daily steps up"
+   ],
+   "send": "Send this to your gym partner",
+   "vo": "वेट्स करो, प्रोटीन लो!"
+  }
+ ]
+}
