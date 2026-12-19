@@ -104,3 +104,5 @@ Reels ≥ 24 h, last 7 d (12-10..12-16): 18 Reels, avg views 133, avg reach 110,
 ## Plan for today
 - 12:52 slot: skit EP 2 RAJU vs ROCKY BHAI "Sacks all day?" (Heavy work, first Heavy-work post of the week), 15.5 s, Trial Reel, ✅ published ~13:21 IST (3-h gap after the 10:19 series Reel), media 18116399372627187, FB ✓, Threads not connected.
 - 6:22 tips Reel: next [ ] line in posts/nutrition.md, right-now situation hook (control, normal Reel).
+
+- 2026-12-19 Slot B: Windsor reads still paused (Free plan, 2 accounts: instagram + facebook_organic), so no views/reach for today; Windsor action history shows NO 9:07 or 12:52 Reel published today (only the 6:22 PM tips Reel went out).
