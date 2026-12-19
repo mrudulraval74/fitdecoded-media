@@ -1,0 +1,31 @@
+{
+ "label": "FOR HER",
+ "headline": "*PALAK* FOR DINNER TONIGHT?",
+ "sub": "Iron foods + what helps your body use them",
+ "photo": "FitDecoded_14.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "IRON-RICH",
+   "icon": "check",
+   "items": [
+    ["1f96c", "Palak, methi", "leafy sabzi", "", "add to dal or roti"],
+    ["1fad8", "Rajma, chana", "1 katori", "", "with rice or roti"],
+    ["1f95a", "Eggs", "boiled or bhurji", "", "if you eat eggs"]
+   ]
+  },
+  {
+   "name": "PAIR WITH",
+   "icon": "check",
+   "items": [
+    ["1f34b", "Lemon squeeze", "on dal or sabzi", "", "vitamin C helps"],
+    ["1f34a", "Amla, orange", "with or after meal", "", "vitamin C too"],
+    ["2615", "Chai later", "not with the meal", "", "keep a gap"]
+   ]
+  }
+ ],
+ "tip": "Pair plant iron foods with vitamin C in the same meal.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 8.0
+}
