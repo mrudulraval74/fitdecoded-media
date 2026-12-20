@@ -41,7 +41,7 @@ Rules:
 - [x] 2026-12-17 (extra Reel on owner request, as "Hostel room, no kitchen?": ROOM SHELF oats/peanuts/sattu vs CANTEEN banana/curd/boiled eggs; the SKIP noodles/chips/cola angle was a near-duplicate of 12-01, Ava script VO + 3D, 15.2 s) [Students] Hostel room snack stock
 - [x] 2026-12-17 (as "Bored of plain sprouts?": NO COOK salad/sandwich/raita vs 5-MIN COOK poha topping/chilla/usal; chaat dropped (12-13), Ava script VO + 3D, 14.3 s) Sprouts 5 ways (chaat, poha topping, sandwich, salad, chilla)
 - [x] 2026-12-18 (as "60+ and hard to chew?", soft protein dishes; published but not logged until 12-19) [Seniors 50+] Easy protein foods at 60+ (dal, curd, paneer, eggs, moong chilla, milk; soft and easy to chew; no medical claims)
-- [ ] Packed vs homemade: label traps ("multigrain" biscuits, "no added sugar" juice, "baked" chips) — words only, no numbers
+- [x] 2026-12-20 (as "Multigrain biscuit = healthy?": TRAP WORDS multigrain biscuits/brown bread/baked chips vs CHECK 1st ingredient/sugar names/serving size, Ava script VO + 3D, 14.2 s) Packed vs homemade: label traps ("multigrain" biscuits, "no added sugar" juice, "baked" chips) — words only, no numbers
 - [x] 2026-12-19 (as "Palak for dinner tonight?": IRON-RICH palak-methi/rajma-chana/eggs vs PAIR WITH lemon/amla-orange/chai later, Ava script VO + 3D, 15.7 s) [Women] Iron-rich Indian foods (palak, rajma, chana, eggs, add lemon/amla for vitamin C; general tips only, no claims about anaemia)
 - [ ] Travel food: train/flight snacks (roasted chana, fruit, thepla, curd, nuts) vs (chips, samosa, cola)
 - [ ] [Heavy work] Tiffin for a long physical workday (roti + sabzi + dal, banana, peanuts, curd; water every hour)
