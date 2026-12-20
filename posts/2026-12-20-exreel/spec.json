@@ -1,0 +1,98 @@
+{
+ "hook_photo": "FitDecoded_07.jpg",
+ "focus": [
+  0.5,
+  0.3
+ ],
+ "label": "DAY 4/7 · DESK FIX",
+ "hook": "STIFF LOWER *BACK* AFTER WORK?",
+ "hook_sub": "Kursi pe baith ke kamar akad gayi?",
+ "outro_photo": "FitDecoded_21.jpg",
+ "save": "for your evening back reset",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Knee to *Chest*",
+   "clip": "girl__stretching-single-leg-stretch-bent-knee.mp4",
+   "targets": [
+    "Lower back",
+    "Glutes"
+   ],
+   "cues": [
+    "Lie down, hug one knee in",
+    "Other leg long, breathe slow"
+   ],
+   "reps": "20 sec each leg"
+  },
+  {
+   "name": "Child's Pose *Reach*",
+   "clip": "girl__stretching-kneeling-lat-stretch.mp4",
+   "targets": [
+    "Lats",
+    "Lower back"
+   ],
+   "cues": [
+    "Hips back toward heels",
+    "Arms long, chest sinks down"
+   ],
+   "reps": "20 sec hold"
+  },
+  {
+   "name": "Open *Book*",
+   "clip": "girl__stretching-kneeling-back-rotation-stretch.mp4",
+   "targets": [
+    "Mid back",
+    "Spine"
+   ],
+   "cues": [
+    "On all fours, one hand up",
+    "Eyes follow the hand, slow"
+   ],
+   "reps": "6 each side"
+  },
+  {
+   "name": "Seated Side *Reach*",
+   "clip": "girl__stretching-seated-lower-back-stretch.mp4",
+   "targets": [
+    "Obliques",
+    "Lower back"
+   ],
+   "cues": [
+    "Sit tall at chair edge",
+    "Reach up and over, gently"
+   ],
+   "reps": "20 sec each side"
+  },
+  {
+   "name": "Spine *Stretch*",
+   "clip": "girl__stretching-spine-stretch.mp4",
+   "targets": [
+    "Spine",
+    "Hamstrings"
+   ],
+   "cues": [
+    "Sit tall, legs straight",
+    "Reach forward, round slowly"
+   ],
+   "reps": "5 slow reps"
+  },
+  {
+   "name": "Plank Hip *Raise*",
+   "clip": "girl__hip-raise-bridge.mp4",
+   "targets": [
+    "Core",
+    "Shoulders"
+   ],
+   "cues": [
+    "Forearm plank, core tight",
+    "Lift hips, lower slow"
+   ],
+   "reps": "8 slow reps"
+  }
+ ],
+ "outro": "Day *5* tomorrow",
+ "outro_sub": "Follow so you don't miss it",
+ "send": "Send this to a friend who sits all day"
+}
