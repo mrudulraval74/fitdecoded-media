@@ -1,0 +1,47 @@
+{
+ "aud": "Seniors 50+",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 3.2,
+   "photo": "FitDecoded_34.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "text": "POV: your grandkid wins the *stairs* race every time",
+   "emoji": "1f605",
+   "vo": "पोता-पोती हर बार सीढ़ियों की रेस जीत जाते हैं ना?"
+  },
+  {
+   "type": "pov",
+   "dur": 1.4,
+   "photo": "FitDecoded_40.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "style": "lime",
+   "text": "Me: \"Main *lift* se aata hoon, beta\"",
+   "emoji": "1f602",
+   "vo": "मैं लिफ्ट से आता हूँ!"
+  },
+  {
+   "type": "fix",
+   "dur": 10.9,
+   "photo": "FitDecoded_19.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "title": "THE FIX",
+   "items": [
+    "Chair sit-to-stand, 10 reps",
+    "Wall push-ups, slow",
+    "Walk ~20-30 min daily"
+   ],
+   "send": "Send this to mummy-papa",
+   "vo": "कुर्सी स्क्वॉट, वॉल पुश-अप, रोज़ वॉक!"
+  }
+ ]
+}
