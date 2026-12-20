@@ -1,0 +1,31 @@
+{
+ "label": "READ THE LABEL",
+ "headline": "MULTIGRAIN BISCUIT = *HEALTHY*?",
+ "sub": "Pack words vs what to check on the back",
+ "photo": "FitDecoded_04.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "TRAP WORDS",
+   "icon": "triangle-exclamation",
+   "items": [
+    ["1f36a", "\"Multigrain\"", "biscuits", "", "can still be mostly maida"],
+    ["1f35e", "\"Brown\" bread", "colour is not fibre", "", "check the flour"],
+    ["1f954", "\"Baked\" chips", "still salty snack", "", "not a daily food"]
+   ]
+  },
+  {
+   "name": "CHECK THIS",
+   "icon": "magnifying-glass",
+   "items": [
+    ["1f50d", "1st ingredient", "biggest amount first", "", "maida = refined flour"],
+    ["1f36c", "Sugar names", "glucose, syrup", "", "more names, more sugar"],
+    ["1f4cf", "Serving size", "1 pack may be more", "", "than 1 serving"]
+   ]
+  }
+ ],
+ "tip": "Pick foods where whole grain is the 1st ingredient.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.0
+}
