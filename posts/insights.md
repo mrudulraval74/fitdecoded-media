@@ -1,5 +1,18 @@
 # FitDecoded insights
 
+## Weekly strategy review 2026-12-20 ⚠️ NO DATA
+| | This week (12-14..12-20) | Last week (12-07..12-13) |
+|---|---|---|
+| Account views / reach | unknown (Windsor reads paused since 12-18) | 3,148 / 2,163 |
+| Reels posted | 18 (12-19: only 1) | 17 |
+| Followers | 285 on 12-17 (last known) | 338 |
+| Comments / follows | 0 / 0 (to 12-17) | 0 / 0 |
+- Worked (partial, to 12-17): skit EP 1 110 reach (1.29x myth baseline), hostel tips extra Reel 119 reach in ~11 h.
+- Flopped (partial): DAY X/7 series 24-30 reach (~0.25x exercise baseline); POV arms 69; 12-16 soups tips 78.
+- Changes: none to formats (no data). Verdicts for trial Reels, new formats and the script voice moved to 12-27. 12 new topics, 2 near-duplicates retired.
+- Next week focus: Christmas 12-25 + New Year 1-1 greetings in the evening slot; plum cake tips 12-23/24; New Year party tips 12-31; New Year "reset, not restrict" topics; series DAY 5-7 finishes 12-24.
+- Owner: fix Windsor (upgrade to Basic, or disconnect one account; disconnecting facebook_organic would stop the FB cross-posts) — nothing can be measured until then. Posting-time suggestion still open: 12:52 slot → 21:22 IST (CRON_TZ=Asia/Kolkata 22 21 * * *).
+
 ## Weekly strategy review 2026-12-13
 | | This week (12-07..12-13) | Last week (11-30..12-06) |
 |---|---|---|

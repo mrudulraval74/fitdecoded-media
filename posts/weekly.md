@@ -1,5 +1,29 @@
 # Weekly audit (newest on top)
 
+## Week 2026-12-14 → 12-20 (review 2026-12-20 ~21:45 IST) ⚠️ NO DATA
+Windsor reads paused since 12-18 (Free plan covers 1 account; instagram + facebook_organic are connected). Both pulls failed again tonight (per-post and account). The full audit (medians, outlier multiples, shares per 1k, top/bottom 3) cannot be done, and the trial / new-format verdict is **moved to the 12-27 review**.
+
+Partial data (last good pull 12-17 12:58 IST, posts ≥ 24 h old):
+| Format (new 12-14 rules) | Posts with data | Reach | vs baseline |
+|---|---|---|---|
+| 12:52 skit (trial) | EP 1 | 110 | 1.29x myth ~85 |
+| 12:52 POV (trial) | arms | 69 | 0.81x |
+| 9:07 DAY X/7 series (trial) | DAY 1 (~28 h), DAY 2 (~8 h) | 30, 24 | 0.29x / 0.23x exercise ~105 |
+| 6:22 tips (control) | night shift, soups (~19 h) | 116, 78 | 0.74x / 0.50x tips median 157 |
+Followers 285 on 12-17 (338 on 12-13): still falling, 0 organic follows, 0 comments since 12-03. 12-19: no 9:07 or 12:52 Reel went out (Windsor action history), only the tips Reel.
+
+Early read (too few posts to act on): skit > POV at midday; the series is the weakest format so far, but it ends with DAY 7 on 12-24, so it is not cut mid-series.
+Retired hooks: none (no data to judge 2 weeks running).
+
+### Changes for 12-21 → 12-27
+None to the formats (no data; owner's 12-14 tests keep running one more week). Housekeeping only: trial/format/voice verdicts moved to 12-27 in CLAUDE.md; 12 new topics at the top of topics.md (New Year reset, winter arc, year-end parties, winter break, every audience ≥ 1); 2 queued near-duplicate topics retired (packet soup vs 12-16, night shift vs 12-15). Festival greetings: Christmas 12-25 and New Year 1-1 (evening slot).
+
+### Profile reminder (not doable by API, still open as far as we know)
+- Bio first line: who it's for ("Desi food + gym myths, decoded for Indians 🇮🇳").
+- Link in bio: none.
+- Pin 3 best Reels: Sleepy but can't sleep? (647), Shaadi buffet tonight? (363), Gym daily but no muscle? (106 shares).
+- Highlights: Food swaps / Workouts / Sleep.
+
 ## Week 2026-12-07 → 12-13 (review 2026-12-13 ~21:45 IST, Windsor, cache_age empty, last 28 days)
 Medians (28 d, Reels ≥ 24 h): all Reels reach **149** (48) · exercise **114** · myth **149** · tips **157** · carousel/image **~15** · festival **6**.
 Account: views **3,148** vs 5,042 last week (**-38%**), but last week holds the 11-30 spike day (2,539, the 9.8k-view core Reel). Without it: 3,148 vs 2,503 (**+26%**). Reach (sum of days) 2,163 vs 2,068. Best day ever for normal posts: 12-12, 1,004 views / 828 reach (sleep tips Reel).

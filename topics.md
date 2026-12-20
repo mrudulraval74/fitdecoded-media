@@ -1,5 +1,18 @@
 # Topic bank (pick the first [ ] each run, mark [x] + date when posted)
 
+<!-- Added 2026-12-20 weekly review (no Windsor data 12-18..12-20; partial data to 12-17 still says right-now situation evening topics win). Trends: New Year "reset, not restrict" / sustainable habits over crash resolutions, "winter arc", HYROX hype, year-end parties, winter break, Christmas 12-25 + New Year 1-1 (festival greeting in the evening slot on both days). Hook style in [brackets]. -->
+- [ ] [Men] Starting a "winter arc" on Monday? (start with 3 gym days a week, not 7; 3 big moves + steps; consistency beats a 30-day crash plan) [right-now situation] — question CTA
+- [ ] [IT/desk] Year-end deadlines, eating lunch at the laptop? (10 min away from the screen, 1 plate dal-roti-sabzi, eat slowly; screen eating makes it easy to overeat) [right-now situation] — question CTA
+- [ ] [Women] Resolution: lose 10 kg in one month? (MYTH: crash diets backfire; ~0.5 kg a week is realistic; protein every meal, steps, sleep) [number shock] — question CTA
+- [ ] New Year party tonight? (eat a proper meal before you go, pick tikka / chana chaat over fried starters, water between drinks, 1 dessert) [right-now situation] — use the 12-31 tips slot — question CTA
+- [ ] [Students] Winter break, sleeping till noon? (keep wake-up within ~1 h of college days, morning sunlight, 15-min walk; exams come back fast) [right-now situation] — question CTA
+- [ ] [Heavy work] Cold morning, lifting heavy at work? (2-min warm-up: arm circles, bodyweight squats, hip hinge; lift with the legs, load close; pain that lasts → see a doctor) [right-now situation] — question CTA
+- [ ] Moong dal chilla or besan chilla? (both good protein breakfasts; moong is lighter, besan more filling; add paneer or veggies, 1 tsp oil) [versus] — question CTA
+- [ ] [Seniors 50+] Scared of slipping on winter mornings? (balance at home: stand on one leg holding a chair, heel-to-toe walk along a wall; check with your doctor if you have a health condition) [problem] — question CTA
+- [ ] [Men] Need a HYROX race to get fit? (MYTH: running + carries + lunges at home or the gym build the same base; pick 1 goal for the next 4 weeks) [myth question] — question CTA
+- [ ] [Women] 40+ and "too late" for weights? (MYTH: strength training helps muscle and bones at any age; start light, 2 days a week, add slowly) [myth question] — question CTA
+- [ ] [Students] Hostel mess food all oily? (pick dal + sabzi + curd, roti over puri, add a banana or 2 boiled eggs from outside) [problem] — question CTA
+- [ ] [Seniors 50+] Til-gud and chikki season: how much is fine? (til has good fats, but gur is still sugar; 1 small piece after a meal, not a box) [mummy/desi belief] — early Jan, before Sankranti — question CTA
 <!-- Added 2026-12-13 weekly review: "right-now situation" hooks won the week (sleep 643 reach 4.1x, shaadi buffet 363 2.3x); food / daily-habit topics only for the myth slot; Christmas 12-25 = festival post (evening slot); winter + New Year prep. Hook style in [brackets]. Keep myth Reels <= ~15 s. Each audience gets 2 lines. -->
 - [x] (2026-12-14) [Students] Exam morning, too nervous to eat breakfast? (a light breakfast like poha/idli + curd or a banana helps you focus; nothing new or heavy on exam day) [right-now situation] — question CTA
 - [ ] Sarson ka saag + makki roti: healthy or heavy? (saag is great greens; the big blob of white butter + 4 rotis is the issue; 1-2 roti + 1 tsp butter) [versus] — question CTA
@@ -8,8 +21,8 @@
 - [ ] [Women] Making everyone's tiffin but skipping your own breakfast? (2-min protein: curd + fruit, besan chilla, boiled egg, leftover dal-roti) [right-now situation] — question CTA
 - [ ] [Heavy work] Riding all day in the cold, what to eat on the road? (roasted chana, banana, peanuts, a flask of warm water; skip only-chai-and-biscuits) [right-now situation] — question CTA
 - [ ] [Men] Long day, gym tonight: train or skip? (FACT: a short 30-min session beats skipping; 3 big moves, go home and sleep) [versus] — question CTA
-- [ ] Packet soup or homemade soup on a cold night? (packets are often high in salt; homemade tomato, dal or veg soup in 15 min) [versus] — question CTA
-- [ ] [IT/desk] Night shift: when should you eat? (main meal before the shift, a light snack midway, skip heavy fried food at 3 AM, water nearby) [right-now situation] — question CTA
+- [x] 2026-12-20 RETIRED as near-duplicate (12-16 'Cold night, craving soup?' tips Reel) Packet soup or homemade soup on a cold night? (packets are often high in salt; homemade tomato, dal or veg soup in 15 min) [versus] — question CTA
+- [x] 2026-12-20 RETIRED as near-duplicate (12-15 'Night shift tonight?' tips Reel) [IT/desk] Night shift: when should you eat? (main meal before the shift, a light snack midway, skip heavy fried food at 3 AM, water nearby) [right-now situation] — question CTA
 - [ ] [Students] Studying on the bed, back hurting? (sit at a table, book or laptop at eye level, stand and stretch every ~45 min; pain that lasts → see a doctor) [problem] — question CTA
 - [ ] [Seniors 50+] Morning walk at 6 AM in the cold? (walk a bit later in the sun or indoors, layer up, warm up first; check with your doctor if you have a heart or BP condition) [mummy/desi belief] — question CTA
 - [ ] [Heavy work] Standing 10 hours at the shop, legs ache by evening? (calf raises, sit for 2 min every hour if you can, good shoes; swelling or pain that stays → see a doctor) [right-now situation] — question CTA
