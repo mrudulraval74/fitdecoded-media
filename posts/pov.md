@@ -8,6 +8,6 @@
 - [ ] (Heavy work, HOLD: same lesson as skit EP 2 on 12-17; reuse after 2027-01-15) POV: lifting sacks all day and your back *cries* every night → fix: bend knees, load close, stretch; pain that lasts → doctor — send to a friend who works on site
 - [x] 2026-12-18 (Women) POV: 1 hour cardio daily and the scale *won't* move → fix: 2-3 strength days, protein each meal, steps — send to your gym partner
 - [x] 2026-12-20 (Seniors 50+) POV: your grandkid wins the *stairs* race every time → fix: chair squats, wall push-ups, daily walk; check with your doctor first — send to mummy-papa
-- [ ] (IT/desk) POV: your standup meeting lasts 45 min and nobody *stands* → fix: walking calls, stand every ~45 min — send to your scrum team
-- [ ] (General) POV: you ordered a salad and added *4 spoons* of mayo → fix: curd dip, lemon, chutney — send to your foodie friend
+- [ ] (IT/desk, HOLD: same fix as the 2026-12-13 myth Reel 'walk/stand every ~45 min, stand on calls'; reuse with a new fix after 2027-01-15) POV: your standup meeting lasts 45 min and nobody *stands* → fix: walking calls, stand every ~45 min — send to your scrum team
+- [x] 2026-12-21 (General) POV: you ordered a salad and added *4 spoons* of mayo → fix: curd dip, lemon, chutney — send to your foodie friend
 - [ ] (General) POV: shaadi season and it's your *4th* gulab jamun this week → fix: 1 sweet per function, walk after dinner — send to your shaadi gang

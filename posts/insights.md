@@ -125,3 +125,5 @@ Reels ≥ 24 h, last 7 d (12-10..12-16): 18 Reels, avg views 133, avg reach 110,
 - 2026-12-19 Slot B: Windsor reads still paused (Free plan, 2 accounts: instagram + facebook_organic), so no views/reach for today; Windsor action history shows NO 9:07 or 12:52 Reel published today (only the 6:22 PM tips Reel went out).
 
 - 2026-12-20 Slot B: posted tips Reel "Multigrain biscuit = healthy?" (18238413442323726). Stats for today's DAY 4/7 + POV Reels not available: Windsor reads paused (Free plan, 2 accounts connected).
+
+- 2026-12-21 Slot A: Windsor reads still paused (Free plan includes 1 account; instagram + facebook_organic connected), so no 30-day pull, scoring or new tables today. Posted POV Reel "salad + 4 spoons of mayo" (General, Trial Reel, 15.2 s), media 18140691496664029, FB ✓. Tuning: none (no data). Comments could not be read, so no replies.
