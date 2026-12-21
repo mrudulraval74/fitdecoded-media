@@ -1,0 +1,31 @@
+{
+ "label": "TRAVEL SMART",
+ "headline": "TRAIN TRIP *TOMORROW*?",
+ "sub": "What to pack and what to buy on the way",
+ "photo": "FitDecoded_37.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "FROM HOME",
+   "icon": "suitcase-rolling",
+   "items": [
+    ["1fad3", "Thepla / roti roll", "stays good for a day", "", "filling, no mess"],
+    ["1f95a", "Boiled eggs", "2, keep the shell on", "", "easy protein"],
+    ["1f34e", "Whole fruit", "apple, orange, banana", "", "no cutting needed"]
+   ]
+  },
+  {
+   "name": "ON THE WAY",
+   "icon": "shop",
+   "items": [
+    ["1f372", "Idli or poha", "fresh and hot", "", "light, not fried"],
+    ["1f965", "Coconut water", "sealed, fresh", "", "no added sugar"],
+    ["1f4a7", "Water bottle", "sip every hour", "", "easy to forget in winter"]
+   ]
+  }
+ ],
+ "tip": "One station treat is fine. Not a samosa at every stop.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 8.0
+}
