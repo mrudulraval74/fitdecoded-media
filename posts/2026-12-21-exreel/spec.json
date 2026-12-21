@@ -1,0 +1,98 @@
+{
+ "hook_photo": "FitDecoded_24.jpg",
+ "focus": [
+  0.5,
+  0.3
+ ],
+ "label": "DAY 5/7 · DESK FIX",
+ "hook": "HUNCHED OVER THE *LAPTOP*?",
+ "hook_sub": "Kandhe aage jhuk gaye?",
+ "outro_photo": "FitDecoded_15.jpg",
+ "save": "for your next laptop break",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Desk Chest *Sink*",
+   "clip": "men__stretching-back-pec-stretch.mp4",
+   "targets": [
+    "Chest",
+    "Lats"
+   ],
+   "cues": [
+    "Hands on desk, step back",
+    "Let chest sink, breathe"
+   ],
+   "reps": "20 sec hold"
+  },
+  {
+   "name": "Reach Up *Twist*",
+   "clip": "men__stretching-standing-reach-up-back-rotation-stretch.mp4",
+   "targets": [
+    "Chest",
+    "Upper back"
+   ],
+   "cues": [
+    "Hand behind head, elbow up",
+    "Turn chest open, slowly"
+   ],
+   "reps": "6 each side"
+  },
+  {
+   "name": "Band Pass-*Over*",
+   "clip": "men__stretching-band-warm-up-shoulder-stretch.mp4",
+   "targets": [
+    "Chest",
+    "Shoulders"
+   ],
+   "cues": [
+    "Wide grip, arms straight",
+    "Lift overhead, no pain"
+   ],
+   "reps": "10 slow reps"
+  },
+  {
+   "name": "Band Rear *Raise*",
+   "clip": "men__band-bent-over-rear-lateral-raise.mp4",
+   "targets": [
+    "Rear delts",
+    "Upper back"
+   ],
+   "cues": [
+    "Hinge forward, back flat",
+    "Squeeze shoulder blades"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Cobra *Lift*",
+   "clip": "men__stretching-reverse-dip.mp4",
+   "targets": [
+    "Chest",
+    "Abs"
+   ],
+   "cues": [
+    "Hands under shoulders",
+    "Lift chest, hips stay low"
+   ],
+   "reps": "6 slow reps"
+  },
+  {
+   "name": "Kneeling *Camel*",
+   "clip": "men__stretching-ceiling-look-stretch.mp4",
+   "targets": [
+    "Chest",
+    "Hip flexors"
+   ],
+   "cues": [
+    "Hands on lower back first",
+    "Lift chest, only go comfy"
+   ],
+   "reps": "15 sec hold"
+  }
+ ],
+ "outro": "Day *6* tomorrow",
+ "outro_sub": "Follow so you don't miss it",
+ "send": "Send this to a friend who hunches all day"
+}
