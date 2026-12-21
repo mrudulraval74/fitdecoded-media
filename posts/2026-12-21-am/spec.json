@@ -1,0 +1,47 @@
+{
+ "aud": "General",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 5.9,
+   "photo": "FitDecoded_14.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "POV: you ordered a salad and added *4 spoons* of mayo",
+   "emoji": "1f62d",
+   "vo": "डाइट पे हो, तो सलाद मंगाया... और ऊपर से चार चम्मच मेयो डाल दिया ना?"
+  },
+  {
+   "type": "pov",
+   "dur": 1.2,
+   "photo": "FitDecoded_39.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "style": "lime",
+   "text": "Me: \"Salad hai, *healthy* hai\"",
+   "emoji": "1f926",
+   "vo": "सलाद है, हेल्दी है!"
+  },
+  {
+   "type": "fix",
+   "dur": 8.1,
+   "photo": "FitDecoded_11.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "title": "THE FIX",
+   "items": [
+    "1 spoon mayo = ~90 kcal",
+    "Hung curd dip instead",
+    "Lemon or mint chutney"
+   ],
+   "send": "Send this to your foodie friend",
+   "vo": "दही डिप या पुदीना चटनी लो!"
+  }
+ ]
+}
