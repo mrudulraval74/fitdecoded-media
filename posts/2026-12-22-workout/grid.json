@@ -1,0 +1,15 @@
+{
+ "title": "FULL BODY, *NO GYM*",
+ "sub": "6 moves at home · no equipment",
+ "loop": 6.5,
+ "moves": [
+  {"name": "Squat", "grip": "Sit back, chest up", "clip": "men__squat.mp4", "map": "front", "muscles": ["quads", "glutes"]},
+  {"name": "Incline Push-up", "grip": "Hands on bed edge", "clip": "men__incline-push-ups.mp4", "map": "front", "muscles": ["chest", "shoulders", "triceps"]},
+  {"name": "Chair Dips", "grip": "Hips close to chair", "clip": "men__bench-dips.mp4", "map": "back", "muscles": ["triceps", "rear delts"]},
+  {"name": "Leg Raise", "grip": "Low back on floor", "clip": "men__lying-straight-leg-raise.mp4", "map": "front", "muscles": ["abs"]},
+  {"name": "Glute Bridge", "grip": "Squeeze at the top", "clip": "men__rear-decline-bridge.mp4", "map": "back", "muscles": ["glutes", "hamstrings", "lower back"]},
+  {"name": "Jumping Jack", "grip": "Land softly", "clip": "men__jumping-jack.mp4", "map": "back", "muscles": ["calves", "glutes", "rear delts"]}
+ ],
+ "dose": "3 ROUNDS x 10-12 REPS EACH",
+ "note": "Jacks: ~30 sec. Rest ~60 sec between rounds."
+}

@@ -1,0 +1,54 @@
+{
+ "topic": "Workout series #7: Home full body, no equipment",
+ "keyword": "-",
+ "page_offset": 1,
+ "slides": [
+  {
+   "type": "list",
+   "photo": "FitDecoded_02.jpg",
+   "focus": [0.5, 0.4],
+   "label": "HOW TO DO IT",
+   "headline": "Legs, chest, *arms:*",
+   "items": [
+    ["arrow-down", "01 Squat", "Feet shoulder-wide, sit back, chest up."],
+    ["bed", "02 Incline Push-up", "Hands on bed edge, body straight."],
+    ["chair", "03 Chair Dips", "Sturdy chair, knees bent, elbows back."]
+   ]
+  },
+  {
+   "type": "list",
+   "photo": "FitDecoded_21.jpg",
+   "focus": [0.5, 0.4],
+   "label": "HOW TO DO IT",
+   "headline": "Core, glutes, *cardio:*",
+   "items": [
+    ["arrows-up-down", "04 Leg Raise", "Knees soft, lower back stays down."],
+    ["arrow-up", "05 Glute Bridge", "Knees bent, lift hips, squeeze."],
+    ["person-running", "06 Jumping Jack", "Arms up, feet out, land softly."]
+   ]
+  },
+  {
+   "type": "truth",
+   "photo": "FitDecoded_17.jpg",
+   "focus": [
+    "20 minutes, your living room",
+    "Slow, clean reps first",
+    "Add 2 reps or 1 round each week"
+   ],
+   "truth": "Your body weight is enough to start. 3 days a week beats 1 hard day and then 2 weeks off.",
+   "cta": "SQUAT or PUSH-UP? Tell me below"
+  },
+  {
+   "type": "follow",
+   "photo": "FitDecoded_49.jpg",
+   "focus": [0.5, 0.4],
+   "headline": "Train *smarter*, not just harder.",
+   "perks": [
+    "1 animated workout every week",
+    "1 myth decoded every day",
+    "Simple, safe tips"
+   ],
+   "send": "Send this to your friend who says 'no time for gym'"
+  }
+ ]
+}
