@@ -1,0 +1,56 @@
+{
+ "title": "NO BREAKFAST?",
+ "ep": "EP 3",
+ "photo": "FitDecoded_07.jpg",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "cast": {
+  "A": {
+   "name": "SHARMA UNCLE",
+   "emoji": "1f474",
+   "voice": "psi"
+  },
+  "B": {
+   "name": "CODER KUNAL",
+   "emoji": "1f9d1-200d-1f4bb",
+   "voice": "omega"
+  }
+ },
+ "lines": [
+  {
+   "who": "B",
+   "dur": 3.4,
+   "text": "Uncle, *breakfast* skip! Time hi nahi hai.",
+   "vo": "अंकल, नाश्ता स्किप! टाइम ही नहीं है।",
+   "face": "1f60e"
+  },
+  {
+   "who": "A",
+   "dur": 3.4,
+   "text": "Aur 3 baje do-do *samosa*? Maine dekha hai!",
+   "vo": "और तीन बजे दो-दो समोसे? मैंने देखा है!",
+   "face": "1f644"
+  },
+  {
+   "who": "B",
+   "dur": 2.0,
+   "text": "Bhookh *bahut* lagti hai na...",
+   "vo": "भूख बहुत लगती है ना...",
+   "face": "1f62e"
+  },
+  {
+   "who": "A",
+   "dur": 3.4,
+   "text": "Subah *poha* ya *egg* kha lo. Samosa band!",
+   "vo": "सुबह पोहा या अंडा खा लो। समोसा बंद!"
+  }
+ ],
+ "lesson": {
+  "dur": 3.2,
+  "text": "Proper *breakfast* = less 3 PM samosa hunger.",
+  "tag": "POHA or SAMOSA?",
+  "vo": "पोहा या समोसा? कमेंट करो!"
+ }
+}
