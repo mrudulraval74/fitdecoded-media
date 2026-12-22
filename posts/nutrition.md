@@ -44,7 +44,7 @@ Rules:
 - [x] 2026-12-20 (as "Multigrain biscuit = healthy?": TRAP WORDS multigrain biscuits/brown bread/baked chips vs CHECK 1st ingredient/sugar names/serving size, Ava script VO + 3D, 14.2 s) Packed vs homemade: label traps ("multigrain" biscuits, "no added sugar" juice, "baked" chips) — words only, no numbers
 - [x] 2026-12-19 (as "Palak for dinner tonight?": IRON-RICH palak-methi/rajma-chana/eggs vs PAIR WITH lemon/amla-orange/chai later, Ava script VO + 3D, 15.7 s) [Women] Iron-rich Indian foods (palak, rajma, chana, eggs, add lemon/amla for vitamin C; general tips only, no claims about anaemia)
 - [x] 2026-12-21 (as "Train trip tomorrow?": FROM HOME thepla/boiled eggs/whole fruit vs ON THE WAY idli-poha/coconut water/water bottle; chips/cola/roasted chana rows dropped as near-duplicate of 12-01, Ava script VO + 3D, 15.2 s) Travel food: train/flight snacks (roasted chana, fruit, thepla, curd, nuts) vs (chips, samosa, cola)
-- [ ] [Heavy work] Tiffin for a long physical workday (roti + sabzi + dal, banana, peanuts, curd; water every hour)
+- [x] 2026-12-22 (as "Long shift tomorrow?": TIFFIN BOX roti+sabzi/dal or chana/curd vs DURING SHIFT banana/peanuts+gur/water every hour, Ava script VO + 3D, 17.2 s) [Heavy work] Tiffin for a long physical workday (roti + sabzi + dal, banana, peanuts, curd; water every hour)
 - [ ] Eggs 5 Indian ways (bhurji, egg curry, boiled chaat, egg roll, omelette with veggies)
 - [ ] [Men] Muscle-building thali (dal + roti + paneer/chicken/eggs + curd + salad; protein each meal)
 - [ ] Paneer vs tofu vs soya: how to cook each (no numbers unless ~ and per 100 g)

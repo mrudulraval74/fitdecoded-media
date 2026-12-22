@@ -12,6 +12,7 @@
 - Changes: none to formats (no data). Verdicts for trial Reels, new formats and the script voice moved to 12-27. 12 new topics, 2 near-duplicates retired.
 - Next week focus: Christmas 12-25 + New Year 1-1 greetings in the evening slot; plum cake tips 12-23/24; New Year party tips 12-31; New Year "reset, not restrict" topics; series DAY 5-7 finishes 12-24.
 - 2026-12-22 Slot A: daily data review skipped again, Windsor reads still paused (Free plan, 2 accounts: instagram + facebook_organic), so no scores, no comment pull, Tuning: none (no data to change anything on). Today: skit EP 3 UNCLE vs KUNAL "No breakfast?" (IT/desk, right-now situation hook, 15.4 s, trial) at 12:57; skipped DADI vs PRIYA bank idea as a near-dup of the 12-20 Seniors POV.
+- 2026-12-22 Slot B: today's earlier Reels (series carousel 09:55, skit EP 3 12:57) could not be measured, Windsor reads still paused (Free plan, 2 accounts); comment pull skipped for the same reason. Posted tips Reel "Long shift tomorrow?" (Heavy work, 17.2 s) at ~18:40, FB cross-posted.
 - 2026-12-21 Slot B: today's Reels (DAY 5/7 series 09:25, POV salad + mayo 12:55) have no views/reach/shares/saves yet: Windsor reads still paused (Free plan, 2 accounts). Evening tips Reel "Train trip tomorrow?" posted 18:27.
 - Owner: fix Windsor (upgrade to Basic, or disconnect one account; disconnecting facebook_organic would stop the FB cross-posts) — nothing can be measured until then. Posting-time suggestion still open: 12:52 slot → 21:22 IST (CRON_TZ=Asia/Kolkata 22 21 * * *).
 
