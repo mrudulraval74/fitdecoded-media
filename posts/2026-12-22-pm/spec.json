@@ -1,0 +1,31 @@
+{
+ "label": "HARD WORK FUEL",
+ "headline": "LONG SHIFT *TOMORROW*?",
+ "sub": "Site, delivery or standing all day? Eat like this",
+ "photo": "FitDecoded_12.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "TIFFIN BOX",
+   "icon": "utensils",
+   "items": [
+    ["1fad3", "Roti + sabzi", "pack 1-2 extra roti", "", "steady energy"],
+    ["1f372", "Dal or chana", "1 full katori", "", "protein for tired muscles"],
+    ["1f963", "Curd", "1 small katori", "", "cool and light"]
+   ]
+  },
+  {
+   "name": "DURING SHIFT",
+   "icon": "clock",
+   "items": [
+    ["1f34c", "Banana", "1-2, no cutting", "", "quick energy"],
+    ["1f95c", "Peanuts + gur", "a small fistful", "", "keeps hunger away"],
+    ["1f4a7", "Water", "a few sips every hour", "", "even in winter"]
+   ]
+  }
+ ],
+ "tip": "Hard work needs real food. Not just chai and biscuits.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 9.8
+}
