@@ -1,0 +1,47 @@
+{
+ "aud": "Men",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 5.3,
+   "photo": "FitDecoded_10.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "POV: you bought *2 kg* whey but dinner is still aloo-roti",
+   "emoji": "1f480",
+   "vo": "दो किलो व्हे ले आए, पर डिनर में अभी भी आलू-रोटी?"
+  },
+  {
+   "type": "pov",
+   "dur": 1.6,
+   "photo": "FitDecoded_05.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "style": "lime",
+   "text": "Me: \"Whey hai na, *gains* aayenge\"",
+   "emoji": "1f926",
+   "vo": "व्हे है ना, गेन्स आएंगे!"
+  },
+  {
+   "type": "fix",
+   "dur": 9.1,
+   "photo": "FitDecoded_23.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "title": "THE FIX",
+   "items": [
+    "Protein in every meal",
+    "Dal, paneer or eggs",
+    "Whey only fills the gap"
+   ],
+   "send": "Send this to your gym buddy",
+   "vo": "हर खाने में दाल, पनीर या अंडे रखो!"
+  }
+ ]
+}
