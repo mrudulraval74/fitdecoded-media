@@ -1,3 +1,8 @@
+# Review 2026-12-23 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 are connected: instagram + facebook_organic). No new per-post or account data since 12-17, so tables below are unchanged from the last full review.
+- Tuning: none (no data). Plan today: POV/meme Trial Reel, Men (last Men POV 12-16), "2 kg whey, dinner still aloo-roti", 16.0 s.
+- Owner action needed: upgrade Windsor to Basic or disconnect 1 account so reads resume before the 12-27 weekly review.
+
 # FitDecoded insights
 
 ## Weekly strategy review 2026-12-20 ⚠️ NO DATA
