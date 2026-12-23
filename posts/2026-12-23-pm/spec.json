@@ -1,0 +1,31 @@
+{
+ "label": "WFH FOOD FIX",
+ "headline": "WFH AND SNACKING ALL *DAY*?",
+ "sub": "Laptop open, hand in the snack jar? Fix the habit, not the food",
+ "photo": "FitDecoded_25.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "SKIP",
+   "icon": "xmark",
+   "items": [
+    ["1f4bb", "Eating at the laptop", "you don't notice how much", "", "easy to overeat"],
+    ["1fad9", "Snack jar on desk", "hand goes in every call", "", "out of sight, out of mind"],
+    ["1f36a", "Chai + biscuit hourly", "the habit adds up", "", "2 cups a day is plenty"]
+   ]
+  },
+  {
+   "name": "DO",
+   "icon": "check",
+   "items": [
+    ["23f0", "Fixed meal times", "breakfast, lunch, 1 snack", "", "set a phone reminder"],
+    ["1f37d-fe0f", "Eat away from screen", "10 minutes, no phone", "", "you feel full sooner"],
+    ["1f963", "Snack in a small bowl", "never from the packet", "", "portion done for you"]
+   ]
+  }
+ ],
+ "tip": "Snack box in the kitchen, not on your desk. You eat what you see.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.6
+}
