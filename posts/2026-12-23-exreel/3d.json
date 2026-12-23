@@ -1,0 +1,6 @@
+{
+ "items": [
+  {"obj": "text", "text": "DAY 6", "t": 0.0, "dur": 1.8, "x": 700, "y": 60, "size": 360, "motion": "fly"},
+  {"obj": "kettlebell", "t": 18.6, "dur": 3.3, "x": 700, "y": 110, "size": 360, "motion": "spin"}
+ ]
+}
