@@ -3,6 +3,7 @@ Windsor reads still paused (Free plan includes 1 account, 2 are connected: insta
 - Tuning: none (no data). Plan today: POV/meme Trial Reel, Men (last Men POV 12-16), "2 kg whey, dinner still aloo-roti", 16.0 s.
 - Owner action needed: upgrade Windsor to Basic or disconnect 1 account so reads resume before the 12-27 weekly review.
 
+- Slot B 18:50: today's earlier Reels (09:13 DAY 6/7 glutes series, 13:20 POV whey) not measurable: Windsor reads still paused (Free plan, 2 accounts connected, limit 1). Posted WFH snacking tips Reel 18227507011343543.
 # FitDecoded insights
 
 ## Weekly strategy review 2026-12-20 ⚠️ NO DATA
