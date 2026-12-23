@@ -8,7 +8,7 @@ One series = 7 episodes on 7 exercise days (Tuesday stays the weekly workout car
 - [x] 2026-12-18 DAY 3/7 Wrists + forearms for laptop users (posted: Wrist Circles, Side Wrist Pull as Wrist Pull, Seated Neutral Wrist Curl as Hammer Wrist Curl, Barbell Reverse Wrist Curl over grip, Dumbbell Behind Back Wrist Curl, Above Head Chest Stretch as Chest Opener) (men: Wrist Circles, Side Wrist Pull, Seated Neutral Wrist Curl, Behind Back Wrist Curl, Reverse Wrist Curl, Above Head Chest Stretch)
 - [x] 2026-12-20 DAY 4/7 Lower back reset (posted: Knee to Chest = single leg stretch bent knee, Child's Pose Reach = kneeling lat, Open Book = kneeling back rotation, Seated Side Reach = seated lower back, Spine Stretch, Plank Hip Raise = hip raise bridge) (girl: Seated Lower Back, Spine Stretch, Kneeling Lat, Bridge, Side Plank, Front Plank)
 - [x] 2026-12-21 DAY 5/7 Chest opener for a hunched back (posted: Desk Chest Sink = back pec stretch, Reach Up Twist = standing reach up back rotation, Band Pass-Over = band warm-up shoulder stretch, Band Rear Raise, Cobra Lift = reverse dip, Kneeling Camel = ceiling look stretch) (men: chest/pec stretches + band pull-apart style clips)
-- [ ] DAY 6/7 Wake up sleepy glutes (girl: glute bridge, kickbacks, clamshell-style clips not used in 30 days)
+- [x] 2026-12-23 DAY 6/7 Wake up sleepy glutes (posted: Knee Hug = stretching knee raise, Side Lunge Stretch = plyo side lunge stretch, Band Pull-Through, Ball Bridge Curl = leg curl on stability ball, Hip Abduction = lever seated hip abduction, Machine Kickback = lever standing hip extension) (girl: glute bridge, kickbacks, clamshell-style clips not used in 30 days)
 - [ ] DAY 7/7 10-min full desk routine (men: best 6 moves of the week, new order)
 
 ## Next series (one per audience)
