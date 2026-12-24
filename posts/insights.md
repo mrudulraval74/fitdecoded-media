@@ -1,3 +1,8 @@
+# Review 2026-12-24 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 7th day. No per-post, account or comment data since 12-17; tables below unchanged.
+- Tuning: none (no data). Today: skit EP 4 DADI vs PRIYA "Scared to slip?" (Seniors 50+, balance drills, right-now situation hook, 16.9 s, trial) at ~12:58. 3 queued skit episodes put on HOLD as near-duplicates; 3 fresh episodes added.
+- Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account before the 12-27 weekly review.
+
 # Review 2026-12-23 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 are connected: instagram + facebook_organic). No new per-post or account data since 12-17, so tables below are unchanged from the last full review.
 - Tuning: none (no data). Plan today: POV/meme Trial Reel, Men (last Men POV 12-16), "2 kg whey, dinner still aloo-roti", 16.0 s.

@@ -54,7 +54,8 @@ Phase: EXPLOIT for Slot A from 2026-12-13 (12:52 and 15:22 both have ≥ 4 Reels
 | 2026-12-20 | A | ~12:56 (trigger 12:52; 3 h 25 min after the 09:30 series Reel) — POV/meme Reel, Trial Reel, 15.5 s | POV: grandkid wins the stairs race (Seniors) | n/a (Windsor reads paused) |
 | 2026-12-21 | A | ~12:55 (trigger 12:52; 3 h 30 min after the 09:25 series Reel) — POV/meme Reel, Trial Reel, 15.2 s | POV: salad + 4 spoons of mayo (General) | n/a (Windsor reads paused) |
 | 2026-12-22 | A | ~12:57 (trigger 12:52; 3 h 2 min after the 09:55 series carousel) — character skit EP 3, Trial Reel, 15.4 s | No breakfast, samosa at 3 PM? (UNCLE vs KUNAL) | n/a (Windsor reads paused) |
-| 2026-12-23 | A | ~13:20 (trigger 12:52; 4 h after the 09:13 series Reel) — POV/meme Reel, Trial Reel, 16.0 s | POV: 2 kg whey, dinner still aloo-roti (Men) | pending |
+| 2026-12-23 | A | ~13:20 (trigger 12:52; 4 h after the 09:13 series Reel) — POV/meme Reel, Trial Reel, 16.0 s | POV: 2 kg whey, dinner still aloo-roti (Men) | n/a (Windsor reads paused) |
+| 2026-12-24 | A | ~12:58 (trigger 12:52; 3 h 47 min after the 09:11 series Reel) — character skit EP 4, Trial Reel, 16.9 s | Scared to slip? (DADI vs PRIYA, Seniors) | pending |
 | 2026-11-21 | B | 18:25 (actual IG time) | Tulsi Vivah greeting (festival) | not counted (festival; 2) |
 | 2026-11-22 | B | 18:24 (actual IG time) | Pradosh Vrat greeting (festival) | not counted (festival; 4) |
 | 2026-11-23 | B | 18:27 (actual IG time; 20:22 change never applied) | Vaikuntha Chaturdashi greeting (festival) | not counted (festival; 3) |

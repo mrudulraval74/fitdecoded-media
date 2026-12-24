@@ -8,7 +8,7 @@
 - [ ] [Students] Winter break, sleeping till noon? (keep wake-up within ~1 h of college days, morning sunlight, 15-min walk; exams come back fast) [right-now situation] — question CTA
 - [ ] [Heavy work] Cold morning, lifting heavy at work? (2-min warm-up: arm circles, bodyweight squats, hip hinge; lift with the legs, load close; pain that lasts → see a doctor) [right-now situation] — question CTA
 - [ ] Moong dal chilla or besan chilla? (both good protein breakfasts; moong is lighter, besan more filling; add paneer or veggies, 1 tsp oil) [versus] — question CTA
-- [ ] [Seniors 50+] Scared of slipping on winter mornings? (balance at home: stand on one leg holding a chair, heel-to-toe walk along a wall; check with your doctor if you have a health condition) [problem] — question CTA
+- [x] 2026-12-24 (used as skit EP 4) [Seniors 50+] Scared of slipping on winter mornings? (balance at home: stand on one leg holding a chair, heel-to-toe walk along a wall; check with your doctor if you have a health condition) [problem] — question CTA
 - [ ] [Men] Need a HYROX race to get fit? (MYTH: running + carries + lunges at home or the gym build the same base; pick 1 goal for the next 4 weeks) [myth question] — question CTA
 - [ ] [Women] 40+ and "too late" for weights? (MYTH: strength training helps muscle and bones at any age; start light, 2 days a week, add slowly) [myth question] — question CTA
 - [ ] [Students] Hostel mess food all oily? (pick dal + sabzi + curd, roti over puri, add a banana or 2 boiled eggs from outside) [problem] — question CTA
