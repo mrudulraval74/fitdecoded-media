@@ -9,7 +9,16 @@ One series = 7 episodes on 7 exercise days (Tuesday stays the weekly workout car
 - [x] 2026-12-20 DAY 4/7 Lower back reset (posted: Knee to Chest = single leg stretch bent knee, Child's Pose Reach = kneeling lat, Open Book = kneeling back rotation, Seated Side Reach = seated lower back, Spine Stretch, Plank Hip Raise = hip raise bridge) (girl: Seated Lower Back, Spine Stretch, Kneeling Lat, Bridge, Side Plank, Front Plank)
 - [x] 2026-12-21 DAY 5/7 Chest opener for a hunched back (posted: Desk Chest Sink = back pec stretch, Reach Up Twist = standing reach up back rotation, Band Pass-Over = band warm-up shoulder stretch, Band Rear Raise, Cobra Lift = reverse dip, Kneeling Camel = ceiling look stretch) (men: chest/pec stretches + band pull-apart style clips)
 - [x] 2026-12-23 DAY 6/7 Wake up sleepy glutes (posted: Knee Hug = stretching knee raise, Side Lunge Stretch = plyo side lunge stretch, Band Pull-Through, Ball Bridge Curl = leg curl on stability ball, Hip Abduction = lever seated hip abduction, Machine Kickback = lever standing hip extension) (girl: glute bridge, kickbacks, clamshell-style clips not used in 30 days)
-- [ ] DAY 7/7 10-min full desk routine (men: best 6 moves of the week, new order)
+- [x] 2026-12-24 DAY 7/7 10-min full desk routine (posted: Side Bend = standing lateral stretch, Standing Twist = standing back rotation, Forward Fold = spine stretch forward, Lying Spinal Twist = iron cross stretch, Towel Quad Stretch = hip flexor and quad stretch, Glute Bridge = bridge pose setu bandhasana; fresh men clips, not the week's repeats, because of the 30-day clip rule) — SERIES 1 DONE
+
+## Series 2: STUDENT 10-MIN (Students, no equipment, hostel room), start 2026-12-25 (skip Tue 12-29 = weekly workout carousel)
+- [ ] DAY 1/7 Exam-week back + neck after long study (men: neck/upper-back stretches not used in 30 days)
+- [ ] DAY 2/7 Legs in a tiny hostel room (girl: bodyweight squat/lunge/calf variations)
+- [ ] DAY 3/7 Push-ups for beginners, bed + wall versions (men: wall/incline/knee push-up clips)
+- [ ] DAY 4/7 Core without crunches (girl: plank/dead bug/bird dog style clips)
+- [ ] DAY 5/7 Study-break energy, 5 quick moves before revision (men: jumping jack/high knee/march, low-impact options)
+- [ ] DAY 6/7 Glutes + hips after sitting in class (girl: bridge/clamshell/side-lying clips not used in 30 days)
+- [ ] DAY 7/7 10-min full hostel routine (men: new clips, full body)
 
 ## Next series (one per audience)
-- Series 2: STUDENT 10-MIN (no equipment, hostel room) · Series 3: STRONG AT 60 (seniors, chair + wall, slow, doctor line) · Series 4: SITE-WORKER BACK CARE (heavy work) · Series 5: WOMEN STRENGTH START · Series 6: MEN ARMS + CHEST.
+- Series 3: STRONG AT 60 (seniors, chair + wall, slow, doctor line) · Series 4: SITE-WORKER BACK CARE (heavy work) · Series 5: WOMEN STRENGTH START · Series 6: MEN ARMS + CHEST.
