@@ -2,6 +2,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 7th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: skit EP 4 DADI vs PRIYA "Scared to slip?" (Seniors 50+, balance drills, right-now situation hook, 16.9 s, trial) at ~12:58. 3 queued skit episodes put on HOLD as near-duplicates; 3 fresh episodes added.
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account before the 12-27 weekly review.
+- Slot B: today's earlier Reels (DAY 7/7 DESK FIX series 09:11, skit EP 4 12:58): no views/reach/shares/saves available, Windsor reads still paused. Evening tips Reel "Bored of boiled eggs?" published ~18:35 (18592248787076649), FB cross-posted. No comment replies possible (comment reads paused too).
 
 # Review 2026-12-23 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 are connected: instagram + facebook_organic). No new per-post or account data since 12-17, so tables below are unchanged from the last full review.
