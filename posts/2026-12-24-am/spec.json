@@ -1,0 +1,55 @@
+{
+ "title": "SCARED TO SLIP?",
+ "ep": "EP 4",
+ "photo": "FitDecoded_44.jpg",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "cast": {
+  "A": {
+   "name": "DADI",
+   "emoji": "1f475",
+   "voice": "beta"
+  },
+  "B": {
+   "name": "TOPPER PRIYA",
+   "emoji": "1f469-200d-1f393",
+   "voice": "alpha"
+  }
+ },
+ "lines": [
+  {
+   "who": "B",
+   "dur": 3.3,
+   "text": "Dadi, floor *slippery* hai. Aap baith jaiye!",
+   "vo": "दादी, फ़र्श फिसलन वाला है, बैठ जाइए!",
+   "face": "1f62e"
+  },
+  {
+   "who": "A",
+   "dur": 3.3,
+   "text": "Isliye toh roz *balance* practice karti hoon!",
+   "vo": "इसीलिए तो मैं रोज़ बैलेंस प्रैक्टिस करती हूँ!",
+   "face": "1f60e"
+  },
+  {
+   "who": "B",
+   "dur": 3.5,
+   "text": "Balance *practice*? Kaise, Dadi?",
+   "vo": "बैलेंस प्रैक्टिस? कैसे, दादी?"
+  },
+  {
+   "who": "A",
+   "dur": 3.6,
+   "text": "Kursi pakad ke *ek pair* pe. Phir *heel-to-toe* walk.",
+   "vo": "कुर्सी पकड़ के एक पैर पे, फिर एड़ी-पंजा चलना।"
+  }
+ ],
+ "lesson": {
+  "dur": 3.1,
+  "text": "Hold a chair, practise *balance* daily. Doctor first if unwell.",
+  "tag": "DADI or PRIYA?",
+  "vo": "टीम दादी या प्रिया? कमेंट करो!"
+ }
+}
