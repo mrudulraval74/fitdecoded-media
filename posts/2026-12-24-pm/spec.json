@@ -1,0 +1,31 @@
+{
+ "label": "EGG FIX",
+ "headline": "BORED OF BOILED *EGGS*?",
+ "sub": "Same 2 boiled eggs every day? Make them desi, 6 easy ways",
+ "photo": "FitDecoded_04.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "BREAKFAST",
+   "icon": "sun",
+   "items": [
+    ["1f373", "Masala omelette", "onion, tomato, palak", "", "with 1 roti or toast"],
+    ["1f95a", "Egg bhurji", "little oil, lots of veggies", "", "roll it in a roti"],
+    ["1f957", "Boiled egg chaat", "onion, lemon, chaat masala", "", "ready in 5 minutes"]
+   ]
+  },
+  {
+   "name": "LUNCH, DINNER",
+   "icon": "moon",
+   "items": [
+    ["1f35b", "Anda curry", "tomato-onion gravy", "", "with rice or roti"],
+    ["1f32f", "Egg roti roll", "egg + salad in a roti", "", "easy tiffin pick"],
+    ["1f96c", "Egg in palak sabzi", "add 1 boiled egg", "", "protein in your sabzi"]
+   ]
+  }
+ ],
+ "tip": "1 egg = ~6 g protein. Keep the yolk and cook in a little oil.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.6
+}
