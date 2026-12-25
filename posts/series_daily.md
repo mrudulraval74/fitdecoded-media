@@ -12,7 +12,7 @@ One series = 7 episodes on 7 exercise days (Tuesday stays the weekly workout car
 - [x] 2026-12-24 DAY 7/7 10-min full desk routine (posted: Side Bend = standing lateral stretch, Standing Twist = standing back rotation, Forward Fold = spine stretch forward, Lying Spinal Twist = iron cross stretch, Towel Quad Stretch = hip flexor and quad stretch, Glute Bridge = bridge pose setu bandhasana; fresh men clips, not the week's repeats, because of the 30-day clip rule) — SERIES 1 DONE
 
 ## Series 2: STUDENT 10-MIN (Students, no equipment, hostel room), start 2026-12-25 (skip Tue 12-29 = weekly workout carousel)
-- [ ] DAY 1/7 Exam-week back + neck after long study (men: neck/upper-back stretches not used in 30 days)
+- [x] 2026-12-25 DAY 1/7 Exam-week back after long study (posted: Waist Turn = middle back stretch, Overhead Side Reach = slopes towards stretch, Seated Twist straight arm, Round-Back Reach = sitting bent over back stretch, Wide-Leg Fold = seated wide angle pose sequence, Kneeling Arm Stretch = kneeling triceps extension; no neck clips left unused in 30 days) (men)
 - [ ] DAY 2/7 Legs in a tiny hostel room (girl: bodyweight squat/lunge/calf variations)
 - [ ] DAY 3/7 Push-ups for beginners, bed + wall versions (men: wall/incline/knee push-up clips)
 - [ ] DAY 4/7 Core without crunches (girl: plank/dead bug/bird dog style clips)
