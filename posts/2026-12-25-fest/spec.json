@@ -1,0 +1,15 @@
+{
+  "festival": "Christmas",
+  "greeting": "MERRY CHRISTMAS",
+  "sub": "Celebrate with family, stay strong all season",
+  "colors": ["#0B2A1C", "#C5F536"],
+  "icons": ["🎄", "🎁", "✨"],
+  "tips_title": "FESTIVE & FIT TODAY",
+  "tips": [
+    ["🥗", "Fill half your plate with salad first"],
+    ["💧", "Sip water between drinks and treats"],
+    ["🎅", "Dance or play with the kids after dinner"]
+  ],
+  "greeting_size": 130,
+  "greeting_y": 630
+}
