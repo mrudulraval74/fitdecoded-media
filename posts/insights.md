@@ -2,6 +2,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 8th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "Christmas party, 3rd slice of plum cake" (General, POV + right-now situation hook, 15.1 s, trial) at ~12:57, FB cross-posted. Fresh idea written (POV bank had no passing open idea).
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account before the 12-27 weekly review.
+- Slot B: Christmas festival carousel (MAJOR day) instead of the tips Reel, ~18:35, FB cross-posted. Today's Reels stats unavailable: Windsor reads still paused (Free plan, 2 accounts). Nutrition topic not used, stays next.
 
 # Review 2026-12-24 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 7th day. No per-post, account or comment data since 12-17; tables below unchanged.
