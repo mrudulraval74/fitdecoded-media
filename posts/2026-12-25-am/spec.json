@@ -1,0 +1,47 @@
+{
+ "aud": "General",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 4.3,
+   "photo": "FitDecoded_49.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "text": "POV: Christmas party and it's your *3rd* slice of plum cake",
+   "emoji": "1f602",
+   "vo": "प्लम केक का तीसरा पीस?"
+  },
+  {
+   "type": "pov",
+   "dur": 3.2,
+   "photo": "FitDecoded_30.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "style": "lime",
+   "text": "Me: \"Dry fruits hai, *healthy* hai\"",
+   "emoji": "1f926",
+   "vo": "ड्राई फ्रूट्स हैं, हेल्दी है!"
+  },
+  {
+   "type": "fix",
+   "dur": 7.6,
+   "photo": "FitDecoded_19.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "title": "THE FIX",
+   "items": [
+    "Have it after a meal",
+    "1 slice, eat it slowly",
+    "10-min walk after"
+   ],
+   "send": "Send this to your party gang",
+   "vo": "खाने के बाद एक पीस, फिर टहलो!"
+  }
+ ]
+}
