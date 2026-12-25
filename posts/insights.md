@@ -1,3 +1,8 @@
+# Review 2026-12-25 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 8th day. No per-post, account or comment data since 12-17; tables below unchanged.
+- Tuning: none (no data). Today: POV/meme "Christmas party, 3rd slice of plum cake" (General, POV + right-now situation hook, 15.1 s, trial) at ~12:57, FB cross-posted. Fresh idea written (POV bank had no passing open idea).
+- Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account before the 12-27 weekly review.
+
 # Review 2026-12-24 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 7th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: skit EP 4 DADI vs PRIYA "Scared to slip?" (Seniors 50+, balance drills, right-now situation hook, 16.9 s, trial) at ~12:58. 3 queued skit episodes put on HOLD as near-duplicates; 3 fresh episodes added.

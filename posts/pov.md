@@ -12,3 +12,4 @@
 - [x] 2026-12-21 (General) POV: you ordered a salad and added *4 spoons* of mayo → fix: curd dip, lemon, chutney — send to your foodie friend
 - [ ] (General) POV: shaadi season and it's your *4th* gulab jamun this week → fix: 1 sweet per function, walk after dinner — send to your shaadi gang
 - [x] 2026-12-23 (Men) POV: you bought *2 kg* whey but dinner is still aloo-roti → fix: protein in every meal, dal/paneer/eggs, whey only fills the gap — send to your gym buddy (fresh idea; shaadi gulab jamun skipped: '1 sweet' fix repeats the 12-08 shaadi buffet Reel)
+- [x] 2026-12-25 (General, Christmas) POV: Christmas party and it's your *3rd* slice of plum cake → fix: after a meal, 1 slice slowly, 10-min walk — send to your party gang (fresh idea; bank had no passing open idea)

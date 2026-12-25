@@ -27,7 +27,7 @@
 - [ ] [Seniors 50+] Morning walk at 6 AM in the cold? (walk a bit later in the sun or indoors, layer up, warm up first; check with your doctor if you have a heart or BP condition) [mummy/desi belief] — question CTA
 - [ ] [Heavy work] Standing 10 hours at the shop, legs ache by evening? (calf raises, sit for 2 min every hour if you can, good shoes; swelling or pain that stays → see a doctor) [right-now situation] — question CTA
 - [ ] [Women] Tired by 5 PM every day? (general habits: protein at lunch, water, a 10-min walk, same bedtime; if it lasts for weeks, see a doctor) [problem] — question CTA
-- [ ] Christmas plum cake: 1 slice or the whole box? (enjoy 1 slice after a meal, not on an empty stomach; walk after) [right-now situation] — use 12-23/24 tips slot, not on 12-25 — question CTA
+- [x] 2026-12-25 (used as Slot A POV Reel) Christmas plum cake: 1 slice or the whole box? (enjoy 1 slice after a meal, not on an empty stomach; walk after) [right-now situation] — use 12-23/24 tips slot, not on 12-25 — question CTA
 - [ ] [Men] Weekend binge undoing your whole week? (Mon-Fri on track, then 2 big days; plan 1 treat meal, keep protein + steps on weekends) [problem] — question CTA
 - [x] 2026-11-18 Eating after 8 PM makes you fat? (MYTH) — keyword DINNER
 - [x] 2026-11-18 Do you need 1 scoop of whey every day to build muscle? (MYTH) — keyword PROTEIN
