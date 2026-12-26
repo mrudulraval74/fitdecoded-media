@@ -1,0 +1,31 @@
+{
+ "label": "KITCHEN FIX",
+ "headline": "PANEER OR SOYA TOO *CHEWY*?",
+ "sub": "Rubbery paneer, chewy soya? Fix the prep, 2 minutes",
+ "photo": "FitDecoded_23.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "PREP IT RIGHT",
+   "icon": "droplet",
+   "items": [
+    ["1f9c0", "Paneer", "soak in warm water 10 min", "", "stays soft, not chewy"],
+    ["1fadb", "Soya chunks", "boil 5 min, then squeeze", "", "rinse, squeeze again"],
+    ["1f9c8", "Tofu", "press out the water", "", "then it soaks up masala"]
+   ]
+  },
+  {
+   "name": "COOK IT AS",
+   "icon": "fire",
+   "items": [
+    ["1f35b", "Paneer bhurji", "add paneer at the end", "", "2-3 min is enough"],
+    ["1f35a", "Soya pulao", "chunks + rice + veggies", "", "or soya keema with roti"],
+    ["1f958", "Tofu bhurji", "crumble it like paneer", "", "haldi, onion, tomato"]
+   ]
+  }
+ ],
+ "tip": "Per 100 g: paneer ~18 g protein, dry soya chunks ~50 g.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.6
+}
