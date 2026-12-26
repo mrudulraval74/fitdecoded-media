@@ -22,6 +22,6 @@ Two characters per episode; pick the pair that fits the audience of the topic.
 - [ ] (HOLD: same energy drink → water swap as 12-14 tips; reuse after 2027-01-15) KUNAL vs PRIYA: "Energy drink for the late shift/study?" → water, short walk, sleep on time (IT/Students) — CTA CHAI or WATER?
 - [ ] (HOLD: ghee covered 11-18 + 12-09; needs a new angle) UNCLE vs ROCKY: "Ghee in winter: how much?" → 1-2 tsp a meal (General) — CTA 1 SPOON or 3?
 
-- [ ] (Women) PRIYA vs DADI: "Making everyone's tiffin but skipping your own breakfast?" → 2-min protein: curd + fruit, besan chilla, leftover dal-roti — CTA CHILLA or CURD? (check vs EP 3 breakfast angle first)
-- [ ] (Heavy work) RAJU vs UNCLE: "Cold morning, lifting heavy at work?" → 2-min warm-up: arm circles, squats, hip hinge; pain that lasts → doctor — CTA WARM-UP or NOT?
+- [ ] (HOLD 2026-12-26: same "eat a proper breakfast" fix as EP 3 12-22; reuse after 2027-01-15 with a new angle) (Women) PRIYA vs DADI: "Making everyone's tiffin but skipping your own breakfast?" → 2-min protein: curd + fruit, besan chilla, leftover dal-roti — CTA CHILLA or CURD? (check vs EP 3 breakfast angle first)
+- [x] 2026-12-26 (EP 5) (Heavy work) RAJU vs UNCLE: "Cold morning, lifting heavy at work?" → 2-min warm-up: arm circles, squats, hip hinge; pain that lasts → doctor — CTA WARM-UP or NOT?
 - [ ] (Students) PRIYA vs KUNAL: "Winter break, sleeping till noon?" → wake within ~1 h of college days, morning sunlight, 15-min walk — CTA 7 AM or 12 PM?
