@@ -1,0 +1,56 @@
+{
+ "title": "LIFT IN THE COLD?",
+ "ep": "EP 5",
+ "photo": "FitDecoded_12.jpg",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "cast": {
+  "A": {
+   "name": "SHARMA UNCLE",
+   "emoji": "1f474",
+   "voice": "psi"
+  },
+  "B": {
+   "name": "RAJU",
+   "emoji": "1f477",
+   "voice": "omega"
+  }
+ },
+ "lines": [
+  {
+   "who": "B",
+   "dur": 3.4,
+   "text": "Itni thand! Seedha *bori* utha leta hoon.",
+   "vo": "इतनी ठंड! सीधा बोरी उठाता हूँ।",
+   "face": "1f976"
+  },
+  {
+   "who": "A",
+   "dur": 3.35,
+   "text": "Ruko Raju! Thand mein *jhatka* lag sakta hai.",
+   "vo": "रुको राजू! ठंड में झटका लग सकता है।",
+   "face": "1f628"
+  },
+  {
+   "who": "B",
+   "dur": 3.0,
+   "text": "Toh kya karun, Uncle? *Time* kam hai.",
+   "vo": "तो क्या करूँ अंकल? टाइम कम है।",
+   "face": "1f914"
+  },
+  {
+   "who": "A",
+   "dur": 3.8,
+   "text": "Bas *2 minute*: haath ghumao, squats, phir hips se jhuko.",
+   "vo": "दो मिनट! हाथ घुमाओ, स्क्वैट्स, फिर कूल्हे से झुको।"
+  }
+ ],
+ "lesson": {
+  "dur": 3.1,
+  "text": "Warm up *2 min* first. Pain that lasts? See a doctor.",
+  "tag": "WARM-UP or NOT?",
+  "vo": "वार्म-अप या नहीं? कमेंट करो!"
+ }
+}
