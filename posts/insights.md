@@ -3,6 +3,7 @@ Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram
 - Tuning: none (no data). Today: skit EP 5 UNCLE vs RAJU "Lift in the cold?" (Heavy work, 2-min warm-up, right-now situation hook, 16.7 s, trial) at ~12:57, FB cross-posted. Bank idea PRIYA vs DADI tiffin/breakfast put on HOLD (same fix as EP 3).
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 12-27 weekly review has no data again.
 
+- Slot B 18:35: today's earlier Reels (DAY 2/7 student core 18127318700586598, skit EP 5 18037047281683735): no views/reach/shares/saves available, Windsor reads still paused (Free plan, 2 accounts connected). Evening tips Reel published: Paneer or soya too chewy? (17869012896696064).
 # Review 2026-12-25 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 8th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "Christmas party, 3rd slice of plum cake" (General, POV + right-now situation hook, 15.1 s, trial) at ~12:57, FB cross-posted. Fresh idea written (POV bank had no passing open idea).

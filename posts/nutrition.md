@@ -47,7 +47,7 @@ Rules:
 - [x] 2026-12-22 (as "Long shift tomorrow?": TIFFIN BOX roti+sabzi/dal or chana/curd vs DURING SHIFT banana/peanuts+gur/water every hour, Ava script VO + 3D, 17.2 s) [Heavy work] Tiffin for a long physical workday (roti + sabzi + dal, banana, peanuts, curd; water every hour)
 - [x] 2026-12-24 (as "Bored of boiled eggs?": BREAKFAST masala omelette/egg bhurji/boiled egg chaat vs LUNCH, DINNER anda curry/egg roti roll/egg in palak sabzi, Ava script VO + 3D, 14.8 s) Eggs 5 Indian ways (bhurji, egg curry, boiled chaat, egg roll, omelette with veggies)
 - [ ] [Men] Muscle-building thali (dal + roti + paneer/chicken/eggs + curd + salad; protein each meal)
-- [ ] Paneer vs tofu vs soya: how to cook each (no numbers unless ~ and per 100 g)
+- [x] 2026-12-26 (as "Paneer or soya too chewy?": PREP IT RIGHT paneer warm-water soak/soya boil + squeeze/tofu press vs COOK IT AS paneer bhurji/soya pulao/tofu bhurji, Ava script VO + 3D, 14.8 s; Budget protein + Men thali skipped as near-dups) Paneer vs tofu vs soya: how to cook each (no numbers unless ~ and per 100 g)
 - [ ] [Students] Exam-day breakfast (SKIP only chai/skipping breakfast vs EAT poha + peanuts/eggs/curd + banana)
 - [ ] Dal 5 ways beyond tadka (dal chilla, dal paratha, sprouted moong salad, dal soup, dhokla)
 - [x] 2026-12-23 (as "WFH and snacking all day?": SKIP laptop eating/desk snack jar/hourly chai + biscuit vs DO fixed meal times/eat away from screen/small bowl, Ava script VO + 3D, 14.9 s; Eggs/Men thali/Paneer-soya skipped today as too close to the 12-23 POV protein theme, exam breakfast skipped as near-dup of 12-14) [IT/desk] WFH grazing (SKIP eating at the laptop/snack jar on the desk vs DO fixed meal times/eat away from the screen/pre-portioned snack)
