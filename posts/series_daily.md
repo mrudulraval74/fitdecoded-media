@@ -13,9 +13,9 @@ One series = 7 episodes on 7 exercise days (Tuesday stays the weekly workout car
 
 ## Series 2: STUDENT 10-MIN (Students, no equipment, hostel room), start 2026-12-25 (skip Tue 12-29 = weekly workout carousel)
 - [x] 2026-12-25 DAY 1/7 Exam-week back after long study (posted: Waist Turn = middle back stretch, Overhead Side Reach = slopes towards stretch, Seated Twist straight arm, Round-Back Reach = sitting bent over back stretch, Wide-Leg Fold = seated wide angle pose sequence, Kneeling Arm Stretch = kneeling triceps extension; no neck clips left unused in 30 days) (men)
-- [ ] DAY 2/7 Legs in a tiny hostel room (girl: bodyweight squat/lunge/calf variations)
+- [x] 2026-12-26 DAY 2/7 Core without crunches (swapped in from DAY 4: every girl no-equipment squat/lunge/step/calf clip was used in the last 30 days) (posted: Standing Side Bend = standing side bend bent arm, Seated Knee Tuck = jack knife floor, Scissor Kicks = lying scissor kick female, Leg Raise Hip Lift, The Hundred = hundred pilates, Leg Circles = corkscrew pilates; badge read "DAY 2/7 · STUDENT CORE" because "STUDENT 10-MIN" + DAY 2 touched the edge) (girl)
 - [ ] DAY 3/7 Push-ups for beginners, bed + wall versions (men: wall/incline/knee push-up clips)
-- [ ] DAY 4/7 Core without crunches (girl: plank/dead bug/bird dog style clips)
+- [ ] DAY 4/7 Legs in a tiny hostel room (moved from DAY 2; no-equipment squat/lunge/calf clips are all used in the last 30 days for girl AND men's hips/calves mostly too, so use leg mobility + the few unused ones: Quadriceps stretch, All Fours Quad Stretch, Adductor stretch, Standing Bench Calf Stretch (bed edge), Circles Knee Stretch, Weighted Sissy Squat only if shown as bodyweight-safe; or pick another episode)
 - [ ] DAY 5/7 Study-break energy, 5 quick moves before revision (men: jumping jack/high knee/march, low-impact options)
 - [ ] DAY 6/7 Glutes + hips after sitting in class (girl: bridge/clamshell/side-lying clips not used in 30 days)
 - [ ] DAY 7/7 10-min full hostel routine (men: new clips, full body)
