@@ -13,3 +13,4 @@
 - [ ] (General) POV: shaadi season and it's your *4th* gulab jamun this week → fix: 1 sweet per function, walk after dinner — send to your shaadi gang
 - [x] 2026-12-23 (Men) POV: you bought *2 kg* whey but dinner is still aloo-roti → fix: protein in every meal, dal/paneer/eggs, whey only fills the gap — send to your gym buddy (fresh idea; shaadi gulab jamun skipped: '1 sweet' fix repeats the 12-08 shaadi buffet Reel)
 - [x] 2026-12-25 (General, Christmas) POV: Christmas party and it's your *3rd* slice of plum cake → fix: after a meal, 1 slice slowly, 10-min walk — send to your party gang (fresh idea; bank had no passing open idea)
+- [x] 2026-12-27 (Women, New Year week) POV: it's Dec 31 and you plan to lose *10 kg* by January → fix: ~0.5 kg a week, full plate dal-roti-sabzi, daily walk + 7-8 h sleep — send to your diet buddy (fresh idea; bank had no passing open idea)

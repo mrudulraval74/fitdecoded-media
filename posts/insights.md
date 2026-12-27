@@ -1,3 +1,8 @@
+# Review 2026-12-27 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 10th day. No per-post, account or comment data since 12-17; tables below unchanged.
+- Tuning: none (no data). Today: POV/meme "Dec 31, plan to lose 10 kg by January" (Women, POV + number shock hook, 14.4 s, trial) at ~12:56, FB cross-posted. Fresh idea written (POV bank had no passing open idea).
+- Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Tonight's weekly review (trial Reels, new formats, script voice verdicts) will have no data again unless the owner upgrades Windsor to Basic or disconnects 1 account.
+
 # Review 2026-12-26 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 9th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: skit EP 5 UNCLE vs RAJU "Lift in the cold?" (Heavy work, 2-min warm-up, right-now situation hook, 16.7 s, trial) at ~12:57, FB cross-posted. Bank idea PRIYA vs DADI tiffin/breakfast put on HOLD (same fix as EP 3).
