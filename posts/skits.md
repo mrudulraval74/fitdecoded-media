@@ -25,3 +25,6 @@ Two characters per episode; pick the pair that fits the audience of the topic.
 - [ ] (HOLD 2026-12-26: same "eat a proper breakfast" fix as EP 3 12-22; reuse after 2027-01-15 with a new angle) (Women) PRIYA vs DADI: "Making everyone's tiffin but skipping your own breakfast?" → 2-min protein: curd + fruit, besan chilla, leftover dal-roti — CTA CHILLA or CURD? (check vs EP 3 breakfast angle first)
 - [x] 2026-12-26 (EP 5) (Heavy work) RAJU vs UNCLE: "Cold morning, lifting heavy at work?" → 2-min warm-up: arm circles, squats, hip hinge; pain that lasts → doctor — CTA WARM-UP or NOT?
 - [ ] (Students) PRIYA vs KUNAL: "Winter break, sleeping till noon?" → wake within ~1 h of college days, morning sunlight, 15-min walk — CTA 7 AM or 12 PM?
+- [ ] (Men) ROCKY vs UNCLE: "New year, new PR: max lift on day 1?" → warm up, start light, add weight slowly over weeks — CTA LIGHT or HEAVY?
+- [ ] (Heavy work) RAJU vs ROCKY: "Work all day, so no need to exercise?" → work builds stamina but repeats the same moves; a 5-min stretch for back and hips after the shift; pain that lasts → doctor — CTA STRETCH or REST?
+- [ ] (Seniors 50+) DADI vs KUNAL: "Sunny afternoon on the terrace, is sitting enough?" → enjoy the sun, but also walk ~20-30 min and move the joints; check with your doctor if you have a health condition — CTA WALK or SIT?

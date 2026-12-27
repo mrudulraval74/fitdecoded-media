@@ -1,5 +1,30 @@
 # Weekly audit (newest on top)
 
+## Week 2026-12-21 → 12-27 (review 2026-12-27 ~21:45 IST) ⚠️ NO DATA (2nd week)
+Windsor reads still paused (since 12-18): "2 accounts connected (facebook_organic + instagram), Free plan includes 1". Tonight's per-post pull failed with the same error, so medians, outlier multiples, shares per 1k and top/bottom 3 cannot be computed for the 2nd week running.
+
+What went out this week (from posts/log.md, 21 feed posts, all ≥ 3 h apart):
+| Format | Posts | Notes |
+|---|---|---|
+| 9:07 DAY X/7 series (trial) | 5 Reels + 1 workout carousel (Tue) | DESK FIX DAY 5-7 done 12-24; STUDENT 10-MIN DAY 1-3 (12-25..12-27) |
+| 12:52 POV (trial) | 4 (salad mayo, 2 kg whey, plum cake, Dec 31 lose 10 kg) | ~14-16 s, script-mode VO |
+| 12:52 skit (trial) | 3 (EP 3, 4, 5) | ~15-17 s, line-mode Edge voices |
+| 6:22 tips (control) | 6 + Christmas greeting carousel 12-25 | ~15-17 s, script-mode VO |
+Not measurable: views, reach, shares, saves, follows, comments, followers (last known 285 on 12-17).
+
+Retired hooks: none (no data to judge).
+Last week's changes: none were made (12-20 review), so nothing to judge or revert.
+
+### Changes for 12-28 → 01-03
+No format, length or slot change: 3 tests (trial Reels, POV/skit formats, longer script voice) have had no measurement for 10 days, and changing them blind would make the eventual verdict meaningless. Verdicts moved to the 2027-01-03 review. Housekeeping: 12 new topics (New Year week, January gym rush, winter foods, every audience ≥ 1), 4 POV ideas + 3 skit episodes (both banks were almost empty of passing ideas), 2 used topics marked done. reels.md not reordered (no new body-part data). Festival: New Year greeting 1-1 (evening slot); Lohri/Sankranti mid-Jan, confirm the date.
+
+### Profile reminder (not doable by API, still open as far as we know)
+- **Windsor: upgrade to Basic or disconnect 1 account** (blocks every review since 12-18).
+- Bio first line: who it's for ("Desi food + gym myths, decoded for Indians 🇮🇳").
+- Link in bio: none.
+- Pin 3 best Reels: Sleepy but can't sleep? (647), Shaadi buffet tonight? (363), Gym daily but no muscle? (106 shares).
+- Highlights: Food swaps / Workouts / Sleep.
+
 ## Week 2026-12-14 → 12-20 (review 2026-12-20 ~21:45 IST) ⚠️ NO DATA
 Windsor reads paused since 12-18 (Free plan covers 1 account; instagram + facebook_organic are connected). Both pulls failed again tonight (per-post and account). The full audit (medians, outlier multiples, shares per 1k, top/bottom 3) cannot be done, and the trial / new-format verdict is **moved to the 12-27 review**.
 

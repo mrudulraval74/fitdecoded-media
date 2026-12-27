@@ -1,12 +1,25 @@
 # Topic bank (pick the first [ ] each run, mark [x] + date when posted)
 
+<!-- Added 2026-12-27 weekly review (Windsor reads paused since 12-18, 2nd week with no data; last real data still says right-now situation hooks win, then myth question / versus on Indian food). Trends late Dec 2026: "reset, not restrict" + quiet sustainable habits over crash resolutions, January gym rush, detox-drink fads, HYROX/strength hype, winter foods (gajar, shakarkandi, ragi). Festivals in the next 14 days: New Year 1-1 (evening greeting). Lohri ~01-13 and Makar Sankranti/Pongal ~01-14/15 (sources differ on 14 vs 15: confirm by search before posting). Hook style in [brackets]. -->
+- [ ] [Men] New in the gym this January and everyone lifts heavy? (start light, learn 3 basics first: squat, push-up or press, row; add weight slowly; ego lifting is how people get hurt) [right-now situation] — question CTA
+- [ ] [IT/desk] First Monday of 2027, back at the desk after the holidays? (simple reset, no "detox": water bottle on the desk, 10-min walk after lunch, tiffin from home) [right-now situation] — question CTA
+- [ ] [Women] Hot water + lemon melts belly fat? (MYTH: no drink burns fat; fine for hydration; protein every meal, steps, 2 strength days) [myth question] — question CTA
+- [ ] [Students] Coaching till 9 PM, living on vada pav? (pack a roti roll, chana chaat or banana + peanuts; 1 vada pav now and then is fine, 3 a day is the issue) [right-now situation] — question CTA
+- [ ] [Seniors 50+] Gajar halwa every night this winter? (it's ghee + sugar + mawa; a small katori on a weekend, gajar sabzi or raw gajar daily) [mummy/desi belief] — question CTA
+- [ ] Shakarkandi or aloo? (both are carbs; roasted shakarkandi chaat with lemon gives more fibre; boiled aloo is fine, fried aloo is the problem) [versus] — question CTA
+- [ ] [Heavy work] Driving or on guard duty, sleepy at 3 AM? (2-min walk, water, a light snack, no heavy meal; if you feel drowsy at the wheel, stop and rest) [right-now situation] — question CTA
+- [ ] [Students] No gym in the hostel, only 2 water bottles? (bottle squats, rows, shoulder presses, slow reps, 3 rounds; add a backpack with books for more weight) [problem] — question CTA
+- [ ] Ragi or oats for breakfast? (both good; ragi dosa/porridge is desi and filling, oats are quick; add curd or milk + fruit, skip the sugar) [versus] — question CTA
+- [ ] [Seniors 50+] Dinner at 10 PM, then straight to bed? (an earlier, lighter dinner around 8 like khichdi or dal-roti, short walk inside the house after) [right-now situation] — question CTA
+- [ ] [Men] Another year of skipping leg day? (legs are the biggest muscles; 1 leg day a week: squats, lunges, calf raises) [mistake] — question CTA
+- [ ] Sunday 30-min meal prep for the busy week? (boil chana or rajma, set curd, knead atta, make 2 chutneys, chop salad veggies) [list promise] — question CTA
 <!-- Added 2026-12-20 weekly review (no Windsor data 12-18..12-20; partial data to 12-17 still says right-now situation evening topics win). Trends: New Year "reset, not restrict" / sustainable habits over crash resolutions, "winter arc", HYROX hype, year-end parties, winter break, Christmas 12-25 + New Year 1-1 (festival greeting in the evening slot on both days). Hook style in [brackets]. -->
 - [ ] [Men] Starting a "winter arc" on Monday? (start with 3 gym days a week, not 7; 3 big moves + steps; consistency beats a 30-day crash plan) [right-now situation] — question CTA
 - [ ] [IT/desk] Year-end deadlines, eating lunch at the laptop? (10 min away from the screen, 1 plate dal-roti-sabzi, eat slowly; screen eating makes it easy to overeat) [right-now situation] — question CTA
-- [ ] [Women] Resolution: lose 10 kg in one month? (MYTH: crash diets backfire; ~0.5 kg a week is realistic; protein every meal, steps, sleep) [number shock] — question CTA
+- [x] 2026-12-27 (used as POV Reel) [Women] Resolution: lose 10 kg in one month? (MYTH: crash diets backfire; ~0.5 kg a week is realistic; protein every meal, steps, sleep) [number shock] — question CTA
 - [ ] New Year party tonight? (eat a proper meal before you go, pick tikka / chana chaat over fried starters, water between drinks, 1 dessert) [right-now situation] — use the 12-31 tips slot — question CTA
 - [ ] [Students] Winter break, sleeping till noon? (keep wake-up within ~1 h of college days, morning sunlight, 15-min walk; exams come back fast) [right-now situation] — question CTA
-- [ ] [Heavy work] Cold morning, lifting heavy at work? (2-min warm-up: arm circles, bodyweight squats, hip hinge; lift with the legs, load close; pain that lasts → see a doctor) [right-now situation] — question CTA
+- [x] 2026-12-26 (used as skit EP 5) [Heavy work] Cold morning, lifting heavy at work? (2-min warm-up: arm circles, bodyweight squats, hip hinge; lift with the legs, load close; pain that lasts → see a doctor) [right-now situation] — question CTA
 - [ ] Moong dal chilla or besan chilla? (both good protein breakfasts; moong is lighter, besan more filling; add paneer or veggies, 1 tsp oil) [versus] — question CTA
 - [x] 2026-12-24 (used as skit EP 4) [Seniors 50+] Scared of slipping on winter mornings? (balance at home: stand on one leg holding a chair, heel-to-toe walk along a wall; check with your doctor if you have a health condition) [problem] — question CTA
 - [ ] [Men] Need a HYROX race to get fit? (MYTH: running + carries + lunges at home or the gym build the same base; pick 1 goal for the next 4 weeks) [myth question] — question CTA

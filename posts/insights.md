@@ -1,3 +1,15 @@
+## Weekly strategy review 2026-12-27 ⚠️ NO DATA (2nd week)
+| | This week (12-21..12-27) | Last week (12-14..12-20) |
+|---|---|---|
+| Account views / reach | unknown (Windsor reads paused since 12-18) | unknown |
+| Feed posts | 21 (19 Reels, 1 workout carousel, 1 Christmas greeting) | 18 Reels + 1 carousel |
+| Followers | unknown (285 on 12-17, last known) | 285 (12-17) |
+| Comments / follows | unknown | 0 / 0 (to 12-17) |
+- Worked / flopped: cannot be measured. Every slot ran on time this week (no missed Reels, unlike 12-19).
+- Changes: none to formats (would be blind). Verdicts on trial Reels, POV/skit formats and the longer script voice moved to 2027-01-03. 12 new topics, 4 POV ideas, 3 skit episodes.
+- Next week focus: New Year 12-31 party tips (tips slot) + 1-1 greeting (evening); January gym-rush and "reset, not restrict" topics; STUDENT 10-MIN series DAY 4-7; Lohri/Sankranti til-gud topic in early Jan (confirm date: sources say 01-14 or 01-15).
+- Owner: the single blocker is Windsor (upgrade to Basic, or disconnect facebook_organic, which would also stop the FB cross-posts). Posting-time suggestion still open: 12:52 slot → 21:22 IST (CRON_TZ=Asia/Kolkata 22 21 * * *).
+
 # Review 2026-12-27 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 10th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "Dec 31, plan to lose 10 kg by January" (Women, POV + number shock hook, 14.4 s, trial) at ~12:56, FB cross-posted. Fresh idea written (POV bank had no passing open idea).
