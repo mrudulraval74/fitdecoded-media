@@ -1,0 +1,31 @@
+{
+ "label": "SUNDAY NIGHT",
+ "headline": "SUNDAY BIRYANI *TONIGHT*?",
+ "sub": "Enjoy it fully, just build the plate like this",
+ "photo": "FitDecoded_39.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "BIRYANI NIGHT",
+   "icon": "bowl-rice",
+   "items": [
+    ["1f963", "Raita on the side", "curd cools the spice", "", "and adds some protein"],
+    ["1f957", "Kachumber first", "onion, cucumber, tomato", "", "fills you up a little"],
+    ["1f35b", "1 full plate", "not 2-3 refills", "", "eat it slowly"]
+   ]
+  },
+  {
+   "name": "PIZZA NIGHT",
+   "icon": "pizza-slice",
+   "items": [
+    ["1f355", "Thin crust", "over cheese burst", "", "lighter, same fun"],
+    ["1fad1", "Veggie toppings", "capsicum, onion, corn", "", "more fibre per slice"],
+    ["1f952", "2-3 slices", "share the large one", "", "salad on the side"]
+   ]
+  }
+ ],
+ "tip": "One meal never ruins progress. A 10-min walk after feels great.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.6
+}
