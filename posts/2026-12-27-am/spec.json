@@ -1,0 +1,47 @@
+{
+ "aud": "Women",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 3.6,
+   "photo": "FitDecoded_32.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "text": "POV: it's Dec 31 and you plan to lose *10 kg* by January",
+   "emoji": "1f480",
+   "vo": "दस किलो एक महीने में?"
+  },
+  {
+   "type": "pov",
+   "dur": 3.2,
+   "photo": "FitDecoded_28.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "style": "lime",
+   "text": "Day 3: only green tea, dreaming of *parathas*",
+   "emoji": "1f62d",
+   "vo": "तीसरे दिन पराठों के सपने!"
+  },
+  {
+   "type": "fix",
+   "dur": 7.6,
+   "photo": "FitDecoded_02.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "title": "THE FIX",
+   "items": [
+    "~0.5 kg a week is real",
+    "Full plate: dal, roti, sabzi",
+    "Daily walk + 7-8 h sleep"
+   ],
+   "send": "Send this to your diet buddy",
+   "vo": "धीरे-धीरे, पूरी थाली के साथ!"
+  }
+ ]
+}
