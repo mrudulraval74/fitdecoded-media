@@ -14,6 +14,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 11th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "January, gym full of new faces" (Men, POV + right-now situation hook, 15.3 s, trial) at ~12:57, FB cross-posted. Bank idea used (first open idea that passes).
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 review has no data either.
+- Slot B 18:45: tips Reel "Same dal tadka again?" published (17893875504625570, FB ✓). Today's earlier Reels (DAY 4/7 series, POV gym rush): views/reach/shares/saves unknown, Windsor reads paused (no comments pulled either).
 
 # Review 2026-12-27 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 10th day. No per-post, account or comment data since 12-17; tables below unchanged.
