@@ -10,6 +10,11 @@
 - Next week focus: New Year 12-31 party tips (tips slot) + 1-1 greeting (evening); January gym-rush and "reset, not restrict" topics; STUDENT 10-MIN series DAY 4-7; Lohri/Sankranti til-gud topic in early Jan (confirm date: sources say 01-14 or 01-15).
 - Owner: the single blocker is Windsor (upgrade to Basic, or disconnect facebook_organic, which would also stop the FB cross-posts). Posting-time suggestion still open: 12:52 slot → 21:22 IST (CRON_TZ=Asia/Kolkata 22 21 * * *).
 
+# Review 2026-12-28 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 11th day. No per-post, account or comment data since 12-17; tables below unchanged.
+- Tuning: none (no data). Today: POV/meme "January, gym full of new faces" (Men, POV + right-now situation hook, 15.3 s, trial) at ~12:57, FB cross-posted. Bank idea used (first open idea that passes).
+- Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 review has no data either.
+
 # Review 2026-12-27 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 10th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "Dec 31, plan to lose 10 kg by January" (Women, POV + number shock hook, 14.4 s, trial) at ~12:56, FB cross-posted. Fresh idea written (POV bank had no passing open idea).
