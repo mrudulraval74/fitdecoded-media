@@ -1,0 +1,31 @@
+{
+ "label": "DINNER IDEAS",
+ "headline": "SAME DAL TADKA *AGAIN*?",
+ "sub": "Same dal, 6 new dishes. Taste changes, goodness stays",
+ "photo": "FitDecoded_28.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "LEFTOVER DAL",
+   "icon": "bowl-food",
+   "items": [
+    ["1fad3", "Dal paratha", "knead dal into atta", "", "with curd on the side"],
+    ["1f35a", "Dal khichdi", "add rice + veggies", "", "easy one-pot dinner"],
+    ["1f96c", "Dal palak", "stir in chopped palak", "", "extra greens, same pot"]
+   ]
+  },
+  {
+   "name": "SOAKED DAL",
+   "icon": "seedling",
+   "items": [
+    ["1f95e", "Moong chilla", "grind soaked moong", "", "add onion, tomato"],
+    ["1f9c6", "Dal dhokla", "chana dal batter", "", "steamed, not fried"],
+    ["1f372", "Dal tikki", "mash, shape, tawa", "", "little oil, crisp outside"]
+   ]
+  }
+ ],
+ "tip": "Change the dish, keep the dal. Add curd or salad for a full plate.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.6
+}
