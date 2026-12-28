@@ -1,0 +1,15 @@
+{
+ "aud": "Men",
+ "scenes": [
+  {"type": "pov", "dur": 3.6, "photo": "FitDecoded_22.jpg", "focus": [0.5, 0.4],
+   "text": "POV: it's January and the gym is *full* of new faces", "emoji": "1f62e",
+   "vo": "जनवरी में जिम भरा हुआ!"},
+  {"type": "pov", "dur": 3.2, "photo": "FitDecoded_50.jpg", "focus": [0.5, 0.5], "style": "lime",
+   "text": "You waited 20 minutes for *one* bench", "emoji": "1f62d",
+   "vo": "एक बेंच के लिए बीस मिनट!"},
+  {"type": "fix", "dur": 8.5, "photo": "FitDecoded_01.jpg", "focus": [0.5, 0.3], "title": "THE FIX",
+   "items": ["Go at an off-peak time", "3 fixed days a week", "Learn form before weight"],
+   "send": "Send this to your gym buddy",
+   "vo": "सही टाइम, सही फॉर्म!"}
+ ]
+}
