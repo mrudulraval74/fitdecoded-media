@@ -53,7 +53,7 @@ Rules:
 - [x] 2026-12-23 (as "WFH and snacking all day?": SKIP laptop eating/desk snack jar/hourly chai + biscuit vs DO fixed meal times/eat away from screen/small bowl, Ava script VO + 3D, 14.9 s; Eggs/Men thali/Paneer-soya skipped today as too close to the 12-23 POV protein theme, exam breakfast skipped as near-dup of 12-14) [IT/desk] WFH grazing (SKIP eating at the laptop/snack jar on the desk vs DO fixed meal times/eat away from the screen/pre-portioned snack)
 - [x] 2026-12-27 (as "Sunday biryani tonight?": BIRYANI NIGHT raita/kachumber first/1 plate vs PIZZA NIGHT thin crust/veggie toppings/2-3 slices, Ava script VO + 3D, 14.8 s) Weekend biryani/pizza night: how to balance the plate (raita, salad first, 1 plate, walk after)
 - [ ] Fruits by season in winter (guava, orange, amla, pomegranate, papaya; whole fruit over juice)
-- [ ] Curd vs chaas vs lassi: when to pick which (sugar in sweet lassi)
+- [x] 2026-12-29 (as "Curd, chaas or lassi?": PICK DAILY plain curd/chaas/kheera raita vs GO EASY sweet lassi/packet lassi/fruit yogurt cup, versus hook, Ava script VO + 3D, 14.8 s; winter fruits skipped: no guava/amla/pomegranate icons) Curd vs chaas vs lassi: when to pick which (sugar in sweet lassi)
 - [ ] Millets in winter: bajra/jowar/ragi roti ideas (no claims, taste + fibre only)
 - [ ] [Women] Busy-morning breakfast in 5 min (overnight oats with curd, besan chilla, peanut butter roti, fruit + nuts; no claims)
 - [ ] New Year party tonight? (EAT BEFORE dal/paneer snack vs AT THE PARTY water between drinks/pick tikka over fried/1 dessert; no alcohol advice beyond "water between")

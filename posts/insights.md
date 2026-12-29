@@ -14,6 +14,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 12th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: skit EP 6 PRIYA vs KUNAL "Sleep till noon?" (Students, steady wake-up time + morning sun + walk, right-now situation hook, 16.9 s, trial), published after the 3-h gap from the 10:10 workout carousel. voiceover.py got a retry for random Edge connection drops (fix, not a tuning change).
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 review has no data either.
+- Slot B 18:40: tips Reel "Curd, chaas or lassi?" published (17992166333892163, FB ✓). Today's earlier Reels (skit EP 6, arms carousel): no views/reach/shares/saves available, Windsor reads still paused (Free plan, 2 accounts). Comments not pulled for the same reason.
 
 # Review 2026-12-28 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 11th day. No per-post, account or comment data since 12-17; tables below unchanged.
