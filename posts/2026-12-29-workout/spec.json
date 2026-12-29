@@ -1,0 +1,87 @@
+{
+ "topic": "Workout series #8: Arms part 2",
+ "keyword": "-",
+ "page_offset": 1,
+ "slides": [
+  {
+   "type": "list",
+   "photo": "FitDecoded_09.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "HOW TO DO IT",
+   "headline": "Biceps, the *peak:*",
+   "items": [
+    [
+     "dumbbell",
+     "01 Concentration Curl",
+     "Sit, elbow on inner thigh, curl up."
+    ],
+    [
+     "dumbbell",
+     "02 Cross-body Hammer",
+     "Thumbs up, curl to opposite shoulder."
+    ],
+    [
+     "arrow-up",
+     "03 Incline Curl",
+     "Back on incline bench, arms hang."
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "photo": "FitDecoded_03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "HOW TO DO IT",
+   "headline": "Triceps + *grip:*",
+   "items": [
+    [
+     "arrows-up-down",
+     "04 Close-grip Push-up",
+     "Hands under chest, elbows brush ribs."
+    ],
+    [
+     "dumbbell",
+     "05 Lying Extension",
+     "Upper arms still, lower to forehead."
+    ],
+    [
+     "hand-fist",
+     "06 Bench Wrist Curl",
+     "Forearm on bench, only wrist moves."
+    ]
+   ]
+  },
+  {
+   "type": "truth",
+   "photo": "FitDecoded_41.jpg",
+   "focus": [
+    "Triceps are ~2/3 of your upper arm",
+    "Light weight, full range, slow down",
+    "Add 1-2 reps a week, then weight"
+   ],
+   "truth": "Big arms are not only biceps. Triceps and forearms count too, so train all three.",
+   "cta": "BICEPS or TRICEPS? Tell me below"
+  },
+  {
+   "type": "follow",
+   "photo": "FitDecoded_42.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "headline": "Train *smarter*, not just harder.",
+   "perks": [
+    "1 animated workout every week",
+    "Daily food + fitness tips",
+    "Simple, safe tips"
+   ],
+   "send": "Send this to your gym buddy who only does biceps"
+  }
+ ]
+}

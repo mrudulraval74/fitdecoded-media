@@ -1,0 +1,15 @@
+{
+ "title": "SKINNY ARMS? *6 MOVES*",
+ "sub": "Arms part 2 · biceps + triceps + forearms",
+ "loop": 6.5,
+ "moves": [
+  {"name": "Concentration Curl", "grip": "Elbow on thigh", "clip": "girl__dumbbell-concentration-curl.mp4", "map": "front", "muscles": ["biceps"]},
+  {"name": "Cross-body Hammer", "grip": "Thumbs up, cross", "clip": "girl__dumbbell-cross-body-hammer-curl.mp4", "map": "front", "muscles": ["biceps", "forearms"]},
+  {"name": "Incline Curl", "grip": "Arms hang down", "clip": "girl__dumbbell-incline-biceps-curl.mp4", "map": "front", "muscles": ["biceps"]},
+  {"name": "Close-grip Push-up", "grip": "Elbows brush ribs", "clip": "girl__close-grip-push-ups.mp4", "map": "back", "muscles": ["triceps", "chest"]},
+  {"name": "Lying Extension", "grip": "Upper arms still", "clip": "girl__dumbbell-lying-triceps-extension.mp4", "map": "back", "muscles": ["triceps"]},
+  {"name": "Bench Wrist Curl", "grip": "Light weight, slow", "clip": "girl__dumbbell-over-bench-wrist-curl.mp4", "map": "front", "muscles": ["forearms"]}
+ ],
+ "dose": "3 SETS x 10-12 REPS EACH",
+ "note": "Push-ups: knees down is fine. Rest ~60 sec."
+}
