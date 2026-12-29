@@ -170,8 +170,16 @@ def edge_say(voice, text, path, speed, pitch, mood):
     r, ph = MOODS.get(mood, (0, 0))
     rate = int(round((speed - 1) * 100)) + r
     mp3 = path + ".mp3"
-    c = edge_tts.Communicate(text, voice, rate=f"{rate:+d}%", pitch=f"{pitch + ph:+d}Hz")
-    asyncio.run(asyncio.wait_for(c.save(mp3), 40))
+    import time
+    for attempt in range(5):   # Edge closes some connections at random (rate limit): retry with backoff
+        try:
+            c = edge_tts.Communicate(text, voice, rate=f"{rate:+d}%", pitch=f"{pitch + ph:+d}Hz")
+            asyncio.run(asyncio.wait_for(c.save(mp3), 40))
+            break
+        except Exception:
+            if attempt == 4:
+                raise
+            time.sleep(3 * (attempt + 1))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af",
                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.08",

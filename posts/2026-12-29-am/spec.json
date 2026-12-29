@@ -1,0 +1,56 @@
+{
+ "title": "SLEEP TILL NOON?",
+ "ep": "EP 6",
+ "photo": "FitDecoded_25.jpg",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "cast": {
+  "A": {
+   "name": "TOPPER PRIYA",
+   "emoji": "1f469-200d-1f393",
+   "voice": "alpha"
+  },
+  "B": {
+   "name": "CODER KUNAL",
+   "emoji": "1f9d1-200d-1f4bb",
+   "voice": "omega"
+  }
+ },
+ "lines": [
+  {
+   "who": "A",
+   "dur": 3.3,
+   "text": "Chhutti hai! *12 baje* tak soungi.",
+   "vo": "छुट्टी है! बारह बजे तक सोऊँगी।",
+   "face": "1f634"
+  },
+  {
+   "who": "B",
+   "dur": 2.9,
+   "text": "Maine bhi kiya. Phir *Monday* ko zombie!",
+   "vo": "मैंने भी किया, फिर मंडे को ज़ॉम्बी!",
+   "face": "1f605"
+  },
+  {
+   "who": "A",
+   "dur": 3.1,
+   "text": "Toh kya karun? *Thand* hai yaar.",
+   "vo": "तो क्या करूँ? ठंड है यार।",
+   "face": "1f914"
+  },
+  {
+   "who": "B",
+   "dur": 4.3,
+   "text": "College time ke *1 ghante* ke andar utho. Phir dhoop + walk.",
+   "vo": "कॉलेज टाइम के एक घंटे में उठो। फिर धूप और वॉक!"
+  }
+ ],
+ "lesson": {
+  "dur": 3.3,
+  "text": "Wake within *~1 hour* of usual time. Sun + 15-min walk.",
+  "tag": "7 AM or 12 PM?",
+  "vo": "सात बजे या बारह? कमेंट करो!"
+ }
+}
