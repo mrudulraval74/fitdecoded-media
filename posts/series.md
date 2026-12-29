@@ -12,7 +12,8 @@ Example: posts/2026-11-24-workout/ (grid.json + spec.json). Owner OK'd video ins
 - [x] 2026-12-08 #5 Shoulders (carousel, grid with 6 girl bundle clips, posts/2026-12-08-workout): seated DB press, lateral raise, front raise, Arnold press, rear delt raise, DB shrug — SHOULDERS
 - [x] 2026-12-15 #6 Core (carousel, grid with 6 girl bundle clips, posts/2026-12-15-workout): floor crunch, reverse crunch, seated twist, front plank, side plank, glute bridge (no clips for dead bug / mountain climber) — CORE
 - [x] 2026-12-22 #7 Home full body (carousel, grid with 6 men bundle clips, posts/2026-12-22-workout): squat, incline push-up, chair dips, leg raise, glute bridge, jumping jack (swapped lunge/plank: no bodyweight lunge clip, plank ran in #6) — HOME
-- [ ] Cycle 2 #8 Arms: 6 different moves from #1 (e.g. concentration curl, close-grip push-up, bench dips variant, zottman curl, overhead extension, reverse curl) — ARMS
+- [x] 2026-12-29 #8 Arms part 2 (carousel, grid with 6 girl bundle clips, posts/2026-12-29-workout): concentration curl, cross-body hammer curl, incline curl, close-grip push-up, lying triceps extension, over-bench wrist curl — ARMS
+- [ ] Cycle 2 #9 Legs: 6 different moves from the 2026-11-25 Legs Reel (e.g. goblet squat, reverse lunge, step-up, DB Romanian deadlift, side-lying leg raise, single-leg calf raise) — LEGS
 - (then repeat the cycle with 6 different moves per body part)
 
 ## Real exercise clips
