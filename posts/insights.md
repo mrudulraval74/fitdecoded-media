@@ -10,6 +10,11 @@
 - Next week focus: New Year 12-31 party tips (tips slot) + 1-1 greeting (evening); January gym-rush and "reset, not restrict" topics; STUDENT 10-MIN series DAY 4-7; Lohri/Sankranti til-gud topic in early Jan (confirm date: sources say 01-14 or 01-15).
 - Owner: the single blocker is Windsor (upgrade to Basic, or disconnect facebook_organic, which would also stop the FB cross-posts). Posting-time suggestion still open: 12:52 slot → 21:22 IST (CRON_TZ=Asia/Kolkata 22 21 * * *).
 
+# Review 2026-12-29 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 12th day. No per-post, account or comment data since 12-17; tables below unchanged.
+- Tuning: none (no data). Today: skit EP 6 PRIYA vs KUNAL "Sleep till noon?" (Students, steady wake-up time + morning sun + walk, right-now situation hook, 16.9 s, trial), published after the 3-h gap from the 10:10 workout carousel. voiceover.py got a retry for random Edge connection drops (fix, not a tuning change).
+- Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 review has no data either.
+
 # Review 2026-12-28 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 11th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "January, gym full of new faces" (Men, POV + right-now situation hook, 15.3 s, trial) at ~12:57, FB cross-posted. Bank idea used (first open idea that passes).
