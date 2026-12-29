@@ -1,0 +1,31 @@
+{
+ "label": "SAVE THIS",
+ "headline": "CURD, CHAAS OR *LASSI*?",
+ "sub": "Same dahi, 3 drinks. Pick daily vs treat",
+ "photo": "FitDecoded_11.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "PICK DAILY",
+   "icon": "check",
+   "items": [
+    ["1f963", "Plain curd", "1 katori with lunch", "", "homemade, no sugar"],
+    ["1f95b", "Chaas", "jeera + salt, thin", "", "light after a big meal"],
+    ["1f952", "Kheera raita", "curd + cucumber", "", "goes with any roti"]
+   ]
+  },
+  {
+   "name": "GO EASY",
+   "icon": "hand",
+   "items": [
+    ["1f964", "Sweet lassi", "sugar + malai", "", "a treat, not daily"],
+    ["1f9c3", "Packet lassi", "check sugar on label", "", "plain chaas pack is better"],
+    ["1f353", "Fruit yogurt cup", "often added sugar", "", "add real fruit to curd"]
+   ]
+  }
+ ],
+ "tip": "Want it sweet? Add a little fruit to plain curd, not spoons of sugar.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.6
+}
