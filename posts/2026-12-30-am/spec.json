@@ -1,0 +1,15 @@
+{
+ "aud": "General",
+ "scenes": [
+  {"type": "pov", "dur": 3.6, "photo": "FitDecoded_20.jpg", "focus": [0.5, 0.45],
+   "text": "POV: you bought a *₹2,000* detox tea for the New Year", "emoji": "1f602",
+   "vo": "दो हज़ार की डिटॉक्स टी!"},
+  {"type": "pov", "dur": 3.2, "photo": "FitDecoded_37.jpg", "focus": [0.5, 0.5], "style": "lime",
+   "text": "Day 10: wallet lighter, you *not*", "emoji": "1f926",
+   "vo": "पैसे गए, वज़न नहीं!"},
+  {"type": "fix", "dur": 9.7, "photo": "FitDecoded_13.jpg", "focus": [0.5, 0.4], "title": "THE FIX",
+   "items": ["Water through the day", "Whole fruit, not juice", "7-8 hours of sleep"],
+   "send": "Send this to your diet buddy",
+   "vo": "पानी, फल और नींद!"}
+ ]
+}
