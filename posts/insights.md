@@ -14,6 +14,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 13th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "₹2,000 detox tea for the New Year" (General, POV + number shock hook, 16.5 s, trial) at ~12:55, FB cross-posted. Bank idea used (first open idea that passes).
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 review has no data either.
+- Slot B 18:26: today's earlier Reels (series DAY 5/7 09:13, POV detox tea 12:55): views/reach/shares/saves unknown, Windsor reads still paused (Free plan, 2 accounts connected). Posted tips Reel "No time for breakfast?" (aud: Women).
 
 # Review 2026-12-29 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 12th day. No per-post, account or comment data since 12-17; tables below unchanged.

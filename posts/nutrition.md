@@ -55,7 +55,7 @@ Rules:
 - [ ] Fruits by season in winter (guava, orange, amla, pomegranate, papaya; whole fruit over juice)
 - [x] 2026-12-29 (as "Curd, chaas or lassi?": PICK DAILY plain curd/chaas/kheera raita vs GO EASY sweet lassi/packet lassi/fruit yogurt cup, versus hook, Ava script VO + 3D, 14.8 s; winter fruits skipped: no guava/amla/pomegranate icons) Curd vs chaas vs lassi: when to pick which (sugar in sweet lassi)
 - [ ] Millets in winter: bajra/jowar/ragi roti ideas (no claims, taste + fibre only)
-- [ ] [Women] Busy-morning breakfast in 5 min (overnight oats with curd, besan chilla, peanut butter roti, fruit + nuts; no claims)
+- [x] 2026-12-30 (as "No time for breakfast?": NIGHT BEFORE overnight oats/boiled eggs/nuts box vs 5 MIN MORNING peanut butter roti/paneer toast/banana + curd, Ava script VO + 3D, 14.8 s) [Women] Busy-morning breakfast in 5 min (overnight oats with curd, besan chilla, peanut butter roti, fruit + nuts; no claims)
 - [ ] New Year party tonight? (EAT BEFORE dal/paneer snack vs AT THE PARTY water between drinks/pick tikka over fried/1 dessert; no alcohol advice beyond "water between")
 - [ ] [Heavy work] Cold morning on the bike/site? (warm breakfast: poha + peanuts, eggs, chai with less sugar; flask of warm water)
 - [ ] Leftover roti/rice makeovers (roti wrap with paneer, lemon rice + peanuts, phodni chi poli, rice + curd)
