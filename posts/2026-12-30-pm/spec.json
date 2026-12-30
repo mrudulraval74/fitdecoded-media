@@ -1,0 +1,31 @@
+{
+ "label": "SAVE THIS",
+ "headline": "NO TIME FOR *BREAKFAST*?",
+ "sub": "Prep 2 min at night, eat in 5 min",
+ "photo": "FitDecoded_21.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "NIGHT BEFORE",
+   "icon": "moon",
+   "items": [
+    ["1f963", "Overnight oats", "oats + milk or curd", "", "in a jar, in the fridge"],
+    ["1f95a", "Boiled eggs", "boil 4 at once", "", "keep in the fridge"],
+    ["1f95c", "Nuts box", "1 small handful", "", "peanuts + almonds"]
+   ]
+  },
+  {
+   "name": "5 MIN MORNING",
+   "icon": "clock",
+   "items": [
+    ["1fad3", "Peanut butter roti", "leftover roti + 1 spoon", "", "roll it, eat on the go"],
+    ["1f9c0", "Paneer toast", "grated paneer + veggies", "", "on whole-wheat bread"],
+    ["1f34c", "Banana + curd", "1 banana, 1 katori", "", "no sugar needed"]
+   ]
+  }
+ ],
+ "tip": "Skipping breakfast often means a big samosa-chai at 11. Plan it the night before.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 7.6
+}
