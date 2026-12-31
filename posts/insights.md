@@ -14,6 +14,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 14th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: skit EP 7 ROCKY vs UNCLE "Day 1, max lift?" (Men, warm up + start light + progressive overload, right-now situation hook, 16.9 s, trial), FB cross-posted.
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 review has no data either.
+- Slot B 18:26: today's earlier Reels (series DAY 6/7 09:13, skit EP 7 13:10): views/reach/shares/saves unknown, Windsor reads still paused (Free plan covers 1 account, 2 connected). Posted tips Reel "New Year party tonight?" (18119890136114078).
 
 # Review 2026-12-30 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 13th day. No per-post, account or comment data since 12-17; tables below unchanged.
