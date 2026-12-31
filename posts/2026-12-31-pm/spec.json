@@ -1,0 +1,31 @@
+{
+ "label": "SAVE THIS",
+ "headline": "NEW YEAR *PARTY* TONIGHT?",
+ "sub": "Enjoy tonight, start Jan 1 fresh",
+ "photo": "FitDecoded_49.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "BEFORE YOU GO",
+   "icon": "champagne-glasses",
+   "items": [
+    ["1f95a", "Eat first", "egg, paneer or chana", "", "don't reach starving"],
+    ["1f4a7", "Carry water", "sip all evening", "", "1 glass with each drink"],
+    ["1f483", "Dance a lot", "best cardio tonight", "", "more dancing, less sitting"]
+   ]
+  },
+  {
+   "name": "JAN 1 MORNING",
+   "icon": "sun",
+   "items": [
+    ["1f34b", "Water first", "2 glasses, nimbu optional", "", "before chai"],
+    ["1f963", "Light breakfast", "poha, idli or upma", "", "not leftover party food"],
+    ["1f45f", "20-min walk", "morning sun, easy pace", "", "a fresh start"]
+   ]
+  }
+ ],
+ "tip": "One party night won't ruin your progress. Skipping sleep and water for days will.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 8.2
+}
