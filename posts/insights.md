@@ -10,6 +10,11 @@
 - Next week focus: New Year 12-31 party tips (tips slot) + 1-1 greeting (evening); January gym-rush and "reset, not restrict" topics; STUDENT 10-MIN series DAY 4-7; Lohri/Sankranti til-gud topic in early Jan (confirm date: sources say 01-14 or 01-15).
 - Owner: the single blocker is Windsor (upgrade to Basic, or disconnect facebook_organic, which would also stop the FB cross-posts). Posting-time suggestion still open: 12:52 slot → 21:22 IST (CRON_TZ=Asia/Kolkata 22 21 * * *).
 
+# Review 2026-12-31 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 14th day. No per-post, account or comment data since 12-17; tables below unchanged.
+- Tuning: none (no data). Today: skit EP 7 ROCKY vs UNCLE "Day 1, max lift?" (Men, warm up + start light + progressive overload, right-now situation hook, 16.9 s, trial), FB cross-posted.
+- Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 review has no data either.
+
 # Review 2026-12-30 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 13th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "₹2,000 detox tea for the New Year" (General, POV + number shock hook, 16.5 s, trial) at ~12:55, FB cross-posted. Bank idea used (first open idea that passes).
