@@ -1,0 +1,56 @@
+{
+ "title": "DAY 1, MAX LIFT?",
+ "ep": "EP 7",
+ "photo": "FitDecoded_12.jpg",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "cast": {
+  "A": {
+   "name": "ROCKY BHAI",
+   "emoji": "1f9d4",
+   "voice": "omega"
+  },
+  "B": {
+   "name": "SHARMA UNCLE",
+   "emoji": "1f474",
+   "voice": "psi"
+  }
+ },
+ "lines": [
+  {
+   "who": "A",
+   "dur": 3.5,
+   "text": "1 January ko *max lift*! New PR!",
+   "vo": "एक जनवरी को मैक्स लिफ्ट! न्यू पीआर!",
+   "face": "1f4aa"
+  },
+  {
+   "who": "B",
+   "dur": 2.8,
+   "text": "Mahino baad gym? Seedha *heavy*?",
+   "vo": "महीनों बाद जिम, और सीधा हेवी?",
+   "face": "1f928"
+  },
+  {
+   "who": "A",
+   "dur": 3.4,
+   "text": "Haan! *Warm-up* weak log karte hain.",
+   "vo": "हाँ! वार्म-अप कमज़ोर लोग करते हैं।",
+   "face": "1f60e"
+  },
+  {
+   "who": "B",
+   "dur": 3.9,
+   "text": "Pehle *warm-up*, halka weight. Har hafte thoda badhao.",
+   "vo": "पहले वार्म-अप, हल्का वज़न, फिर हर हफ्ते थोड़ा बढ़ाओ।"
+  }
+ ],
+ "lesson": {
+  "dur": 3.3,
+  "text": "Warm up, start *light*, add weight slowly over weeks.",
+  "tag": "LIGHT or HEAVY?",
+  "vo": "लाइट या हेवी? कमेंट करो!"
+ }
+}
