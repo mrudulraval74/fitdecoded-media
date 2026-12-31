@@ -1,0 +1,98 @@
+{
+ "hook_photo": "FitDecoded_02.jpg",
+ "focus": [
+  0.5,
+  0.35
+ ],
+ "label": "DAY 6/7 · STUDENTS",
+ "hook": "CLASS ALL DAY, STIFF *HIPS*?",
+ "hook_sub": "Hostel lautke bas 5 minute",
+ "outro_photo": "FitDecoded_48.jpg",
+ "save": "for after your next lecture",
+ "pace": "fast",
+ "outro_t": 3.3,
+ "music": true,
+ "moves": [
+  {
+   "name": "Lying Leg *Cross*",
+   "clip": "girl__stretching-iron-cross-stretch.mp4",
+   "targets": [
+    "Glutes",
+    "Lower back"
+   ],
+   "cues": [
+    "Lie flat, arms out wide",
+    "Swing one leg across, slowly"
+   ],
+   "reps": "6 each side"
+  },
+  {
+   "name": "Hamstring *Hold*",
+   "clip": "girl__stretching-hamstring-stretch.mp4",
+   "targets": [
+    "Hamstrings",
+    "Glutes"
+   ],
+   "cues": [
+    "Hold behind the thigh",
+    "Other leg stays flat"
+   ],
+   "reps": "20 sec each leg"
+  },
+  {
+   "name": "Lying Quad *Pull*",
+   "clip": "girl__stretching-quadriceps-lying-stretch.mp4",
+   "targets": [
+    "Quads",
+    "Hip flexors"
+   ],
+   "cues": [
+    "Lie on your stomach",
+    "Pull heel gently to glutes"
+   ],
+   "reps": "20 sec each leg"
+  },
+  {
+   "name": "Kneeling Quad *Reach*",
+   "clip": "girl__stretching-all-fours-squad-stretch.mp4",
+   "targets": [
+    "Hip flexors",
+    "Core"
+   ],
+   "cues": [
+    "On all fours, hold one foot",
+    "Keep hips level, no arching"
+   ],
+   "reps": "15 sec each side"
+  },
+  {
+   "name": "Chair *Squat*",
+   "clip": "girl__squat.mp4",
+   "targets": [
+    "Glutes",
+    "Quads"
+   ],
+   "cues": [
+    "Sit back like onto a bed",
+    "Knees follow the toes"
+   ],
+   "reps": "12 reps"
+  },
+  {
+   "name": "Boat *Hold*",
+   "clip": "girl__stretching-boat-stretch.mp4",
+   "targets": [
+    "Hip flexors",
+    "Core"
+   ],
+   "cues": [
+    "Lean back, chest up",
+    "Hold your thighs to make it easier"
+   ],
+   "reps": "15 sec"
+  }
+ ],
+ "outro": "Day *7* tomorrow",
+ "outro_sub": "Follow so you don't miss it",
+ "send": "Send this to your class buddy"
+}
