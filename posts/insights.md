@@ -14,6 +14,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 15th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "New Year at the office, 3 boxes of sweets on your desk" (IT/desk, POV + right-now situation hook, 16.5 s, trial) at ~12:56, FB cross-posted. Bank idea used, fix reworded to avoid repeating the 12-25 plum cake fix.
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: upgrade Windsor to Basic or disconnect 1 account, or the 2027-01-03 weekly review has no data either.
+- Slot B: today's earlier Reels (09:16 series DAY 7/7, 12:56 POV) views/reach/shares/saves unknown (Windsor reads still paused). Evening: New Year greeting carousel (resolutions that stick) at ~18:24, FB cross-posted.
 
 # Review 2026-12-31 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 14th day. No per-post, account or comment data since 12-17; tables below unchanged.
