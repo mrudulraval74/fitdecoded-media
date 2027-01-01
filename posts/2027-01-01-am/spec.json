@@ -1,0 +1,47 @@
+{
+ "aud": "IT/desk",
+ "scenes": [
+  {
+   "type": "pov",
+   "dur": 3.6,
+   "photo": "FitDecoded_25.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "text": "POV: New Year at the office and there are *3 boxes* of sweets on your desk",
+   "emoji": "1f62e",
+   "vo": "ऑफिस में मिठाई के तीन डिब्बे!"
+  },
+  {
+   "type": "pov",
+   "dur": 3.2,
+   "photo": "FitDecoded_07.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "style": "lime",
+   "text": "By 4 PM: 'just one more' for the *7th* time",
+   "emoji": "1f480",
+   "vo": "बस एक और... सातवीं बार!"
+  },
+  {
+   "type": "fix",
+   "dur": 9.6,
+   "photo": "FitDecoded_11.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "title": "THE FIX",
+   "items": [
+    "Boxes to the pantry",
+    "Fruit or chana on desk",
+    "Water + 5-min walk"
+   ],
+   "send": "Send this to your office buddy",
+   "vo": "डिब्बे दूर, फल पास!"
+  }
+ ]
+}
