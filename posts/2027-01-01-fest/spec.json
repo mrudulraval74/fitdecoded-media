@@ -1,0 +1,15 @@
+{
+  "festival": "New Year",
+  "greeting": "HAPPY NEW YEAR 2027",
+  "sub": "New year, same you, just a little stronger",
+  "colors": ["#0E0E16", "#C5F536"],
+  "icons": ["🎆", "🥳", "✨"],
+  "tips_title": "RESOLUTIONS THAT STICK",
+  "tips": [
+    ["🎯", "Pick 1 habit, not 10"],
+    ["🥚", "Add dal, paneer or eggs to every meal"],
+    ["💪", "Train 3 days a week, start this week"]
+  ],
+  "greeting_size": 130,
+  "greeting_y": 630
+}
