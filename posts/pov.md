@@ -17,5 +17,5 @@
 <!-- Added 2026-12-27 weekly review: New Year week ideas, one per audience in rotation; run the duplicate guard first. -->
 - [x] 2026-12-28 (Men) POV: it's January and the gym is *full* of new faces → fix: go at an off-peak time, 3 days a week, learn form before weight — send to your gym buddy
 - [x] 2026-12-30 (General) POV: you bought a *₹2,000* detox tea for the New Year → fix: water, whole fruit, 7-8 h sleep; your liver and kidneys already do the detox — send to your diet buddy
-- [ ] (IT/desk) POV: first day back at work and there are *3 boxes* of leftover sweets on the desk → fix: 1 piece after lunch, keep a fruit on your desk, walk at 4 PM — send to your office buddy
+- [x] 2027-01-01 (IT/desk, reworded: New Year at the office; fix changed to boxes to the pantry / fruit or chana on desk / water + 5-min walk) POV: first day back at work and there are *3 boxes* of leftover sweets on the desk → fix: 1 piece after lunch, keep a fruit on your desk, walk at 4 PM — send to your office buddy
 - [ ] (Women) POV: 2 years of the same *1 kg* pink dumbbells → fix: add weight when 12 reps feel easy, 2-3 strength days, protein every meal — send to your gym partner

@@ -62,6 +62,7 @@ Phase: EXPLOIT for Slot A from 2026-12-13 (12:52 and 15:22 both have ≥ 4 Reels
 | 2026-12-27 | A | ~12:56 (trigger 12:52; 3 h 42 min after the 09:14 series Reel) — POV/meme Reel, Trial Reel, 14.4 s | POV: Dec 31, plan to lose 10 kg by January (Women) | pending |
 | 2026-12-31 | A | ~13:10 (trigger 12:52; ~4 h after the 09:13 series Reel) — character skit EP 7, Trial Reel, 16.9 s | New year, max lift on day 1? (ROCKY vs UNCLE, Men) | n/a (Windsor reads paused) |
 | 2026-12-30 | A | ~12:55 (trigger 12:52; 3 h 42 min after the 09:13 series Reel) — POV/meme Reel, Trial Reel, 16.5 s | POV: ₹2,000 detox tea (General) | n/a (Windsor reads paused) |
+| 2027-01-01 | A | ~12:56 (trigger 12:52; 3 h 40 min after the 09:16 series Reel) — POV/meme Reel, Trial Reel, 16.5 s | POV: New Year office, 3 boxes of sweets (IT/desk) | n/a (Windsor reads paused) |
 | 2026-11-21 | B | 18:25 (actual IG time) | Tulsi Vivah greeting (festival) | not counted (festival; 2) |
 | 2026-11-22 | B | 18:24 (actual IG time) | Pradosh Vrat greeting (festival) | not counted (festival; 4) |
 | 2026-11-23 | B | 18:27 (actual IG time; 20:22 change never applied) | Vaikuntha Chaturdashi greeting (festival) | not counted (festival; 3) |
@@ -69,6 +70,7 @@ Phase: EXPLOIT for Slot A from 2026-12-13 (12:52 and 15:22 both have ≥ 4 Reels
 | 2026-11-25 | B | no post (Slot A carousel already live; 3-h gap) | – | – |
 
 ## Current settings
+- 2027-01-01 run: Windsor reads still paused (Free plan, 2 accounts), 15th day, no new reach data. Keep EXPLOIT 12:52 for 2027-01-02; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, no update_trigger call. Owner-applied move to 21:22 still recommended.
 - 2026-12-31 run: Windsor reads still paused (Free plan, 2 accounts), 14th day, no new reach data. Keep EXPLOIT 12:52 for 2027-01-01; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, no update_trigger call. Owner-applied move to 21:22 still recommended.
 - 2026-12-30 run: Windsor reads still paused (Free plan, 2 accounts), 13th day, no new reach data. Keep EXPLOIT 12:52 for 2026-12-31; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, no update_trigger call. Owner-applied move to 21:22 still recommended.
 - 2026-12-28 run: Windsor reads still paused (Free plan, 2 accounts), 11th day, no new reach data. Keep EXPLOIT 12:52 for 2026-12-29; trigger already CRON_TZ=Asia/Kolkata 52 12 * * *, no update_trigger call. Owner-applied move to 21:22 still recommended.
