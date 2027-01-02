@@ -14,6 +14,7 @@
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 16th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: skit EP 8 RAJU vs ROCKY "Work = gym?" (Heavy work, stretch after the shift, myth question hook, 16.7 s, trial) at ~12:57, FB cross-posted.
 - Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: tomorrow's 2027-01-03 weekly review has no data unless Windsor is upgraded to Basic or 1 account is disconnected today.
+- Slot B 18:40: today's earlier Reels (series DAY 1/7 09:30, skit EP 8 12:57): views/reach/shares/saves unknown, Windsor reads still paused (Free plan, 2 accounts). Posted tips Reel "Leftover roti in the fridge?" (14.0 s), FB cross-posted; no comments pulled.
 
 # Review 2027-01-01 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 15th day. No per-post, account or comment data since 12-17; tables below unchanged.
