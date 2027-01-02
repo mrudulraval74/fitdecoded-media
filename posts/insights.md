@@ -10,6 +10,11 @@
 - Next week focus: New Year 12-31 party tips (tips slot) + 1-1 greeting (evening); January gym-rush and "reset, not restrict" topics; STUDENT 10-MIN series DAY 4-7; Lohri/Sankranti til-gud topic in early Jan (confirm date: sources say 01-14 or 01-15).
 - Owner: the single blocker is Windsor (upgrade to Basic, or disconnect facebook_organic, which would also stop the FB cross-posts). Posting-time suggestion still open: 12:52 slot → 21:22 IST (CRON_TZ=Asia/Kolkata 22 21 * * *).
 
+# Review 2027-01-02 (Slot A)
+Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 16th day. No per-post, account or comment data since 12-17; tables below unchanged.
+- Tuning: none (no data). Today: skit EP 8 RAJU vs ROCKY "Work = gym?" (Heavy work, stretch after the shift, myth question hook, 16.7 s, trial) at ~12:57, FB cross-posted.
+- Tomorrow 12:52 unchanged (EXPLOIT, no new reach data). Owner action needed: tomorrow's 2027-01-03 weekly review has no data unless Windsor is upgraded to Basic or 1 account is disconnected today.
+
 # Review 2027-01-01 (Slot A)
 Windsor reads still paused (Free plan includes 1 account, 2 connected: instagram + facebook_organic), 15th day. No per-post, account or comment data since 12-17; tables below unchanged.
 - Tuning: none (no data). Today: POV/meme "New Year at the office, 3 boxes of sweets on your desk" (IT/desk, POV + right-now situation hook, 16.5 s, trial) at ~12:56, FB cross-posted. Bank idea used, fix reworded to avoid repeating the 12-25 plum cake fix.
