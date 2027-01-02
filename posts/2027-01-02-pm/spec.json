@@ -1,0 +1,31 @@
+{
+ "label": "SAVE THIS",
+ "headline": "LEFTOVER *ROTI* IN THE FRIDGE?",
+ "sub": "Don't toss it, turn it into a new meal",
+ "photo": "FitDecoded_28.jpg",
+ "value_label": "",
+ "columns": [
+  {
+   "name": "LEFTOVER ROTI",
+   "icon": "bread-slice",
+   "items": [
+    ["1f32f", "Paneer wrap", "roti + paneer bhurji", "", "onion, curd dip"],
+    ["1f95c", "Phodni roti", "torn roti, tadka", "", "onion + peanuts"],
+    ["1fad3", "Masala chips", "pan-toast, little oil", "", "chai-time snack"]
+   ]
+  },
+  {
+   "name": "LEFTOVER RICE",
+   "icon": "bowl-rice",
+   "items": [
+    ["1f34b", "Lemon rice", "tadka + peanuts", "", "curry leaves, haldi"],
+    ["1f963", "Curd rice", "add grated carrot", "", "cucumber, tadka"],
+    ["1f373", "Veg fried rice", "lots of sabzi", "", "egg or paneer"]
+   ]
+  }
+ ],
+ "tip": "Fridge leftovers the same day, eat within a day, heat till steaming hot.",
+ "hook": 2.4,
+ "step": 1.2,
+ "hold": 6.8
+}
