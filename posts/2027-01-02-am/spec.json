@@ -1,0 +1,56 @@
+{
+ "title": "WORK = GYM?",
+ "ep": "EP 8",
+ "photo": "FitDecoded_36.jpg",
+ "focus": [
+  0.5,
+  0.4
+ ],
+ "cast": {
+  "A": {
+   "name": "RAJU",
+   "emoji": "1f477",
+   "voice": "psi"
+  },
+  "B": {
+   "name": "ROCKY BHAI",
+   "emoji": "1f9d4",
+   "voice": "omega"
+  }
+ },
+ "lines": [
+  {
+   "who": "A",
+   "dur": 3.2,
+   "text": "Din bhar *bori* uthata hoon. Gym kyun?",
+   "vo": "दिन भर बोरी उठाता हूँ, जिम क्यों जाऊँ?",
+   "face": "1f60e"
+  },
+  {
+   "who": "B",
+   "dur": 3.4,
+   "text": "Stamina toh hai! Par *kamar* kaisi hai?",
+   "vo": "स्टैमिना तो है! पर कमर कैसी है?",
+   "face": "1f914"
+  },
+  {
+   "who": "A",
+   "dur": 2.6,
+   "text": "Shaam ko *akad* jaati hai, yaar.",
+   "vo": "शाम को अकड़ जाती है, यार।",
+   "face": "1f62b"
+  },
+  {
+   "who": "B",
+   "dur": 4.2,
+   "text": "Roz same move. Shift ke baad *5 min stretch*!",
+   "vo": "रोज़ वही मूव। शिफ्ट के बाद पाँच मिनट स्ट्रेच करो!"
+  }
+ ],
+ "lesson": {
+  "dur": 3.3,
+  "text": "Same moves all day? *Stretch* back + hips 5 min after the shift.",
+  "tag": "STRETCH or REST?",
+  "vo": "स्ट्रेच या रेस्ट? कमेंट करो!"
+ }
+}
