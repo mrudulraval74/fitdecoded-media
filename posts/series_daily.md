@@ -21,10 +21,10 @@ One series = 7 episodes on 7 exercise days (Tuesday stays the weekly workout car
 - [x] 2027-01-01 DAY 7/7 10-min full hostel routine (posted: Reach + Toe Touch = front toe touch, Bottle Squat = dumbbell squat with a 2-water-bottles cue, Glute Bridge = bridge pose setu bandhasana, Lying Knee Twist = bent knee lying twist, Knee Hug = single leg stretch bent knee, Child's Pose Reach = kneeling lat stretch; every men push-up/bodyweight squat clip was used in 30 days, triceps dips is a bar station; badge "DAY 7/7 · STUDENTS") (men) — SERIES 2 DONE
 
 ## Series 3: STRONG AT 60 (Seniors 50+, chair + wall support, slow, no jumps, caption line "Check with your doctor first if you have a health condition", Hindi VO with "आप"), start 2027-01-02 (skip Tue 01-05 = weekly workout carousel)
-- [ ] DAY 1/7 Getting up from a chair easily (girl: chair squat / sit-to-stand, wall-supported calf raise, seated leg extension style clips)
+- [x] 2027-01-02 DAY 1/7 Getting up from a chair easily (posted: Seated Heel Raise = dumbbell seated calf raise, Chair Sit-to-Stand = dumbbell goblet squat with a no-weight cue, Wall Calf Raise = dumbbell standing calf raise, Side Leg Lift = band hip abduction, Inner Leg Slide = band hip adduction, Standing Knee Bend = band leg curl; badge "DAY 1/7 · STRONG AT 60" fits) (girl)
 - [ ] DAY 2/7 Balance so you don't slip (men: single-leg stand holding a wall, heel-to-toe walk, side leg raise with chair)
 - [ ] DAY 3/7 Stiff shoulders, reaching the top shelf (girl: arm circles, wall slides, seated shoulder stretches)
-- [ ] DAY 4/7 Knee-friendly legs (men: seated knee extension, wall sit short hold, standing hamstring curl with chair)
+- [ ] DAY 4/7 Knee-friendly legs (men: seated knee extension, wall sit short hold, standing hamstring curl with chair; girl band leg curl used on DAY 1, so pick other men clips)
 - [ ] DAY 5/7 Stiff back in the morning (girl: seated cat-cow, seated side bend, seated twist, gentle knee to chest)
 - [ ] DAY 6/7 Strong hands + wrists for daily tasks (men: wrist circles, seated wrist curls light, finger/grip stretches)
 - [ ] DAY 7/7 10-min full routine with a chair (girl: best moves of the week, fresh clips)
